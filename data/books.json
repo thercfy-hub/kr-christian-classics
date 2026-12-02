@@ -1,0 +1,215 @@
+[
+  {
+    "slug": "city-of-god",
+    "title": "The City of God",
+    "titleKo": "신국론",
+    "authorId": "augustine",
+    "year": "c. 413–426",
+    "yearNote": "집필 연도(약 413–426년)로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "Marcus Dods 영역본 (퍼블릭 도메인), CCEL / New Advent 게재본",
+    "license": "퍼블릭 도메인 (원문·Dods 영역본)",
+    "edition": "Nicene and Post-Nicene Fathers, Series I, Vol. II 수록본",
+    "intro": "어거스틴이 410년 로마 함락 이후 기독교를 비난하던 이교도들에게 답하며, 하나님의 도성과 세상의 도성을 대조한 대표작이다. 이 사이트에서는 제1권 서문과 제1–3장의 발췌만 제공한다.",
+    "toc": [
+      {
+        "n": "서문",
+        "title": "Preface",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Of the Adversaries of the Name of Christ",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "That It is Quite Contrary to the Usage of War",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "That the Romans Did Not Show Their Usual Sagacity",
+        "ready": true
+      },
+      {
+        "n": "제4장 이후",
+        "title": "준비 중",
+        "ready": false
+      }
+    ],
+    "topics": [
+      "하나님의 섭리",
+      "교회론",
+      "종말론",
+      "인간론"
+    ],
+    "refs": [
+      "Psalm 94:15",
+      "James 4:6",
+      "1 Peter 5:5"
+    ],
+    "languages": [
+      "en"
+    ],
+    "koStatus": "준비 중"
+  },
+  {
+    "slug": "institutes",
+    "title": "Institutes of the Christian Religion",
+    "titleKo": "기독교 강요",
+    "authorId": "calvin",
+    "year": "1536 (초판), 1559 (최종판)",
+    "yearNote": "초판 1536년, 최종판 1559년으로 확인됨",
+    "translator": null,
+    "status": "preparing",
+    "source": "준비 중",
+    "license": "원문 퍼블릭 도메인 (확인 중)",
+    "edition": "준비 중",
+    "intro": "칼빈의 대표적 조직신학 저술. 원문과 한국어 번역 모두 준비 중이며, 아직 열람할 수 있는 본문이 없다.",
+    "toc": [
+      {
+        "n": "전체",
+        "title": "준비 중",
+        "ready": false
+      }
+    ],
+    "topics": [
+      "신론",
+      "구원론",
+      "예정론",
+      "칭의와 성화",
+      "교회론",
+      "성경론"
+    ],
+    "refs": [],
+    "languages": [],
+    "koStatus": "준비 중"
+  },
+  {
+    "slug": "mortification-of-sin",
+    "title": "Of the Mortification of Sin in Believers",
+    "titleKo": "신자 안에 있는 죄의 죽임",
+    "authorId": "owen",
+    "year": "1656",
+    "yearNote": "1656년 출간으로 확인됨",
+    "translator": null,
+    "status": "preparing",
+    "source": "준비 중",
+    "license": "원문 퍼블릭 도메인 (확인 중)",
+    "edition": "준비 중",
+    "intro": "존 오웬의 대표적 성화론 저술. 원문과 한국어 번역 모두 준비 중이다.",
+    "toc": [
+      {
+        "n": "전체",
+        "title": "준비 중",
+        "ready": false
+      }
+    ],
+    "topics": [
+      "칭의와 성화",
+      "죄와 타락",
+      "성령론",
+      "기도와 경건",
+      "청교도 신앙"
+    ],
+    "refs": [],
+    "languages": [],
+    "koStatus": "준비 중"
+  },
+  {
+    "slug": "religious-affections",
+    "title": "The Religious Affections",
+    "titleKo": "종교적 정서론",
+    "authorId": "edwards",
+    "year": "1746",
+    "yearNote": "1746년 출간으로 확인됨",
+    "translator": null,
+    "status": "preparing",
+    "source": "준비 중",
+    "license": "원문 퍼블릭 도메인 (확인 중)",
+    "edition": "준비 중",
+    "intro": "조나단 에드워즈가 참된 종교적 정서의 표지를 논한 저술. 원문과 한국어 번역 모두 준비 중이다.",
+    "toc": [
+      {
+        "n": "전체",
+        "title": "준비 중",
+        "ready": false
+      }
+    ],
+    "topics": [
+      "구원론",
+      "인간론",
+      "성령론",
+      "기도와 경건"
+    ],
+    "refs": [],
+    "languages": [],
+    "koStatus": "준비 중"
+  },
+  {
+    "slug": "reformed-dogmatics",
+    "title": "Reformed Dogmatics",
+    "titleKo": "개혁교의학",
+    "authorId": "bavinck",
+    "year": "1895–1901",
+    "yearNote": "1895–1901년 출간으로 확인됨",
+    "translator": null,
+    "status": "preparing",
+    "source": "준비 중",
+    "license": "저작권 상태 확인 중",
+    "edition": "준비 중",
+    "intro": "헤르만 바빙크의 대표적 조직신학. 원문과 한국어 번역 모두 준비 중이다.",
+    "toc": [
+      {
+        "n": "전체",
+        "title": "준비 중",
+        "ready": false
+      }
+    ],
+    "topics": [
+      "신론",
+      "삼위일체",
+      "기독론",
+      "성령론",
+      "구원론",
+      "교회론",
+      "종말론"
+    ],
+    "refs": [],
+    "languages": [],
+    "koStatus": "준비 중"
+  },
+  {
+    "slug": "body-of-divinity",
+    "title": "A Body of Divinity",
+    "titleKo": "신학의 체계",
+    "authorId": "watson",
+    "year": "1692",
+    "yearNote": "사후 1692년 출간으로 확인됨",
+    "translator": null,
+    "status": "preparing",
+    "source": "준비 중",
+    "license": "원문 퍼블릭 도메인 (확인 중)",
+    "edition": "준비 중",
+    "intro": "토마스 왓슨의 설교를 모아 웨스트민스터 소요리문답을 해설한 저술. 원문과 한국어 번역 모두 준비 중이다.",
+    "toc": [
+      {
+        "n": "전체",
+        "title": "준비 중",
+        "ready": false
+      }
+    ],
+    "topics": [
+      "신론",
+      "구원론",
+      "칭의와 성화",
+      "기도와 경건",
+      "청교도 신앙"
+    ],
+    "refs": [],
+    "languages": [],
+    "koStatus": "준비 중"
+  }
+]

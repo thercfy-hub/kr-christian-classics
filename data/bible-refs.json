@@ -1,0 +1,32 @@
+[
+  {
+    "ref": "Psalm 94:15",
+    "occurrences": [
+      {
+        "book": "city-of-god",
+        "chapter": "preface",
+        "para": "book-01-preface-p001"
+      }
+    ]
+  },
+  {
+    "ref": "James 4:6",
+    "occurrences": [
+      {
+        "book": "city-of-god",
+        "chapter": "preface",
+        "para": "book-01-preface-p002"
+      }
+    ]
+  },
+  {
+    "ref": "1 Peter 5:5",
+    "occurrences": [
+      {
+        "book": "city-of-god",
+        "chapter": "preface",
+        "para": "book-01-preface-p002"
+      }
+    ]
+  }
+]
