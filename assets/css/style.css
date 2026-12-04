@@ -4,9 +4,9 @@
   --bg:#f7f3ea; --surface:#fffdf7; --surface-2:#efe8d8;
   --ink:#2b2620; --ink-soft:#5c5347; --ink-faint:#8a7f6e;
   --navy:#1e2a3a; --navy-2:#16202e; --brown:#4a3524;
-  --gold:#9a7b2d; --gold-soft:#c9a961; --line:#ddd3bd;
+  --gold:#9a7b2d; --gold-soft:#c9a961; --gold-text:#7d6218; --line:#ddd3bd;
   --accent:#1e2a3a; --danger:#8a2f2f;
-  --serif:"Georgia","Times New Roman","Noto Serif KR",serif;
+  --serif:"Noto Serif KR","Georgia","Times New Roman",serif;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR","Malgun Gothic",sans-serif;
   --read-w:680px; --fs:1.06rem; --lh:1.9;
 }
@@ -40,7 +40,7 @@ hr{border:0;border-top:1px solid var(--line);margin:2em 0}
 .main-nav a{color:#e8dfc8;text-decoration:none;padding:.55em .7em;border-radius:4px;font-size:.95rem;white-space:nowrap}
 .main-nav a:hover,.main-nav a[aria-current="page"]{background:rgba(255,255,255,.12);color:#fff}
 .header-search{display:flex;gap:6px;align-items:center}
-.header-search input{background:#fff;border:1px solid var(--line);border-radius:4px;padding:.45em .6em;width:150px;min-height:38px}
+.header-search input{background:#fff;border:1px solid var(--line);border-radius:4px;padding:.45em .6em;width:160px;min-height:38px}
 .header-search button{background:var(--gold);border:0;color:#fff;border-radius:4px;padding:.45em .9em;min-height:38px}
 .menu-toggle{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:4px;padding:.4em .7em;font-size:1.1rem}
 
@@ -113,11 +113,11 @@ dl.facts dd{margin:0}
 .reader h1{font-size:1.7rem;text-align:center}
 .reader .byline{text-align:center;color:var(--ink-soft);margin-bottom:2em}
 .reader .chapter-title{font-family:var(--serif);font-size:1.4rem;color:var(--navy);border-bottom:1px solid var(--line);padding-bottom:.4em;margin:1.5em 0 1.2em}
-.reader p.body{font-size:var(--fs);line-height:var(--lh);text-align:justify}
+.reader p.body{font-size:var(--fs);line-height:var(--lh);text-align:justify;font-family:var(--serif)}
 .reader p.body:target{background:#fdf3d0}
 .para-ko{border-left:3px solid var(--gold);background:#fbf7ec;padding:12px 16px;border-radius:0 6px 6px 0}
 .parallel{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
-.parallel .col-en,.parallel .col-ko{font-size:var(--fs);line-height:var(--lh)}
+.parallel .col-en,.parallel .col-ko{font-size:var(--fs);line-height:var(--lh);font-family:var(--serif)}
 .parallel .col-ko{color:var(--ink-soft)}
 .parallel .col-label{font-size:.8rem;font-weight:700;color:var(--gold);letter-spacing:.05em;margin-bottom:.4em}
 .chapter-nav{display:flex;justify-content:space-between;gap:12px;margin:2.5em 0}
@@ -126,9 +126,9 @@ dl.facts dd{margin:0}
 .footnotes-list li{margin-bottom:1em;line-height:1.8}
 .footnotes-list li:target{background:#fdf3d0}
 .back-link{font-size:.85rem;margin-left:.6em}
-.fn-ref{background:none;border:0;color:var(--gold);font-size:.75em;font-weight:700;vertical-align:super;padding:0 2px;min-height:0;text-decoration:underline;line-height:1}
+.fn-ref{background:none;border:0;color:var(--gold-text);font-size:.75em;font-weight:700;vertical-align:super;padding:0 2px;min-height:0;text-decoration:underline;line-height:1}
 .fn-ref:hover{color:var(--navy)}
-.ref-link{color:var(--gold);font-weight:700;text-decoration:none}
+.ref-link{color:var(--gold-text);font-weight:700;text-decoration:none}
 .ref-link:hover{text-decoration:underline}
 
 /* Footnote popup (desktop) / bottom sheet (mobile) */
@@ -214,43 +214,81 @@ body { line-height: 1.75; }
 .featured-book .cover { height: auto; min-height: 240px; margin: 0; }
 .featured-book h3 .title-ko { font-size: .85em; color: var(--ink-soft); }
 .featured-book .btnrow { justify-content: flex-start; margin-top: 1em; }
-/* 왼쪽 레일: 도서관 메뉴 + 검색 (광고 아님) — 넓은 화면에서만, 고정 표시라 스크롤해도 보임.
-   너비는 화면 양쪽 여백 안에서만 커집니다. 가운데 콘텐츠(최대 1080px)를 절대 덮지 않습니다.
-   1440px에서 여백은 한쪽 180px이므로 왼쪽 레일은 168px, 오른쪽 광고 레일은 168px까지만 들어갑니다. */
-.side-rail { position: fixed; top: 84px; left: 0; z-index: 40; display: none;
-  width: clamp(168px, calc((100vw - 1080px) / 2 - 12px), 220px);
-  max-height: calc(100vh - 104px); overflow: auto;
-  background: var(--surface); border: 1px solid var(--line); border-left: 0;
-  border-radius: 0 6px 6px 0; padding: 16px 14px; }
-.side-rail h2 { font-size: .95rem; margin: 0 0 .6em; }
-.rail-nav ul { list-style: none; padding: 0; margin: 0 0 1.2em; }
-.rail-nav a { display: block; text-decoration: none; padding: .5em .6em; border-radius: 4px; color: var(--ink); }
-.rail-nav a:hover { background: var(--surface-2); }
-.rail-nav a[aria-current="page"] { background: var(--navy); color: #fff; font-weight: 700; }
-.rail-search label { display: block; font-size: .95rem; font-weight: 700; color: var(--navy); margin-bottom: .4em; font-family: var(--serif); }
-.rail-search input { width: 100%; border: 1px solid var(--line); border-radius: 4px; padding: .5em .6em; background: #fff; min-height: 40px; margin-bottom: 8px; }
-.rail-search button { width: 100%; background: var(--gold); border: 0; color: #fff; border-radius: 4px; padding: .5em .6em; min-height: 40px; }
-.rail-readnow { margin: 1.2em 0 0; padding-top: 1em; border-top: 1px solid var(--line); font-size: .92rem; }
-.rail-readnow a { text-decoration: none; font-weight: 700; }
-/* 오른쪽 레일: 광고 예약 영역 (실제 광고 없음 — "광고 영역 · 준비 중" 표시만 있음) */
+/* 양쪽 레일: 광고 예약 영역 (실제 광고 없음 — "광고 영역 · 준비 중" 표시만 있음).
+   넓은 화면(1440px 이상)에서만 표시. 너비는 화면 양쪽 여백 안에서만 커집니다.
+   가운데 콘텐츠(최대 1080px)를 절대 덮지 않습니다. */
 .ad-rail { position: fixed; top: 140px; z-index: 40; display: none; width: 160px; max-height: calc(100vh - 170px); overflow: hidden; border: 1px dashed var(--line); border-radius: 6px; background: var(--surface-2); color: var(--ink-faint); align-items: center; justify-content: center; text-align: center; }
 .ad-rail .ad-label { writing-mode: vertical-rl; font-size: .8rem; letter-spacing: .18em; padding: 18px 0; }
+.ad-rail-left { left: 0; }
 .ad-rail-right { right: 0; }
 @media (min-width: 1440px) {
-  .side-rail { display: block; }
   .ad-rail { display: flex; width: clamp(120px, calc((100vw - 1080px) / 2 - 12px), 180px); }
 }
 .ad-bottom { border: 1px dashed var(--line); border-radius: 6px; background: var(--surface-2); color: var(--ink-faint); text-align: center; padding: 20px 12px; margin: 40px 0 0; font-size: .85rem; }
 /* 어두운 독서 화면에서도 광고 자리가 눈에 띄지 않게 */
 body.dark-reader .ad-bottom, body.dark-reader .ad-rail { background: #242420; border-color: #4a463c; color: #b8b09a; }
-body.dark-reader .side-rail { background: #242420; border-color: #4a463c; }
-body.dark-reader .side-rail h2, body.dark-reader .rail-search label { color: #e8d9a8; }
-body.dark-reader .rail-nav a { color: #e8e2d4; }
-body.dark-reader .rail-nav a:hover { background: #33332e; }
-body.dark-reader .rail-search input { background: #2a2a26; border-color: #4a463c; color: #e8e2d4; }
 @media (max-width: 768px) {
   .hero h1 { font-size: 1.85rem; }
   .featured-book { grid-template-columns: 1fr; gap: 18px; }
   .featured-book .cover { min-height: 200px; }
   .ad-bottom { padding: 12px; margin-top: 28px; font-size: .8rem; }
 }
+
+/* ---------- 라운드 4 (2026-12-04): 서체·통계·읽기 진행률·인쇄 ---------- */
+/* 도서관 규모 안내 줄 (홈 첫 화면 아래, 실제 데이터만 표시) */
+.library-stats { display: flex; flex-wrap: wrap; gap: 0; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 6px; margin: 28px 0 0; overflow: hidden; }
+.library-stats a { flex: 1 1 160px; text-align: center; text-decoration: none; padding: 16px 10px; color: var(--ink); }
+.library-stats a + a { border-left: 1px solid var(--line); }
+.library-stats a:hover { background: var(--surface-2); }
+.library-stats strong { display: block; font-family: var(--serif); font-size: 1.5rem; color: var(--navy); line-height: 1.2; }
+.library-stats span { font-size: .88rem; color: var(--ink-soft); }
+/* 읽기 진행률 표시줄 (독서 화면 전용, 헤더 바로 아래) */
+.reading-progress { position: fixed; top: 0; left: 0; height: 4px; width: 0; background: var(--gold);
+  z-index: 150; transition: width .1s linear; }
+body.dark-reader .reading-progress { background: var(--gold-soft); }
+/* 링크 복사 버튼 피드백 */
+.tool-btn.copied { background: var(--navy); color: #fff; border-color: var(--navy); }
+/* 인쇄: 본문만 깔끔하게 (헤더·도구·레일·광고·푸터·목차 숨김) */
+@media print {
+  .site-header, .reader-toolbar, .toc-sidebar, .ad-rail, .ad-bottom,
+  .site-footer, .chapter-nav, .fn-backdrop, .fn-popup, .reading-progress, .skip-link { display: none !important; }
+  body { background: #fff; color: #000; font-size: 12pt; }
+  .wrap { max-width: none; padding: 0; }
+  .reader-layout { display: block; }
+  .reader { max-width: none; padding: 0; }
+  .reader p.body, .parallel .col-en, .parallel .col-ko { font-size: 12pt; line-height: 1.8; text-align: left; }
+  a { color: #000; text-decoration: none; }
+  .footnotes-list { page-break-before: auto; }
+}
+
+/* ---------- 라운드 4 추가 수정 2 (2026-12-04): 장 이동 버튼 대비 ----------
+   .btn.ghost 기본 글자색(#f3ead8)은 어두운 히어로 배경용이라, 밝은 본문 위의 장 이동 버튼에서는 안 보였다.
+   장 이동 버튼만 범위를 지정해 고친다. 히어로의 .btn.ghost와 404 페이지(인라인 지정)는 그대로 둔다. */
+.chapter-nav .btn.ghost { color: var(--gold-text); border-color: var(--gold); background: var(--surface); }
+.chapter-nav .btn.ghost:hover { background: rgba(201,169,97,.15); color: var(--gold-text); }
+.chapter-nav .btn.ghost.disabled { opacity: .55; cursor: not-allowed; }
+body.dark-reader .chapter-nav .btn.ghost { color: #f3ead8; border-color: var(--gold-soft); background: transparent; }
+body.dark-reader .chapter-nav .btn.ghost:hover { background: rgba(201,169,97,.15); color: #fff; }
+
+/* ---------- 라운드 4 추가 수정 3 (2026-12-04): 독서 도구 모음 접기 ----------
+   접으면 접기 버튼 하나만 남는다. 접기 버튼은 JS가 있을 때만 보인다
+   (JS 꺼짐: 버튼이 안 보여 도구 모음은 항상 펼쳐진 상태). 접힌 상태는 localStorage에 저장된다. */
+.toolbar-toggle[hidden] { display: none; }
+.toolbar-toggle { margin-left: auto; }
+.reader-toolbar.collapsed > *:not(.toolbar-toggle) { display: none; }
+.reader-toolbar.collapsed { padding: 4px 0; }
+
+/* ---------- 라운드 4 긴급 수정 (2026-12-04): 다크 모드 대비 ----------
+   원인: 다크 모드(body.dark-reader)는 본문 글자색을 밝게 바꾸는데, 고정된 밝은 배경을 가진
+   요소(.notice, 각주 버튼, 대조 보기 한국어 칸 등)는 그대로 남아 글씨가 안 보였다.
+   아래 규칙은 다크 모드에서만 적용되며 라이트 모드는 그대로 둔다. */
+body.dark-reader .notice { background: #2a2a26; border-color: #4a463c; color: #e8e2d4; }
+body.dark-reader .notice.info { background: #232a30; border-color: #3d4a58; color: #e8e2d4; }
+body.dark-reader .notice strong { color: #e8d9a8; }
+body.dark-reader .fn-ref { color: #d8b96a; }
+body.dark-reader .fn-ref:hover { color: #ffffff; }
+body.dark-reader .parallel .col-ko { color: #b8b09a; }
+body.dark-reader .toc-sidebar a.disabled { color: #8a8378; }
+body.dark-reader .chapter-title { border-color: #4a463c; }
+body.dark-reader .footnotes-list { border-color: #4a463c; }

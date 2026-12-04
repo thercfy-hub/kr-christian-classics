@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1e2a3a">
 <title>문헌 읽기 — KR Christian Classics</title>
 <meta name="description" content="고전 문헌을 읽는 화면입니다. 목차 이동, 글자 크기·줄 간격 조절, 밝은/어두운 화면, 영어·한국어 대조, 각주 팝업을 제공합니다.">
 <link rel="canonical" href="https://thercfy-hub.github.io/kr-christian-classics/reader.html">
@@ -15,6 +16,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://thercfy-hub.github.io/kr-christian-classics/assets/images/og-image.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231e2a3a'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23c9a961' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head><body data-page="reader">
 <a class="skip-link" href="#main">본문으로 건너뛰기</a>
@@ -29,8 +33,9 @@
 <input type="search" name="q" placeholder="책·저자·주제 검색" aria-label="검색어">
 <button type="submit">검색</button></form>
 </div></header>
+<div class="reading-progress" id="readingProgress" role="progressbar" aria-label="읽은 분량" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
 <main id="main"><div class="wrap">
-<div class="reader-toolbar" role="toolbar" aria-label="독서 도구">
+<div class="reader-toolbar" id="readerToolbar" role="toolbar" aria-label="독서 도구">
 <button class="tool-btn" id="tocToggle" aria-expanded="true" aria-controls="tocSidebar">목차</button>
 <span class="small muted" id="positionLabel"></span><span class="spacer"></span>
 <button class="tool-btn" id="fontMinus" aria-label="글자 작게">A-</button><span class="small" id="fontSizeLabel">100%</span>
@@ -38,7 +43,9 @@
 <button class="tool-btn" id="lhMinus" aria-label="줄 간격 좁게">줄간격 -</button><span class="small" id="lineHeightLabel">1.9</span>
 <button class="tool-btn" id="lhPlus" aria-label="줄 간격 넓게">줄간격 +</button>
 <button class="tool-btn" id="darkToggle" aria-pressed="false">어두운 화면</button>
+<button class="tool-btn" id="copyLinkBtn">링크 복사</button>
 <span class="small muted" id="fn-hint">각주 번호를 누르면 팝업으로 각주를 볼 수 있습니다.</span>
+<button class="tool-btn toolbar-toggle" id="toolbarToggle" aria-expanded="true" aria-controls="readerToolbar" hidden>도구 접기 ▲</button>
 </div>
 <div class="reader-layout">
 <aside class="toc-sidebar" id="tocSidebar" aria-label="목차"><h2 id="tocHeading">목차 — 제1권</h2><ol id="tocList"></ol>
@@ -65,25 +72,7 @@
 <button class="fn-close" id="fnClose" aria-label="각주 팝업 닫기">×</button>
 <h3 id="fnNumber">각주</h3><div class="fn-body" id="fnText"></div>
 <div class="fn-actions"><a href="#" id="fnViewAll">각주 전체 보기 ↓</a></div></div></main>
-<aside class="side-rail" aria-label="도서관 메뉴와 검색">
-<nav class="rail-nav" aria-label="도서관 메뉴">
-<h2>도서관 메뉴</h2>
-<ul>
-<li><a href="index.html">홈</a></li>
-<li><a href="authors.html">저자별 도서관</a></li>
-<li><a href="books.html" aria-current="page">도서 목록</a></li>
-<li><a href="topics.html">주제별 탐색</a></li>
-<li><a href="bible.html">성경 구절 색인</a></li>
-<li><a href="about.html">소개</a></li>
-</ul>
-</nav>
-<form class="rail-search" role="search" aria-label="도서관 검색" action="search.html" method="get">
-<label for="railSearchQ">검색</label>
-<input type="search" id="railSearchQ" name="q" placeholder="책·저자·주제 검색" aria-label="검색어">
-<button type="submit">검색</button>
-</form>
-<p class="rail-readnow"><a href="reader.html?book=city-of-god&amp;ch=preface">지금 읽을 수 있는 책&nbsp;→</a></p>
-</aside>
+<div class="ad-rail ad-rail-left" aria-hidden="true"><span class="ad-label">광고 영역 · 준비 중</span></div>
 <div class="ad-rail ad-rail-right" aria-hidden="true"><span class="ad-label">광고 영역 · 준비 중</span></div>
 <div class="wrap"><div class="ad-bottom" aria-hidden="true"><span class="ad-label">광고 영역 · 준비 중</span></div></div>
 <footer class="site-footer"><div class="wrap"><div class="cols">
@@ -96,6 +85,7 @@
 </div><p class="copy">© 2026 KR Christian Classics. 본 사이트의 원문은 퍼블릭 도메인 자료를 사용합니다. 자세한 내용은 <a href="copyright.html">저작권 및 이용 안내</a>를 참조하세요.</p></div></footer>
 <script src="assets/js/app.js"></script>
 <script src="assets/js/reader.js"></script>
+<script src="assets/js/reader-extras.js"></script>
 <script>
 var t=document.getElementById("tocToggle"),s=document.getElementById("tocSidebar");
 t.addEventListener("click",function(){var hid=s.style.display==="none";s.style.display=hid?"":"none";t.setAttribute("aria-expanded",hid?"true":"false");});
