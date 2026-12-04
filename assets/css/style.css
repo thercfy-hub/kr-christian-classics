@@ -275,7 +275,8 @@ body.dark-reader .chapter-nav .btn.ghost:hover { background: rgba(201,169,97,.15
    접으면 접기 버튼 하나만 남는다. 접기 버튼은 JS가 있을 때만 보인다
    (JS 꺼짐: 버튼이 안 보여 도구 모음은 항상 펼쳐진 상태). 접힌 상태는 localStorage에 저장된다. */
 .toolbar-toggle[hidden] { display: none; }
-.toolbar-toggle { margin-left: auto; }
+/* 아주 작은 세모 버튼: 도구 모음 오른쪽 끝에 고정, 접으면 세모 하나만 남는다 */
+.toolbar-toggle { margin-left: auto; flex: none; min-height: 30px; min-width: 30px; padding: 2px 7px; font-size: .8rem; line-height: 1; color: var(--gold-text); }
 .reader-toolbar.collapsed > *:not(.toolbar-toggle) { display: none; }
 .reader-toolbar.collapsed { padding: 4px 0; }
 

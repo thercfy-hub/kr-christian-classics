@@ -14,7 +14,8 @@
     var applyToolbar = function () {
       tb.classList.toggle("collapsed", tbCollapsed);
       tbBtn.setAttribute("aria-expanded", tbCollapsed ? "false" : "true");
-      tbBtn.textContent = tbCollapsed ? "도구 열기 ▼" : "도구 접기 ▲";
+      tbBtn.setAttribute("aria-label", tbCollapsed ? "독서 도구 펼치기" : "독서 도구 접기");
+      tbBtn.textContent = tbCollapsed ? "▾" : "▴";
     };
     tbBtn.addEventListener("click", function () {
       tbCollapsed = !tbCollapsed;
