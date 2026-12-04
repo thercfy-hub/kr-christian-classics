@@ -197,3 +197,41 @@ body.dark-reader .toc-sidebar a:hover{background:#33332e}
   .fn-popup::before{content:"";display:block;width:44px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 10px}
   body{font-size:17px}
 }
+
+/* ---------- 홈페이지 개선 (2026-12-04): 타이포그래피·장식·추천·광고 자리 ---------- */
+/* 타이포그래피: 제목 줄바꿈 균형, 본문 행간 소폭 확대, 모바일 히어로 제목 */
+h1, h2, h3 { text-wrap: balance; }
+body { line-height: 1.75; }
+.card p { line-height: 1.75; }
+.section-head h2 { letter-spacing: .01em; }
+.hero h1 { line-height: 1.4; }
+/* 히어로 장식: 얇은 금색 선 + 마름모 (CSS만 사용, 이미지 없음) */
+.hero-ornament { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 0 0 1.1em; }
+.hero-ornament span { display: block; width: 76px; height: 1px; background: var(--gold-soft); }
+.hero-ornament i { width: 8px; height: 8px; background: var(--gold-soft); transform: rotate(45deg); }
+/* 읽을 수 있는 책 강조 카드 */
+.featured-book { display: grid; grid-template-columns: 240px 1fr; gap: 26px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 22px; }
+.featured-book .cover { height: auto; min-height: 240px; margin: 0; }
+.featured-book h3 .title-ko { font-size: .85em; color: var(--ink-soft); }
+.featured-book .btnrow { justify-content: flex-start; margin-top: 1em; }
+/* 광고 예약 영역 (실제 광고 없음 — "광고 영역 · 준비 중" 표시만 있음) */
+.ad-rail { position: fixed; top: 140px; z-index: 40; display: none; width: 160px; max-height: calc(100vh - 170px); overflow: hidden; border: 1px dashed var(--line); border-radius: 6px; background: var(--surface-2); color: var(--ink-faint); align-items: center; justify-content: center; text-align: center; }
+.ad-rail .ad-label { writing-mode: vertical-rl; font-size: .8rem; letter-spacing: .18em; padding: 18px 0; }
+.ad-rail-left { left: 0; }
+.ad-rail-right { right: 0; }
+@media (min-width: 1200px) {
+  /* 레일 너비는 화면 여백에 맞춰 48~160px로만 커집니다. 가운데 콘텐츠(최대 1080px)를 절대 덮지 않습니다. */
+  .ad-rail { display: flex; width: clamp(48px, calc((100vw - 1140px) / 2), 160px); }
+}
+@media (min-width: 1500px) {
+  .ad-rail .ad-label { writing-mode: horizontal-tb; letter-spacing: .05em; font-size: .85rem; padding: 0 10px; }
+}
+.ad-bottom { border: 1px dashed var(--line); border-radius: 6px; background: var(--surface-2); color: var(--ink-faint); text-align: center; padding: 20px 12px; margin: 40px 0 0; font-size: .85rem; }
+/* 어두운 독서 화면에서도 광고 자리가 눈에 띄지 않게 */
+body.dark-reader .ad-bottom, body.dark-reader .ad-rail { background: #242420; border-color: #4a463c; color: #b8b09a; }
+@media (max-width: 768px) {
+  .hero h1 { font-size: 1.85rem; }
+  .featured-book { grid-template-columns: 1fr; gap: 18px; }
+  .featured-book .cover { min-height: 200px; }
+  .ad-bottom { padding: 12px; margin-top: 28px; font-size: .8rem; }
+}

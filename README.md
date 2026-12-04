@@ -82,7 +82,7 @@ kr-christian-classics/
 
 ### 사이트 주소가 위와 다를 경우 바꿔야 할 곳
 
-- `sitemap.xml`과 `robots.txt`, 각 HTML의 `<link rel="canonical">`에 들어간 주소(`https://example.github.io/kr-christian-classics/`)를 실제 주소로 바꾸세요. 주소가 달라도 사이트는 동작하지만, 검색엔진 최적화를 위해 바꾸는 것이 좋습니다.
+- `sitemap.xml`과 `robots.txt`, 각 HTML의 `<link rel="canonical">`에는 실제 주소(`https://thercfy-hub.github.io/kr-christian-classics/`)가 들어 있습니다. 저장소 이름이 바뀌면 이 주소를 함께 바꾸세요.
 
 ## 새 저자를 추가하는 방법
 

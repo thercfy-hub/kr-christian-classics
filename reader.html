@@ -3,11 +3,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>문헌 읽기 — KR Christian Classics</title>
 <meta name="description" content="고전 문헌을 읽는 화면입니다. 목차 이동, 글자 크기·줄 간격 조절, 밝은/어두운 화면, 영어·한국어 대조, 각주 팝업을 제공합니다.">
-<link rel="canonical" href="https://example.github.io/kr-christian-classics/reader.html">
+<link rel="canonical" href="https://thercfy-hub.github.io/kr-christian-classics/reader.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="문헌 읽기 — KR Christian Classics">
 <meta property="og:description" content="고전 문헌을 읽는 화면입니다. 목차 이동, 글자 크기·줄 간격 조절, 밝은/어두운 화면, 영어·한국어 대조, 각주 팝업을 제공합니다.">
 <meta property="og:site_name" content="KR Christian Classics">
+<meta property="og:url" content="https://thercfy-hub.github.io/kr-christian-classics/reader.html">
+<meta property="og:image" content="https://thercfy-hub.github.io/kr-christian-classics/assets/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thercfy-hub.github.io/kr-christian-classics/assets/images/og-image.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231e2a3a'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23c9a961' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/css/style.css">
 </head><body data-page="reader">
@@ -19,7 +25,7 @@
 <a href="index.html">홈</a><a href="authors.html">저자별 도서관</a><a href="books.html">도서 목록</a>
 <a href="topics.html">주제별 탐색</a><a href="bible.html">성경 구절 색인</a><a href="about.html">소개</a>
 </nav>
-<form class="header-search" data-search role="search" aria-label="사이트 검색">
+<form class="header-search" data-search role="search" aria-label="사이트 검색" action="search.html" method="get">
 <input type="search" name="q" placeholder="책·저자·주제 검색" aria-label="검색어">
 <button type="submit">검색</button></form>
 </div></header>
@@ -35,13 +41,13 @@
 <span class="small muted" id="fn-hint">각주 번호를 누르면 팝업으로 각주를 볼 수 있습니다.</span>
 </div>
 <div class="reader-layout">
-<aside class="toc-sidebar" id="tocSidebar" aria-label="목차"><h2>목차 — 제1권</h2><ol id="tocList"></ol>
-<p class="small muted">발췌 범위: 서문·제1–3장. 제4장 이후는 준비 중입니다.</p>
-<p class="small"><a href="book.html?slug=city-of-god">← 도서 상세로 돌아가기</a></p></aside>
+<aside class="toc-sidebar" id="tocSidebar" aria-label="목차"><h2 id="tocHeading">목차 — 제1권</h2><ol id="tocList"></ol>
+<p class="small muted" id="tocScope">발췌 범위: 서문·제1–3장. 제4장 이후는 준비 중입니다.</p>
+<p class="small"><a id="bookBackLink" href="book.html?slug=city-of-god">← 도서 상세로 돌아가기</a></p></aside>
 <article class="reader">
-<h1>The City of God <span class="small muted">신국론</span></h1>
-<p class="byline">Augustine (어거스틴, 354–430) · Marcus Dods 영역본 (퍼블릭 도메인) · 발췌</p>
-<div class="notice info"><strong>발췌 안내:</strong> 이 화면은 『신국론』 제1권의 서문과 제1–3장 발췌만 제공합니다. 한국어 번역은 준비 중입니다.</div>
+<h1 id="bookH1">The City of God <span class="small muted">신국론</span></h1>
+<p class="byline" id="bookByline">Augustine (어거스틴, 354–430) · Marcus Dods 영역본 (퍼블릭 도메인) · 발췌</p>
+<div class="notice info" id="bookNotice"><strong>발췌 안내:</strong> 이 화면은 『신국론』 제1권의 서문과 제1–3장 발췌만 제공합니다. 한국어 번역은 준비 중입니다.</div>
 <div role="group" aria-label="언어 보기 방식" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:1em">
 <button class="tool-btn" data-lang-mode="ko" aria-pressed="false">한국어만 보기</button>
 <button class="tool-btn" data-lang-mode="en" aria-pressed="true">English만 보기</button>
@@ -52,13 +58,16 @@
 <div id="chapterBody"><p class="muted">본문을 불러오는 중입니다…</p></div>
 <div class="footnotes-list" id="footnotesList"></div>
 <nav class="chapter-nav" aria-label="장 이동"><a class="btn ghost" id="prevCh" href="#">← 이전</a><a class="btn ghost" id="nextCh" href="#">다음 →</a></nav>
-<p class="small muted">출처: Marcus Dods 영역본, <em>Nicene and Post-Nicene Fathers</em> Series I, Vol. II (CCEL / New Advent 게재본). 각주 중 “편집자 주”는 이 도서관에서 덧붙인 설명이며 어거스틴의 원문이 아닙니다.</p>
+<p class="small muted" id="bookSource">출처: Marcus Dods 영역본, <em>Nicene and Post-Nicene Fathers</em> Series I, Vol. II (CCEL / New Advent 게재본). 각주 중 “편집자 주”는 이 도서관에서 덧붙인 설명이며 어거스틴의 원문이 아닙니다.</p>
 </article></div></div>
 <div class="fn-backdrop" id="fnBackdrop" hidden></div>
 <div class="fn-popup" id="fnPopup" role="dialog" aria-modal="true" aria-labelledby="fnNumber" hidden>
 <button class="fn-close" id="fnClose" aria-label="각주 팝업 닫기">×</button>
 <h3 id="fnNumber">각주</h3><div class="fn-body" id="fnText"></div>
 <div class="fn-actions"><a href="#" id="fnViewAll">각주 전체 보기 ↓</a></div></div></main>
+<div class="ad-rail ad-rail-left" aria-hidden="true"><span class="ad-label">광고 영역 · 준비 중</span></div>
+<div class="ad-rail ad-rail-right" aria-hidden="true"><span class="ad-label">광고 영역 · 준비 중</span></div>
+<div class="wrap"><div class="ad-bottom" aria-hidden="true"><span class="ad-label">광고 영역 · 준비 중</span></div></div>
 <footer class="site-footer"><div class="wrap"><div class="cols">
 <div><h3>KR Christian Classics</h3><p>한국 기독교 고전 도서관 — 시대를 넘어 이어지는 신앙의 지혜.<br>
 기독교 고전 문헌의 보존, 번역, 검색, 열람 및 연구를 지원합니다.</p></div>

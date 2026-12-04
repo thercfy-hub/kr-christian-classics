@@ -3,11 +3,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>도서 목록 — KR Christian Classics</title>
 <meta name="description" content="한국 기독교 고전 도서관에 등록된 고전 문헌 목록입니다.">
-<link rel="canonical" href="https://example.github.io/kr-christian-classics/books.html">
+<link rel="canonical" href="https://thercfy-hub.github.io/kr-christian-classics/books.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="도서 목록 — KR Christian Classics">
 <meta property="og:description" content="한국 기독교 고전 도서관에 등록된 고전 문헌 목록입니다.">
 <meta property="og:site_name" content="KR Christian Classics">
+<meta property="og:url" content="https://thercfy-hub.github.io/kr-christian-classics/books.html">
+<meta property="og:image" content="https://thercfy-hub.github.io/kr-christian-classics/assets/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://thercfy-hub.github.io/kr-christian-classics/assets/images/og-image.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231e2a3a'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23c9a961' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/css/style.css">
 </head><body data-page="">
@@ -19,16 +25,19 @@
 <a href="index.html">홈</a><a href="authors.html">저자별 도서관</a><a href="books.html">도서 목록</a>
 <a href="topics.html">주제별 탐색</a><a href="bible.html">성경 구절 색인</a><a href="about.html">소개</a>
 </nav>
-<form class="header-search" data-search role="search" aria-label="사이트 검색">
+<form class="header-search" data-search role="search" aria-label="사이트 검색" action="search.html" method="get">
 <input type="search" name="q" placeholder="책·저자·주제 검색" aria-label="검색어">
 <button type="submit">검색</button></form>
 </div></header>
 <main id="main"><div class="wrap"><section class="block"><div class="section-head"><h2>도서 목록</h2></div>
 <p class="muted">현재 6권이 등록되어 있습니다. 어거스틴 『신국론』만 일부 본문을 열람할 수 있고, 나머지는 원문과 번역 모두 준비 중입니다.</p>
-<div class="filters"><label>저자 <select id="fAuthor"><option value="">전체</option></select></label>
-<label>주제 <select id="fTopic"><option value="">전체</option></select></label>
+<div class="filters"><label>저자 <select id="fAuthor"><option value="">전체</option><option value="augustine">Augustine</option><option value="luther">Martin Luther</option><option value="calvin">John Calvin</option><option value="owen">John Owen</option><option value="edwards">Jonathan Edwards</option><option value="hodge">Charles Hodge</option><option value="bavinck">Herman Bavinck</option><option value="kuyper">Abraham Kuyper</option><option value="berkhof">Louis Berkhof</option><option value="watson">Thomas Watson</option><option value="boston">Thomas Boston</option><option value="baxter">Richard Baxter</option><option value="bunyan">John Bunyan</option><option value="spurgeon">Charles Spurgeon</option><option value="wesley">John Wesley</option><option value="rutherford">Samuel Rutherford</option><option value="pink">A. W. Pink</option><option value="ryle">J. C. Ryle</option><option value="murray">Andrew Murray</option></select></label>
+<label>주제 <select id="fTopic"><option value="">전체</option><option value="신론">신론</option><option value="기독론">기독론</option><option value="성령론">성령론</option><option value="삼위일체">삼위일체</option><option value="구원론">구원론</option><option value="예정론">예정론</option><option value="칭의와 성화">칭의와 성화</option><option value="교회론">교회론</option><option value="종말론">종말론</option><option value="인간론">인간론</option><option value="죄와 타락">죄와 타락</option><option value="하나님의 섭리">하나님의 섭리</option><option value="성경론">성경론</option><option value="기도와 경건">기도와 경건</option><option value="청교도 신앙">청교도 신앙</option><option value="종교개혁">종교개혁</option></select></label>
 <label>상태 <select id="fStatus"><option value="">전체</option><option value="reading">열람 가능</option><option value="preparing">준비 중</option></select></label></div>
-<div class="grid" id="bookList"></div><div id="bookEmpty"></div></section></div></main>
+<div class="grid" id="bookList"><article class="card" data-author="augustine" data-status="reading" data-topics="하나님의 섭리,교회론,종말론,인간론"><div class="cover" role="img" aria-label="The City of God 표지 (텍스트 표지)"><div class="ct">The City of God</div><div class="rule"></div><div class="ca">Augustine</div></div><span class="badge ready">일부 열람 가능</span><h3><a href="book.html?slug=city-of-god">The City of God</a></h3><p class="meta">Augustine · c. 413–426</p><p>어거스틴이 410년 로마 함락 이후 기독교를 비난하던 이교도들에게 답하며, 하나님의 도성과 세상의 도성을 대조한 대표작이다. 이 사이트에서는 제1권 서문과 제1–…</p><p><a href="book.html?slug=city-of-god">자세히 보기 →</a></p></article><article class="card" data-author="calvin" data-status="preparing" data-topics="신론,구원론,예정론,칭의와 성화,교회론,성경론"><div class="cover" role="img" aria-label="Institutes of the Christian Religion 표지 (텍스트 표지)"><div class="ct">Institutes of the Christian Religion</div><div class="rule"></div><div class="ca">John Calvin</div></div><span class="badge prep">준비 중</span><h3><a href="book.html?slug=institutes">Institutes of the Christian Religion</a></h3><p class="meta">John Calvin · 1536 (초판), 1559 (최종판)</p><p>칼빈의 대표적 조직신학 저술. 원문과 한국어 번역 모두 준비 중이며, 아직 열람할 수 있는 본문이 없다.</p><p><a href="book.html?slug=institutes">자세히 보기 →</a></p></article><article class="card" data-author="owen" data-status="preparing" data-topics="칭의와 성화,죄와 타락,성령론,기도와 경건,청교도 신앙"><div class="cover" role="img" aria-label="Of the Mortification of Sin in Believers 표지 (텍스트 표지)"><div class="ct">Of the Mortification of Sin in Believers</div><div class="rule"></div><div class="ca">John Owen</div></div><span class="badge prep">준비 중</span><h3><a href="book.html?slug=mortification-of-sin">Of the Mortification of Sin in Believers</a></h3><p class="meta">John Owen · 1656</p><p>존 오웬의 대표적 성화론 저술. 원문과 한국어 번역 모두 준비 중이다.</p><p><a href="book.html?slug=mortification-of-sin">자세히 보기 →</a></p></article><article class="card" data-author="edwards" data-status="preparing" data-topics="구원론,인간론,성령론,기도와 경건"><div class="cover" role="img" aria-label="The Religious Affections 표지 (텍스트 표지)"><div class="ct">The Religious Affections</div><div class="rule"></div><div class="ca">Jonathan Edwards</div></div><span class="badge prep">준비 중</span><h3><a href="book.html?slug=religious-affections">The Religious Affections</a></h3><p class="meta">Jonathan Edwards · 1746</p><p>조나단 에드워즈가 참된 종교적 정서의 표지를 논한 저술. 원문과 한국어 번역 모두 준비 중이다.</p><p><a href="book.html?slug=religious-affections">자세히 보기 →</a></p></article><article class="card" data-author="bavinck" data-status="preparing" data-topics="신론,삼위일체,기독론,성령론,구원론,교회론,종말론"><div class="cover" role="img" aria-label="Reformed Dogmatics 표지 (텍스트 표지)"><div class="ct">Reformed Dogmatics</div><div class="rule"></div><div class="ca">Herman Bavinck</div></div><span class="badge prep">준비 중</span><h3><a href="book.html?slug=reformed-dogmatics">Reformed Dogmatics</a></h3><p class="meta">Herman Bavinck · 1895–1901</p><p>헤르만 바빙크의 대표적 조직신학. 원문과 한국어 번역 모두 준비 중이다.</p><p><a href="book.html?slug=reformed-dogmatics">자세히 보기 →</a></p></article><article class="card" data-author="watson" data-status="preparing" data-topics="신론,구원론,칭의와 성화,기도와 경건,청교도 신앙"><div class="cover" role="img" aria-label="A Body of Divinity 표지 (텍스트 표지)"><div class="ct">A Body of Divinity</div><div class="rule"></div><div class="ca">Thomas Watson</div></div><span class="badge prep">준비 중</span><h3><a href="book.html?slug=body-of-divinity">A Body of Divinity</a></h3><p class="meta">Thomas Watson · 1692</p><p>토마스 왓슨의 설교를 모아 웨스트민스터 소요리문답을 해설한 저술. 원문과 한국어 번역 모두 준비 중이다.</p><p><a href="book.html?slug=body-of-divinity">자세히 보기 →</a></p></article></div><div id="bookEmpty"></div></section></div></main>
+<div class="ad-rail ad-rail-left" aria-hidden="true"><span class="ad-label">광고 영역 · 준비 중</span></div>
+<div class="ad-rail ad-rail-right" aria-hidden="true"><span class="ad-label">광고 영역 · 준비 중</span></div>
+<div class="wrap"><div class="ad-bottom" aria-hidden="true"><span class="ad-label">광고 영역 · 준비 중</span></div></div>
 <footer class="site-footer"><div class="wrap"><div class="cols">
 <div><h3>KR Christian Classics</h3><p>한국 기독교 고전 도서관 — 시대를 넘어 이어지는 신앙의 지혜.<br>
 기독교 고전 문헌의 보존, 번역, 검색, 열람 및 연구를 지원합니다.</p></div>
@@ -39,24 +48,25 @@
 </div><p class="copy">© 2026 KR Christian Classics. 본 사이트의 원문은 퍼블릭 도메인 자료를 사용합니다. 자세한 내용은 <a href="copyright.html">저작권 및 이용 안내</a>를 참조하세요.</p></div></footer>
 <script src="assets/js/app.js"></script>
 <script>
-Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json"),KRCC.getJSON("data/topics.json")]).then(function(r){
- var books=r[0],authors=r[1],topics=r[2],byId={};authors.forEach(function(a){byId[a.id]=a;});
- var fa=document.getElementById("fAuthor"),ft=document.getElementById("fTopic");
- authors.forEach(function(a){var o=document.createElement("option");o.value=a.id;o.textContent=a.name;fa.appendChild(o);});
- topics.forEach(function(t){var o=document.createElement("option");o.value=t.name;o.textContent=t.name;ft.appendChild(o);});
- function render(){
-  var list=books.filter(function(b){
-   return (!fa.value||b.authorId===fa.value)&&(!ft.value||b.topics.indexOf(ft.value)!==-1)&&(!document.getElementById("fStatus").value||b.status===document.getElementById("fStatus").value);
+/* 도서 목록 필터: 위 HTML에 직접 렌더링된 카드를 data-* 속성으로 거릅니다. books.json을 다시 불러오지 않습니다. */
+(function () {
+  var fa = document.getElementById("fAuthor"), ft = document.getElementById("fTopic"),
+      fs = document.getElementById("fStatus"), empty = document.getElementById("bookEmpty");
+  function render() {
+    var shown = 0;
+    Array.prototype.forEach.call(document.querySelectorAll("#bookList .card"), function (c) {
+      var ok = (!fa.value || c.getAttribute("data-author") === fa.value)
+        && (!ft.value || (c.getAttribute("data-topics") || "").split(",").indexOf(ft.value) !== -1)
+        && (!fs.value || c.getAttribute("data-status") === fs.value);
+      c.style.display = ok ? "" : "none";
+      if (ok) shown++;
+    });
+    empty.innerHTML = shown ? "" : '<div class="empty">조건에 맞는 도서가 없습니다.</div>';
+  }
+  ["fAuthor", "fTopic", "fStatus"].forEach(function (id) {
+    document.getElementById(id).addEventListener("change", render);
   });
-  document.getElementById("bookList").innerHTML=list.map(function(b){
-   var a=byId[b.authorId]||{name:""};
-   var badge=b.status==="reading"?'<span class="badge ready">일부 열람 가능</span>':'<span class="badge prep">준비 중</span>';
-   return '<article class="card">'+KRCC.coverHTML(b,a.name)+badge+'<h3><a href="book.html?slug='+b.slug+'">'+b.title+'</a></h3><p class="meta">'+a.name+' · '+b.year+'</p><p>'+b.intro.slice(0,90)+'…</p><p><a href="book.html?slug='+b.slug+'">자세히 보기 →</a></p></article>';
-  }).join("");
-  document.getElementById("bookEmpty").innerHTML=list.length?"":'<div class="empty">조건에 맞는 도서가 없습니다.</div>';
- }
- ["fAuthor","fTopic","fStatus"].forEach(function(id){document.getElementById(id).addEventListener("change",render);});
- render();
-});
+  render();
+})();
 </script>
 </body></html>
