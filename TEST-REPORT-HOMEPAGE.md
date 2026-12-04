@@ -115,3 +115,52 @@ GitHub 푸시는 하지 않았음. 부모 에이전트가 검증 후 푸시.
 - **`.pages.yml` (CMS)**: 홈페이지 정적 렌더링과 충돌하지 않는다. 다만 CMS로 도서·저자를 고치면 홈 HTML은 자동으로 안 바뀌므로,
   CMS 편집 뒤에는 홈을 다시 렌더링(생성 스크립트 재실행)하는 절차가 필요하다. 생성 스크립트는 `/tmp/build_home.py`에 있으며,
   프로젝트에는 포함하지 않았다.
+
+---
+
+## 라운드 3 — 왼쪽 레일 메뉴+검색, 오른쪽 레일 광고 전용 (2026-12-04)
+
+사용자 결정: 왼쪽 레일 = 도서관 메뉴 + 검색, 오른쪽 레일 = 광고만. 왼쪽 광고 자리는 폐지.
+
+### 바꾼 것
+- **15개 HTML 전부** (`index.html`, `authors.html`, `author.html`, `books.html`, `book.html`, `topics.html`,
+  `topic.html`, `bible.html`, `search.html`, `reader.html`, `about.html`, `privacy.html`, `copyright.html`,
+  `contact.html`, `404.html`): 왼쪽 광고 div를 `<aside class="side-rail">`로 교체. 내용: 도서관 메뉴 6개
+  (홈·저자별 도서관·도서 목록·주제별 탐색·성경 구절 색인·소개), 검색 폼(`action="search.html" method="get"`,
+  input `name="q"`, `<label for="railSearchQ">`), "지금 읽을 수 있는 책 →" 링크
+  (`reader.html?book=city-of-god&ch=preface`, 라이브 기준 — 오웬은 준비 중). 현재 페이지는 메뉴에
+  `aria-current="page"` 표시(10개 페이지; 상세·검색·안내·404는 해당 메뉴 없음 또는 부모 메뉴 표시:
+  author→저자별 도서관, book/reader→도서 목록, topic→주제별 탐색).
+- **`assets/css/style.css`**: `.side-rail` 신규(고정 표시라 스크롤해도 보임, 헤더 아래 top 84px, 내부 스크롤 가능).
+  **분기점 1440px**: 그 아래에서는 양쪽 레일 전부 안 보임. 너비는 양쪽 여백 안에서만 커짐
+  (왼쪽 `clamp(168px, (100vw-1080px)/2 - 12px, 220px)`, 오른쪽 `clamp(120px, (100vw-1080px)/2 - 12px, 180px)`) —
+  가운데 콘텐츠(최대 1080px)를 절대 덮지 않음. 1440px에서 왼쪽 168px·오른쪽 168px, 1600px·1920px에서 왼쪽 220px·오른쪽 180px.
+  오른쪽 레일은 기존 "광고 영역 · 준비 중" 표시 그대로(실제 광고·애드센스 코드 없음). 다크 독서 모드에서 레일도 어둡게 표시.
+- **`README.md`**: 광고 자리 설명 갱신 — 광고 예약 자리는 오른쪽 레일 + 하단만, 왼쪽 레일은 메뉴+검색이라 광고를 넣지 않음.
+- **건드리지 않은 것**: `data/books.json`, `data/chapters/mortification-of-sin-book01.json`, `assets/js/app.js`,
+  `assets/js/reader.js` (수정 시간 Dec 4 00:00 / Dec 3 23:59 / Dec 4 00:00 / Dec 4 00:03 그대로 — 미승인 오웬 변경 포함).
+  독서 화면의 목차 사이드바는 그대로 둠(왼쪽 레일로 옮기지 않음).
+
+### 테스트 — 29/29 통과, 페이지 오류 0건 (Playwright + Chromium, 로컬 서버)
+- **HTTP 200: 20/20** (15개 HTML + CSS + sitemap + robots + og-image.png + 신국론 본문 JSON).
+- **1440px 홈**: 왼쪽 레일 보임(168px), 메뉴 6개 링크·href 전부 정확, `aria-current` 홈 표시, 오른쪽 광고 레일 보임(168px),
+  레일이 본문·히어로 제목을 가리지 않음, 가로 넘침 없음. 레일 검색 제출 → `search.html?q=오웬`. 메뉴 클릭 → 저자 페이지 이동,
+  `aria-current` 저자별 도서관으로 바뀜.
+- **1600px·1920px**: 왼쪽 220px·오른쪽 180px, 겹침·넘침 없음.
+- **1280px**: 양쪽 레일 전부 안 보임, 넘침 없음. **390px 모바일**: 레일 없음, 햄버거 메뉴 열림, 넘침 없음.
+- **독서 화면 1440px**: 왼쪽 레일 보임 + 목차 사이드바 그대로, 레일이 본문 문단 0개 가림, 각주 팝업 열림(z-index 300, 레일 40보다 위),
+  ESC 닫힘, 다크 모드에서 레일 어둡게 표시됨(배경 rgb(36,36,32)).
+- **JS 꺼짐 1440px**: 왼쪽 레일 보임, 메뉴 6개, 검색 폼 제출 → `search.html?q=칼빈` 이동.
+- **15개 페이지 전수**: 레일 완성(메뉴 6개 + 검색 + 지금 읽을 수 있는 책 링크) 15/15.
+- **정적 검사**: `example.github.io` 잔재 0건, `ad-rail-left` 잔재 0건(HTML·CSS 전부), `side-rail` 15개 HTML 전부 포함.
+- **2차 평가(스크롤)**: 맨 아래까지 내린 뒤에도 왼쪽 레일 보임(top 84px 유지), 푸터 글자를 가리지 않음, 아래쪽 광고 영역 보임.
+  이때 발견한 사소한 문제 1건 — "지금 읽을 수 있는 책 →"에서 화살표만 다음 줄로 넘어감 → `&nbsp;→`로 고침(15개 파일),
+  재확인 통과(링크가 레일 안에 들어감, 오류 0건).
+
+### 남은 한계 / 부모에게 넘길 것
+- **푸시 주의**: 이번에 바꾼 파일만 푸시할 것 — 15개 HTML + `assets/css/style.css` + `README.md` + 이 보고서.
+  `data/books.json`, `data/chapters/mortification-of-sin-book01.json`, `assets/js/app.js`, `assets/js/reader.js`는
+  미승인 오웬 변경이 들어 있으니 함께 푸시하면 안 된다.
+- **광고 코드 없음**: 오른쪽 레일·하단은 여전히 "준비 중" 표시만 있다. 애드센스 승인 후 코드를 넣고 다시 확인해야 한다.
+- **헤더 검색창 placeholder 잘림**(1440px에서 "책·저자·주제 검…"으로 보임)은 이전부터 있던 현상이라 이번에 건드리지 않았다.
+- **실기기·스크린 리더 실측 미실시**: Chromium 에뮬레이션까지만 확인했다.

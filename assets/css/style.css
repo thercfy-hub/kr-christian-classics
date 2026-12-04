@@ -214,21 +214,40 @@ body { line-height: 1.75; }
 .featured-book .cover { height: auto; min-height: 240px; margin: 0; }
 .featured-book h3 .title-ko { font-size: .85em; color: var(--ink-soft); }
 .featured-book .btnrow { justify-content: flex-start; margin-top: 1em; }
-/* 광고 예약 영역 (실제 광고 없음 — "광고 영역 · 준비 중" 표시만 있음) */
+/* 왼쪽 레일: 도서관 메뉴 + 검색 (광고 아님) — 넓은 화면에서만, 고정 표시라 스크롤해도 보임.
+   너비는 화면 양쪽 여백 안에서만 커집니다. 가운데 콘텐츠(최대 1080px)를 절대 덮지 않습니다.
+   1440px에서 여백은 한쪽 180px이므로 왼쪽 레일은 168px, 오른쪽 광고 레일은 168px까지만 들어갑니다. */
+.side-rail { position: fixed; top: 84px; left: 0; z-index: 40; display: none;
+  width: clamp(168px, calc((100vw - 1080px) / 2 - 12px), 220px);
+  max-height: calc(100vh - 104px); overflow: auto;
+  background: var(--surface); border: 1px solid var(--line); border-left: 0;
+  border-radius: 0 6px 6px 0; padding: 16px 14px; }
+.side-rail h2 { font-size: .95rem; margin: 0 0 .6em; }
+.rail-nav ul { list-style: none; padding: 0; margin: 0 0 1.2em; }
+.rail-nav a { display: block; text-decoration: none; padding: .5em .6em; border-radius: 4px; color: var(--ink); }
+.rail-nav a:hover { background: var(--surface-2); }
+.rail-nav a[aria-current="page"] { background: var(--navy); color: #fff; font-weight: 700; }
+.rail-search label { display: block; font-size: .95rem; font-weight: 700; color: var(--navy); margin-bottom: .4em; font-family: var(--serif); }
+.rail-search input { width: 100%; border: 1px solid var(--line); border-radius: 4px; padding: .5em .6em; background: #fff; min-height: 40px; margin-bottom: 8px; }
+.rail-search button { width: 100%; background: var(--gold); border: 0; color: #fff; border-radius: 4px; padding: .5em .6em; min-height: 40px; }
+.rail-readnow { margin: 1.2em 0 0; padding-top: 1em; border-top: 1px solid var(--line); font-size: .92rem; }
+.rail-readnow a { text-decoration: none; font-weight: 700; }
+/* 오른쪽 레일: 광고 예약 영역 (실제 광고 없음 — "광고 영역 · 준비 중" 표시만 있음) */
 .ad-rail { position: fixed; top: 140px; z-index: 40; display: none; width: 160px; max-height: calc(100vh - 170px); overflow: hidden; border: 1px dashed var(--line); border-radius: 6px; background: var(--surface-2); color: var(--ink-faint); align-items: center; justify-content: center; text-align: center; }
 .ad-rail .ad-label { writing-mode: vertical-rl; font-size: .8rem; letter-spacing: .18em; padding: 18px 0; }
-.ad-rail-left { left: 0; }
 .ad-rail-right { right: 0; }
-@media (min-width: 1200px) {
-  /* 레일 너비는 화면 여백에 맞춰 48~160px로만 커집니다. 가운데 콘텐츠(최대 1080px)를 절대 덮지 않습니다. */
-  .ad-rail { display: flex; width: clamp(48px, calc((100vw - 1140px) / 2), 160px); }
-}
-@media (min-width: 1500px) {
-  .ad-rail .ad-label { writing-mode: horizontal-tb; letter-spacing: .05em; font-size: .85rem; padding: 0 10px; }
+@media (min-width: 1440px) {
+  .side-rail { display: block; }
+  .ad-rail { display: flex; width: clamp(120px, calc((100vw - 1080px) / 2 - 12px), 180px); }
 }
 .ad-bottom { border: 1px dashed var(--line); border-radius: 6px; background: var(--surface-2); color: var(--ink-faint); text-align: center; padding: 20px 12px; margin: 40px 0 0; font-size: .85rem; }
 /* 어두운 독서 화면에서도 광고 자리가 눈에 띄지 않게 */
 body.dark-reader .ad-bottom, body.dark-reader .ad-rail { background: #242420; border-color: #4a463c; color: #b8b09a; }
+body.dark-reader .side-rail { background: #242420; border-color: #4a463c; }
+body.dark-reader .side-rail h2, body.dark-reader .rail-search label { color: #e8d9a8; }
+body.dark-reader .rail-nav a { color: #e8e2d4; }
+body.dark-reader .rail-nav a:hover { background: #33332e; }
+body.dark-reader .rail-search input { background: #2a2a26; border-color: #4a463c; color: #e8e2d4; }
 @media (max-width: 768px) {
   .hero h1 { font-size: 1.85rem; }
   .featured-book { grid-template-columns: 1fr; gap: 18px; }
