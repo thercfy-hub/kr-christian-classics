@@ -226,6 +226,19 @@ body { line-height: 1.75; }
   .ad-rail { display: flex; width: clamp(120px, calc((100vw - 1080px) / 2 - 12px), 180px); }
 }
 .ad-bottom { border: 1px dashed var(--line); border-radius: 6px; background: var(--surface-2); color: var(--ink-faint); text-align: center; padding: 20px 12px; margin: 40px 0 0; font-size: .85rem; }
+/* ---------- 하단 고정 광고 (2026-12-04, 사용자 요청) ----------
+   1440px 미만(양쪽 레일이 안 보이는 화면)에서만 표시. 작게 화면 아래쪽에
+   고정돼 스크롤 중에도 보인다. 닫기(×)를 누르면 사라지고 아래 여백도 없어진다.
+   1440px 이상에서는 기존 아래쪽 광고(.ad-bottom)를 쓴다. */
+.ad-sticky-bottom { display: none; }
+.ad-sticky-close { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); background: none; border: 0; font-size: 1.2rem; line-height: 1; min-height: 36px; min-width: 36px; color: var(--ink-faint); cursor: pointer; }
+@media (max-width: 1439px) {
+  .ad-sticky-bottom { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; min-height: 52px; align-items: center; justify-content: center; border-top: 1px dashed var(--line); background: var(--surface-2); color: var(--ink-faint); font-size: .85rem; padding: 8px 48px 8px 12px; }
+  .ad-bottom { display: none; }
+  body { padding-bottom: 64px; }
+  body.no-sticky-ad { padding-bottom: 0; }
+}
+body.dark-reader .ad-sticky-bottom { background: #242420; border-color: #4a463c; color: #b8b09a; }
 /* 어두운 독서 화면에서도 광고 자리가 눈에 띄지 않게 */
 body.dark-reader .ad-bottom, body.dark-reader .ad-rail { background: #242420; border-color: #4a463c; color: #b8b09a; }
 @media (max-width: 768px) {
@@ -252,7 +265,7 @@ body.dark-reader .reading-progress { background: var(--gold-soft); }
 .tool-btn.copied { background: var(--navy); color: #fff; border-color: var(--navy); }
 /* 인쇄: 본문만 깔끔하게 (헤더·도구·레일·광고·푸터·목차 숨김) */
 @media print {
-  .site-header, .reader-toolbar, .toc-sidebar, .ad-rail, .ad-bottom,
+  .site-header, .reader-toolbar, .toc-sidebar, .ad-rail, .ad-bottom, .ad-sticky-bottom,
   .site-footer, .chapter-nav, .fn-backdrop, .fn-popup, .reading-progress, .skip-link { display: none !important; }
   body { background: #fff; color: #000; font-size: 12pt; }
   .wrap { max-width: none; padding: 0; }
