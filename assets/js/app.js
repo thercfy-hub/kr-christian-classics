@@ -46,11 +46,14 @@
       return;
     }
     meta.textContent = "“" + q + "” 검색 중…";
+    /* NOTE (2026-12-06): CCEL 42권의 장 JSON은 총 약 74MB라서 본문 전문 검색용으로
+       여기에 바로 올리지 않았습니다. 도서·저자·주제·소개글 검색은 books.json으로 48권
+       전부를 찾습니다. 42권 본문 전문 검색을 원하면 가벼운 별도 색인이 필요합니다. */
     Promise.all([
       getJSON("data/books.json"), getJSON("data/authors.json"),
       getJSON("data/topics.json"), getJSON("data/chapters/city-of-god-book01.json")
     ]).then(function (res) {
-      var books = res[0], authors = res[1], topics = res[2], ch = res[3];
+      var books = res[0], authors = res[1], topics = res[2], chFiles = [res[3]];
       var authorById = {}; authors.forEach(function (a) { authorById[a.id] = a; });
       var nq = norm(q), results = [];
       books.forEach(function (b) {
@@ -73,18 +76,20 @@
             link: "topic.html?topic=" + encodeURIComponent(t.name) });
         }
       });
-      ch.chapters.forEach(function (c) {
-        c.paragraphs.forEach(function (p) {
-          if (norm(p.en).indexOf(nq) !== -1 || (p.refs || []).some(function (r) { return norm(r).indexOf(nq) !== -1; })) {
-            results.push({ kind: "본문", title: "The City of God — " + c.n + " " + c.title,
-              sub: "문단 " + p.id, text: p.en.slice(0, 220) + "…",
-              link: "reader.html?book=city-of-god&ch=" + c.key + "#" + p.id });
-          }
+      chFiles.forEach(function (ch) {
+        ch.chapters.forEach(function (c) {
+          c.paragraphs.forEach(function (p) {
+            if (norm(p.en).indexOf(nq) !== -1 || (p.refs || []).some(function (r) { return norm(r).indexOf(nq) !== -1; })) {
+              results.push({ kind: "본문", title: ch.bookTitle + " — " + c.n + " " + c.title,
+                sub: "문단 " + p.id, text: p.en.slice(0, 220) + "…",
+                link: "reader.html?book=" + ch.book + "&ch=" + c.key + "#" + p.id });
+            }
+          });
         });
       });
       meta.textContent = "“" + q + "” — " + results.length + "건";
       if (!results.length) {
-        out.innerHTML = '<div class="empty"><p>검색 결과가 없습니다.</p><p class="small">다른 검색어를 입력해 보세요. 현재 검색 대상은 등록된 도서 6권, 저자 19명, 주제 16개와 『신국론』 제1권 발췌 본문입니다.</p></div>';
+        out.innerHTML = '<div class="empty"><p>검색 결과가 없습니다.</p><p class="small">다른 검색어를 입력해 보세요. 현재 검색 대상은 등록된 도서 48권, 저자 23명, 주제 16개와 『신국론』 제1권 발췌 본문입니다. CCEL 42권은 제목·저자·주제·소개글로 검색할 수 있습니다.</p></div>';
         return;
       }
       out.innerHTML = results.map(function (r) {

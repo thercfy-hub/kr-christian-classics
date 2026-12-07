@@ -49,7 +49,7 @@
   function paraBody(text, p) {
     return refLinks(text).replace(/\{\{fn:(\d+)\}\}/g, function (m, n) {
       return '<button type="button" class="fn-ref" data-fn="' + n + '" data-para="' + p.id + '" id="ref-' + p.id + '-fn' + n + '" aria-label="각주 ' + n + ' 보기" aria-describedby="fn-hint">' + n + '</button>';
-    });
+    }).replace(/\n/g, "<br>");
   }
   function koPendingHTML(p) {
     return '<strong>한국어 번역 준비 중</strong><br><span class="small">이 문단(' + p.id + ')의 한국어 번역은 아직 준비되지 않았습니다. 영어 원문은 “English만 보기” 또는 “나란히 보기”에서 읽을 수 있습니다.</span>';
@@ -177,11 +177,47 @@
   });
 
   applyPrefs();
+  /* The static header in reader.html is the City of God one. For any other
+     book, fill the header from books.json / authors.json + the chapter file,
+     so the reader never shows the wrong book's title or author. */
+  function fillHeader(book, author) {
+    if (!book) return;
+    var h1 = $("#bookH1");
+    if (h1) h1.innerHTML = esc(data.bookTitle) + ' <span class="small muted">' + esc(data.bookTitleKo || "") + "</span>";
+    var by = $("#bookByline");
+    if (by) by.textContent = (author ? author.name + " (" + author.nameKo + ", " + author.years + ")" : "") + " · " + book.source + " · " + (data.volumeLabel || "");
+    var nt = $("#bookNotice");
+    if (nt) {
+      var hasKo = book.languages && book.languages.indexOf("ko") !== -1;
+      var koNote = hasKo ? "한국어 번역과 영어 원문을 함께 제공합니다." : "한국어 번역은 준비 중입니다.";
+      if (data.excerptNote === "전권 전문") {
+        nt.innerHTML = "<strong>전권 안내:</strong> 이 화면은 『" + esc(data.bookTitleKo || data.bookTitle) + "』 전권을 제공합니다. " + koNote;
+      } else {
+        nt.innerHTML = "<strong>발췌 안내:</strong> 이 화면은 『" + esc(data.bookTitleKo || data.bookTitle) + "』 " + esc(data.volumeLabel || "") + "의 " + esc(data.excerptNote || "") + "만 제공합니다. " + koNote;
+      }
+    }
+    var th = $("#tocHeading");
+    if (th) th.textContent = "목차 — " + (data.volumeLabel || "");
+    var ts = $("#tocScope");
+    if (ts) ts.textContent = data.nextNote ? data.excerptNote + ". " + data.nextNote : (data.excerptNote || "") + ".";
+    var bl = $("#bookBackLink");
+    if (bl) bl.href = "book.html?slug=" + bookSlug;
+    var sc = $("#bookSource");
+    if (sc) sc.textContent = "출처: " + book.source + ". 판본: " + (book.edition || "") + ".";
+  }
   /* Chapter file follows the book slug: data/chapters/<slug>-book01.json.
      Adding a new book needs no JS change — just add its JSON file in that name. */
   var chapterFile = "data/chapters/" + bookSlug + "-book01.json";
   window.KRCC.getJSON(chapterFile).then(function (d) {
     data = d; renderChapter();
+    if (bookSlug !== "city-of-god") {
+      Promise.all([window.KRCC.getJSON("data/books.json"), window.KRCC.getJSON("data/authors.json")]).then(function (res) {
+        var book = null, author = null;
+        res[0].forEach(function (b) { if (b.slug === bookSlug) book = b; });
+        if (book) res[1].forEach(function (a) { if (a.id === book.authorId) author = a; });
+        fillHeader(book, author);
+      }).catch(function () {});
+    }
   }).catch(function () {
     $("#chapterBody").innerHTML = '<div class="empty">본문 데이터를 불러오지 못했습니다. 이 책의 본문 파일(' + chapterFile + ')이 아직 준비되지 않았을 수 있습니다.</div>';
   });

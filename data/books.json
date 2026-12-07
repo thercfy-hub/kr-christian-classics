@@ -211,5 +211,4246 @@
     "refs": [],
     "languages": [],
     "koStatus": "준비 중"
+  },
+  {
+    "slug": "life-of-john-flavel",
+    "title": "Life of the late Rev. Mr. John Flavel",
+    "titleKo": "고 존 플라벨 목사의 생애",
+    "authorId": "flavel",
+    "year": "1691",
+    "yearNote": "플라벨 사후 출간된 전기로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "존 플라벨의 생애와 사역을 기록한 전기이다. 그의 가정, 회심, 목회, 박해와 투옥, 그리고 죽음에 이르기까지의 삶을 전한다.",
+    "toc": [
+      {
+        "n": "제1장",
+        "title": "The Life of the Late Rev. Mr. John Flavel",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "청교도 신앙",
+      "인간론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "christ-altogether-lovely",
+    "title": "Christ Altogether Lovely",
+    "titleKo": "전적으로 사랑스러운 그리스도",
+    "authorId": "flavel",
+    "year": "1671",
+    "yearNote": "생명수의 샘 설교와 함께 전해진 설교로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "아가 5장 16절을 본문으로 그리스도의 사랑스러움을 설교한 책이다. 그리스도의 위격, 직분, 관계 안에서 그분의 아름다움을 전한다.",
+    "toc": [
+      {
+        "n": "제1장",
+        "title": "Christ is to be Loved",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "APPLICATION",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "기독론",
+      "구원론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "godhood-of-god",
+    "title": "Godhood of God",
+    "titleKo": "하나님의 하나님 되심",
+    "authorId": "pink",
+    "year": "1930",
+    "yearNote": "1930년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "하나님의 절대적 하나님 되심(신성)을 다룬 책이다. 창조, 섭리, 성경, 구원 안에서 드러나는 하나님의 주권을 설명한다.",
+    "toc": [
+      {
+        "n": "머리말",
+        "title": "Front Matter",
+        "ready": true
+      },
+      {
+        "n": "서론",
+        "title": "Introduction",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "1. The Absolute Godhood of God is Seen in Creation",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "2. The Absolute Godhood of God is Seen in Administration",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "3. The Absolute Godhood of God is Seen in Giving of the Scriptures",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "4. The Absolute Godhood of God is Seen in Salvation",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "신론",
+      "하나님의 섭리"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "tithing",
+    "title": "Tithing",
+    "titleKo": "십일조",
+    "authorId": "pink",
+    "year": "1931",
+    "yearNote": "1931년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "십일조의 성경적 근거와 실천을 다룬 책이다. 십일조가 오늘날 성도에게도 유효한지 논한다.",
+    "toc": [
+      {
+        "n": "제1장",
+        "title": "Part 1",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Part 2",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "성경론",
+      "기도와 경건"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "law-and-the-saint",
+    "title": "Law and the Saint",
+    "titleKo": "율법과 성도",
+    "authorId": "pink",
+    "year": "1943",
+    "yearNote": "1943년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "율법과 성도의 관계를 다룬 책이다. 율법의 용도와 성도의 삶에서의 자리를 설명한다.",
+    "toc": [
+      {
+        "n": "머리말",
+        "title": "Front Matter",
+        "ready": true
+      },
+      {
+        "n": "서론",
+        "title": "Introduction",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "The Negative Side",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "The Positive Side",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "칭의와 성화",
+      "성경론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "true-vine",
+    "title": "True Vine: Meditations for a Month on John 15:1-16",
+    "titleKo": "참 포도나무",
+    "authorId": "murray",
+    "year": "1897",
+    "yearNote": "1897년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "요한복음 15장 1–16절을 한 달간 묵상하도록 쓴 책이다. 참 포도나무이신 그리스도 안에 거하는 삶을 다룬다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page",
+        "ready": true
+      },
+      {
+        "n": "서문",
+        "title": "Preface",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "The Vine",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "The Husbandman",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "The Branch",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "The Fruit",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "More Fruit",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "The Cleansing",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "The Pruning Knife",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "Abide",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "Except Ye Abide",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "The Vine",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "Ye The Branches",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "Much Fruit",
+        "ready": true
+      },
+      {
+        "n": "제13장",
+        "title": "You Can Do Nothing",
+        "ready": true
+      },
+      {
+        "n": "제14장",
+        "title": "Withered Branches",
+        "ready": true
+      },
+      {
+        "n": "제15장",
+        "title": "Whatsoever Ye Will",
+        "ready": true
+      },
+      {
+        "n": "제16장",
+        "title": "If Ye Abide",
+        "ready": true
+      },
+      {
+        "n": "제17장",
+        "title": "The Father Glorified",
+        "ready": true
+      },
+      {
+        "n": "제18장",
+        "title": "True Disciples",
+        "ready": true
+      },
+      {
+        "n": "제19장",
+        "title": "The Wonderful Love",
+        "ready": true
+      },
+      {
+        "n": "제20장",
+        "title": "Abide In My Love",
+        "ready": true
+      },
+      {
+        "n": "제21장",
+        "title": "Obey And Abide",
+        "ready": true
+      },
+      {
+        "n": "제22장",
+        "title": "Ye, Even As I",
+        "ready": true
+      },
+      {
+        "n": "제23장",
+        "title": "Joy",
+        "ready": true
+      },
+      {
+        "n": "제24장",
+        "title": "Love One Another",
+        "ready": true
+      },
+      {
+        "n": "제25장",
+        "title": "Even As I Have Loved You",
+        "ready": true
+      },
+      {
+        "n": "제26장",
+        "title": "Christ's Friendship: Its Origin",
+        "ready": true
+      },
+      {
+        "n": "제27장",
+        "title": "Christ's Friendship: Its Evidence",
+        "ready": true
+      },
+      {
+        "n": "제28장",
+        "title": "Christ's Friendship: Its Intimacy",
+        "ready": true
+      },
+      {
+        "n": "제29장",
+        "title": "Election",
+        "ready": true
+      },
+      {
+        "n": "제30장",
+        "title": "Abiding Fruit",
+        "ready": true
+      },
+      {
+        "n": "제31장",
+        "title": "Prevailing Prayer",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "기독론",
+      "칭의와 성화",
+      "기도와 경건"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "lords-table",
+    "title": "Lord's Table",
+    "titleKo": "주의 식탁",
+    "authorId": "murray",
+    "year": "1896",
+    "yearNote": "1896년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "주의 식탁(성찬)에 참여하는 신자의 준비와 묵상을 다룬 책이다. 성찬 주간의 매일 묵상을 제공한다.",
+    "toc": [
+      {
+        "n": "서문",
+        "title": "Preface",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Part I: The Week before the Supper",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Part II: The Communion Sabbath",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "Part III: The Week after the Supper",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "Appendix",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "기도와 경건",
+      "교회론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "deeper-christian-life",
+    "title": "Deeper Christian Life",
+    "titleKo": "더 깊은 그리스도인의 삶",
+    "authorId": "murray",
+    "year": "1895",
+    "yearNote": "1895년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "더 깊은 그리스도인의 삶으로 들어가는 길을 다룬 책이다. 전적 헌신과 성령 충만을 통한 성장의 비결을 전한다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "I. Daily Fellowship with God",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "II. Privilege and Experience",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "III. Carnal or Spiritual?",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "IV. Out of and Into",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "V. The Blessing Secured",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "VI. The Presence of Christ",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "VII. A Word to Workers",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "Consecration",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "칭의와 성화",
+      "성령론",
+      "기도와 경건"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "masters-indwelling",
+    "title": "Master's Indwelling",
+    "titleKo": "주님의 내주하심",
+    "authorId": "murray",
+    "year": "1895",
+    "yearNote": "1895년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "그리스도께서 신자 안에 내주하시는 생애를 다룬 책이다. 내주하시는 주님과의 교제를 통한 승리의 삶을 전한다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "I. CARNAL CHRISTIANS.",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "II. THE SELF LIFE.",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "III. WAITING ON GOD",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "IV. ENTRANCE INTO REST.",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "V. THE KINGDOM FIRST.",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "VI. CHRIST OUR LIFE.",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "VII. CHRIST'S HUMILITY OUR SALVATION.",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "VIII. THE COMPLETE SURRENDER.",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "IX. DEAD WITH CHRIST.",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "X. JOY IN THE HOLY GHOST.",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "XI. TRIUMPH OF FAITH.",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "XII. THE SOURCE OF POWER IN PRAYER.",
+        "ready": true
+      },
+      {
+        "n": "제13장",
+        "title": "XIII. THAT GOD MAY BE ALL IN ALL.",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "성령론",
+      "칭의와 성화"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "comfort-for-christians",
+    "title": "Comfort for Christians",
+    "titleKo": "그리스도인을 위한 위로",
+    "authorId": "pink",
+    "year": "1923",
+    "yearNote": "1923년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "고난당하는 그리스도인들을 위로하는 핑크의 책이다. 하나님의 주권적 섭리 안에서 찾는 위로를 전한다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page",
+        "ready": true
+      },
+      {
+        "n": "서론",
+        "title": "Introduction",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Chapter 1. No Condemnation",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Chapter 2. The Christian's Assurance",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "Chapter 3. Sufferings Compensated",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "Chapter 4. The Great Giver",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "Chapter 5. The Divine Rememberer",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "Chapter 6. Tried by Fire",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "Chapter 7. Divine Chastisement",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "Chapter 8. Divine Chastisement",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "Chapter 9. God's Inheritance",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "Chapter 10. God Securing His Inheritance",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "Chapter 11. Mourning",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "Chapter 12. Hungering",
+        "ready": true
+      },
+      {
+        "n": "제13장",
+        "title": "Chapter 13. Heart Purity",
+        "ready": true
+      },
+      {
+        "n": "제14장",
+        "title": "Chapter 14. The Beatitudes and Christ",
+        "ready": true
+      },
+      {
+        "n": "제15장",
+        "title": "Chapter 15. Affliction and Glory",
+        "ready": true
+      },
+      {
+        "n": "제16장",
+        "title": "Chapter 16. Contentment",
+        "ready": true
+      },
+      {
+        "n": "제17장",
+        "title": "Chapter 17. Precious Death",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "하나님의 섭리",
+      "구원론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "divine-inspiration-of-the-bible",
+    "title": "Divine Inspiration of the Bible",
+    "titleKo": "성경의 신적 영감",
+    "authorId": "pink",
+    "year": "1917",
+    "yearNote": "1917년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "성경의 신적 영감과 그 권위를 다룬 책이다. 성경이 하나님의 말씀임을 성경적으로 변증한다.",
+    "toc": [
+      {
+        "n": "머리말",
+        "title": "Front Matter",
+        "ready": true
+      },
+      {
+        "n": "표제",
+        "title": "Title",
+        "ready": true
+      },
+      {
+        "n": "서론",
+        "title": "Introduction",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "There Is a Presumption in Favor of the Bible",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "The Perennial Freshness of the Bible Bears Witness to its Divine Inspirer",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "The Unmistakable Honesty of the Writers of the Bible Attests to its Heavenly Origin",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "The Character of its Teachings Evidences the Divine Authorship of the Bible",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "The Fulfilled Prophecies of the Bible Bespeak the Omniscience of its Author",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "The Typical Significance of the Scriptures Declare Their Divine Authorship",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "The Wonderful Unity of the Bible Attests its Divine Authorship",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "The Marvelous Influence of the Bible Declares its Super-Human Character",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "The Miraculous Power of the Bible Shows Forth That its Inspirer Is the Almighty",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "The Completeness of the Bible Demonstrates its Divine Perfection",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "The Indestructibility of the Bible Is a Proof that its Author Is Divine",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "Inward Confirmation of the Veracity of the Scriptures",
+        "ready": true
+      },
+      {
+        "n": "제13장",
+        "title": "Verbal Inspiration",
+        "ready": true
+      },
+      {
+        "n": "제14장",
+        "title": "Application of the Argument",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "성경론",
+      "신론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "doctrine-of-justification",
+    "title": "Doctrine of Justification",
+    "titleKo": "칭의의 교리",
+    "authorId": "pink",
+    "year": "1949",
+    "yearNote": "1949년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "칭의의 교리를 성경적으로 다룬 책이다. 믿음으로 말미암는 칭의의 본질과 그 근거를 설명한다.",
+    "toc": [
+      {
+        "n": "머리말",
+        "title": "Front Matter",
+        "ready": true
+      },
+      {
+        "n": "표제",
+        "title": "Title Page",
+        "ready": true
+      },
+      {
+        "n": "서론",
+        "title": "1. Introduction",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "2. Its Meaning",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "3. Its Problem",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "4. Its Basis",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "5. Its Nature",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "6. Its Source",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "7. Its Objects",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "8. Its Instrument",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "9. Its Evidence",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "10. Its Results",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "칭의와 성화",
+      "구원론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "school-of-obedience",
+    "title": "School of Obedience",
+    "titleKo": "순종의 학교",
+    "authorId": "murray",
+    "year": "1898",
+    "yearNote": "1898년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "순종의 학교에서 배우는 그리스도인의 순종을 다룬 책이다. 순종이 가져오는 복과 그 실천을 설명한다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page",
+        "ready": true
+      },
+      {
+        "n": "서문",
+        "title": "Preface",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "I. Obedience: Its place in Holy Scripture",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "II. The obedience of Christ",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "III. The secret of true obedience",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "IV. The morning watch in the life of obedience",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "V. The entrance to the life of full obedience",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "VI. The obedience of faith",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "VII. The school of obedience",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "VIII. Obedience to the last command",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "Note on the morning watch",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "칭의와 성화",
+      "기도와 경건"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "waiting-on-god",
+    "title": "Waiting On God!",
+    "titleKo": "하나님을 기다림",
+    "authorId": "murray",
+    "year": "1895",
+    "yearNote": "1895년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "하나님을 기다리는 삶의 복과 실천을 다룬 책이다. 매일의 기다림을 통해 하나님과의 깊은 교제를 전한다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page",
+        "ready": true
+      },
+      {
+        "n": "서론",
+        "title": "Introduction",
+        "ready": true
+      },
+      {
+        "n": "서문",
+        "title": "PREFACE",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "1.  The God of Our Salvation.",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "2.  The Keynote of Life.",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "3.  The True Place of the Creature.",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "4.  For Supplies.",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "5.  For Instruction.",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "6.  For All Saints",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "7.  A Plea in Prayer",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "8.  Strong and of Good Courage",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "9.  With the Heart",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "10.  In Humble Fear and Hope",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "11.  Patiently",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "12.  Keeping His Ways",
+        "ready": true
+      },
+      {
+        "n": "제13장",
+        "title": "13.  For More Than We Know",
+        "ready": true
+      },
+      {
+        "n": "제14장",
+        "title": "14.  The Way to the New Song",
+        "ready": true
+      },
+      {
+        "n": "제15장",
+        "title": "15.  For His Counsel",
+        "ready": true
+      },
+      {
+        "n": "제16장",
+        "title": "16.  For His Light in the Heart",
+        "ready": true
+      },
+      {
+        "n": "제17장",
+        "title": "17.  In Times of Darkness",
+        "ready": true
+      },
+      {
+        "n": "제18장",
+        "title": "18.  To Reveal Himself",
+        "ready": true
+      },
+      {
+        "n": "제19장",
+        "title": "19.  As a God of Judgment",
+        "ready": true
+      },
+      {
+        "n": "제20장",
+        "title": "20.  Who Waits on Us",
+        "ready": true
+      },
+      {
+        "n": "제21장",
+        "title": "21.  The Almighty One",
+        "ready": true
+      },
+      {
+        "n": "제22장",
+        "title": "22.  Its Certainty of Blessing",
+        "ready": true
+      },
+      {
+        "n": "제23장",
+        "title": "23.  For Unlooked-for Things",
+        "ready": true
+      },
+      {
+        "n": "제24장",
+        "title": "24.  To Know His Goodness",
+        "ready": true
+      },
+      {
+        "n": "제25장",
+        "title": "25.  Quietly",
+        "ready": true
+      },
+      {
+        "n": "제26장",
+        "title": "26.  In Holy Expectancy",
+        "ready": true
+      },
+      {
+        "n": "제27장",
+        "title": "27.  For Redemption",
+        "ready": true
+      },
+      {
+        "n": "제28장",
+        "title": "28.  For the Coming of His Son",
+        "ready": true
+      },
+      {
+        "n": "제29장",
+        "title": "29.  For the Promise of the Father",
+        "ready": true
+      },
+      {
+        "n": "제30장",
+        "title": "30.  Continually",
+        "ready": true
+      },
+      {
+        "n": "제31장",
+        "title": "Moment by Moment",
+        "ready": true
+      },
+      {
+        "n": "제32장",
+        "title": "31.  Only",
+        "ready": true
+      },
+      {
+        "n": "제33장",
+        "title": "NOTE",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "기도와 경건",
+      "하나님의 섭리"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "working-for-god",
+    "title": "Working For God!",
+    "titleKo": "하나님을 위하여 일함",
+    "authorId": "murray",
+    "year": "1901",
+    "yearNote": "1901년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "하나님을 위하여 일하는 신자의 자세와 동기를 다룬 책이다. 하나님과의 교제에서 흘러나오는 섬김을 전한다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page",
+        "ready": true
+      },
+      {
+        "n": "서론",
+        "title": "Introduction",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "I. Waiting and Working",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "II. Good Works the Light of the World",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "III. Son, go Work",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "IV. To Each one his Work",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "V. To Each according to his Ability",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "VI. Life and Work",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "VII. The Father abiding in Me doeth the Work",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "VIII. Greater Works",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "IX. Created in Christ Jesus for Good Works",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "X. Work, for God works in You",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "XI. Faith working by Love",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "XII. Bearing Fruit in every Good Work",
+        "ready": true
+      },
+      {
+        "n": "제13장",
+        "title": "XIII. Always abounding in the Work of the Lord",
+        "ready": true
+      },
+      {
+        "n": "제14장",
+        "title": "XIV. Abounding Grace for Abounding Work",
+        "ready": true
+      },
+      {
+        "n": "제15장",
+        "title": "XV. In the Work of Ministering",
+        "ready": true
+      },
+      {
+        "n": "제16장",
+        "title": "XVI. According to the Working of each several Part",
+        "ready": true
+      },
+      {
+        "n": "제17장",
+        "title": "XVII. Women adorned with Good Work",
+        "ready": true
+      },
+      {
+        "n": "제18장",
+        "title": "XVIII. Rich in Good Works",
+        "ready": true
+      },
+      {
+        "n": "제19장",
+        "title": "XIX. Prepared unto every Good Work",
+        "ready": true
+      },
+      {
+        "n": "제20장",
+        "title": "XX. Furnished completely unto every Good Work",
+        "ready": true
+      },
+      {
+        "n": "제21장",
+        "title": "XXI. Zealous of Good Works",
+        "ready": true
+      },
+      {
+        "n": "제22장",
+        "title": "XXII. Ready to every Good Work",
+        "ready": true
+      },
+      {
+        "n": "제23장",
+        "title": "XXIII. Careful to maintain Good Works",
+        "ready": true
+      },
+      {
+        "n": "제24장",
+        "title": "XXIV. As His Fellow-Workers",
+        "ready": true
+      },
+      {
+        "n": "제25장",
+        "title": "XXV. According to the Working of His Power",
+        "ready": true
+      },
+      {
+        "n": "제26장",
+        "title": "XXVI. Labouring more Abundantly",
+        "ready": true
+      },
+      {
+        "n": "제27장",
+        "title": "XXVII. A Doer that worketh shall be blessed in Doing",
+        "ready": true
+      },
+      {
+        "n": "제28장",
+        "title": "XXVIII. The Work of Soul-Saving",
+        "ready": true
+      },
+      {
+        "n": "제29장",
+        "title": "XXIX. Praying and Working",
+        "ready": true
+      },
+      {
+        "n": "제30장",
+        "title": "XXX. I Know thy Works",
+        "ready": true
+      },
+      {
+        "n": "제31장",
+        "title": "XXXI. That God may be Glorified",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "기도와 경건",
+      "교회론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "absolute-surrender",
+    "title": "Absolute Surrender",
+    "titleKo": "절대적 헌신",
+    "authorId": "murray",
+    "year": "1895",
+    "yearNote": "1895년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "하나님께 대한 절대적 헌신을 촉구하는 머리의 대표적 설교집이다. 전적 위탁의 복과 능력을 전한다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Absolute Surrender",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "The Fruit of the Spirit is Love",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "Separated unto the Holy Spirit",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "Peter's Repentance",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "Impossible with Man, Possible with God",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "O Wretched Man that I am!",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "Having Begun in the Spirit",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "Kept by the Power of God",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "Ye are the Branches",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "칭의와 성화",
+      "기도와 경건"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "two-covenants",
+    "title": "Two Covenants",
+    "titleKo": "두 언약",
+    "authorId": "murray",
+    "year": "1898",
+    "yearNote": "1898년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "옛 언약과 새 언약을 대조하며, 새 언약 안에서 누리는 생명의 풍성함을 다룬 책이다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page",
+        "ready": true
+      },
+      {
+        "n": "서론",
+        "title": "Introduction",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "The Two Covenants",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "구원론",
+      "칭의와 성화"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "new-life",
+    "title": "New Life: Words of God for Young Disciples",
+    "titleKo": "새 생명",
+    "authorId": "murray",
+    "year": "1891",
+    "yearNote": "1891년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "젊은 제자들을 위한 하나님의 말씀을 모은 책이다. 새 생명의 본질과 그 삶에서의 성장을 다룬다.",
+    "toc": [
+      {
+        "n": "머리말",
+        "title": "Front Matter",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Translator's Note",
+        "ready": true
+      },
+      {
+        "n": "서문",
+        "title": "Preface",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "I. The New Life",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "II. The Milk Of The Word",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "III. God's Word In Our Heart",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "IV. Faith",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "V. The Power Of God's Word",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "VI. God's Gift Of His Son",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "VII. Jesus' Surrender Of Himself",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "VIII. Children Of God",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "IX. Our Surrender To Jesus",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "X. Saviour From Sin",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "XI. The Confession Of Sin",
+        "ready": true
+      },
+      {
+        "n": "제13장",
+        "title": "XII. The Forgiveness Of Sins",
+        "ready": true
+      },
+      {
+        "n": "제14장",
+        "title": "XIII. The Cleansing Of Sin",
+        "ready": true
+      },
+      {
+        "n": "제15장",
+        "title": "XIV. Holiness",
+        "ready": true
+      },
+      {
+        "n": "제16장",
+        "title": "XV. Righteousness",
+        "ready": true
+      },
+      {
+        "n": "제17장",
+        "title": "XVI. Love",
+        "ready": true
+      },
+      {
+        "n": "제18장",
+        "title": "XVII. Humility",
+        "ready": true
+      },
+      {
+        "n": "제19장",
+        "title": "XVIII. Stumblings",
+        "ready": true
+      },
+      {
+        "n": "제20장",
+        "title": "XIX. Jesus The Keeper",
+        "ready": true
+      },
+      {
+        "n": "제21장",
+        "title": "XX. Power And Weakness",
+        "ready": true
+      },
+      {
+        "n": "제22장",
+        "title": "XXI. The Life Of Feeling",
+        "ready": true
+      },
+      {
+        "n": "제23장",
+        "title": "XXII. The Holy Ghost",
+        "ready": true
+      },
+      {
+        "n": "제24장",
+        "title": "XXIII. The Leading Of The Spirit",
+        "ready": true
+      },
+      {
+        "n": "제25장",
+        "title": "XXIV. Grieving The Spirit",
+        "ready": true
+      },
+      {
+        "n": "제26장",
+        "title": "XXV. Flesh And Spirit",
+        "ready": true
+      },
+      {
+        "n": "제27장",
+        "title": "XXVI. The Life Of Faith",
+        "ready": true
+      },
+      {
+        "n": "제28장",
+        "title": "XXVII. The Might Of Satan",
+        "ready": true
+      },
+      {
+        "n": "제29장",
+        "title": "XXVIII. The Conflict Of The Christian",
+        "ready": true
+      },
+      {
+        "n": "제30장",
+        "title": "XXIX. Be A Blessing",
+        "ready": true
+      },
+      {
+        "n": "제31장",
+        "title": "XXX. Personal Work",
+        "ready": true
+      },
+      {
+        "n": "제32장",
+        "title": "XXXI. Missionary Work",
+        "ready": true
+      },
+      {
+        "n": "제33장",
+        "title": "XXXII. Light And Joyfulness",
+        "ready": true
+      },
+      {
+        "n": "제34장",
+        "title": "XXXIII. Chastisement",
+        "ready": true
+      },
+      {
+        "n": "제35장",
+        "title": "XXXIV. Prayer",
+        "ready": true
+      },
+      {
+        "n": "제36장",
+        "title": "XXXV. The Prayer Meeting",
+        "ready": true
+      },
+      {
+        "n": "제37장",
+        "title": "XXXVI. The Fear Of The Lord",
+        "ready": true
+      },
+      {
+        "n": "제38장",
+        "title": "XXXVII. Undivided Consecration",
+        "ready": true
+      },
+      {
+        "n": "제39장",
+        "title": "XXXVIII. Assurance of Faith",
+        "ready": true
+      },
+      {
+        "n": "제40장",
+        "title": "XXXIX. Conformity To Jesus",
+        "ready": true
+      },
+      {
+        "n": "제41장",
+        "title": "XL. Conformity To The World",
+        "ready": true
+      },
+      {
+        "n": "제42장",
+        "title": "XLI. The Lord's Day",
+        "ready": true
+      },
+      {
+        "n": "제43장",
+        "title": "XLII. Holy Baptism",
+        "ready": true
+      },
+      {
+        "n": "제44장",
+        "title": "XLIII. The Lord's Supper",
+        "ready": true
+      },
+      {
+        "n": "제45장",
+        "title": "XLIV. Obedience",
+        "ready": true
+      },
+      {
+        "n": "제46장",
+        "title": "XLV. The Will Of God",
+        "ready": true
+      },
+      {
+        "n": "제47장",
+        "title": "XLVI. Self-Denial",
+        "ready": true
+      },
+      {
+        "n": "제48장",
+        "title": "XLVII. Discretion",
+        "ready": true
+      },
+      {
+        "n": "제49장",
+        "title": "XLVIII. Money",
+        "ready": true
+      },
+      {
+        "n": "제50장",
+        "title": "XLIX. The Freedom Of The Christian",
+        "ready": true
+      },
+      {
+        "n": "제51장",
+        "title": "L. Growth",
+        "ready": true
+      },
+      {
+        "n": "제52장",
+        "title": "LI. Searching The Scriptures",
+        "ready": true
+      },
+      {
+        "n": "제53장",
+        "title": "LII. The Lord The Perfecter",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "구원론",
+      "기도와 경건"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "with-christ-in-the-school-of-prayer",
+    "title": "With Christ in the School of Prayer",
+    "titleKo": "그리스도와 함께 기도의 학교에서",
+    "authorId": "murray",
+    "year": "1885",
+    "yearNote": "1885년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "기도의 학교에서 그리스도와 함께 배우는 기도의 교훈을 다룬 머리의 대표작이다. 주기도문을 중심으로 기도의 본질을 설명한다.",
+    "toc": [
+      {
+        "n": "서문",
+        "title": "Preface",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "First Lesson. ‘Lord, teach us to pray;’ Or, The Only Teacher",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Second Lesson. ‘In spirit and truth;’ Or, The True Worshippers",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "Third Lesson. ‘Pray to thy Father, which is in secret;’ Or, Alone with God",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "Fourth Lesson. ‘After this manner pray;’ Or, The Model Prayer",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "Fifth Lesson. ‘Ask, and it shall be given you;’ Or, The Certainty of the Answer to Prayer",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "Sixth Lesson. ‘How much more?’ Or, The Infinite Fatherliness of God",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "Seventh Lesson. ‘How much more the Holy Spirit;’ Or, The All-Comprehensive Gift",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "Eighth Lesson. ‘Because of his importunity;’ Or, The Boldness of God’s Friends",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "Ninth Lesson. ‘Pray the Lord of the harvest;’ Or, Prayer provides Labourers",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "Tenth Lesson. ‘What wilt thou?’ Or, Prayer must be Definite",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "Eleventh Lesson. ‘Believe that ye have received;’ Or, The Faith that Takes",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "Twelfth Lesson. ‘Have faith in God;’ Or, The Secret of Believing Prayer",
+        "ready": true
+      },
+      {
+        "n": "제13장",
+        "title": "Thirteenth Lesson. ‘Prayer and fasting;’ Or, The Cure of Unbelief",
+        "ready": true
+      },
+      {
+        "n": "제14장",
+        "title": "Fourteenth Lesson. ‘When ye stand praying, forgive;’ Or, Prayer and Love",
+        "ready": true
+      },
+      {
+        "n": "제15장",
+        "title": "Fifteenth Lesson. ‘If two agree;’ Or, The Power of United Prayer",
+        "ready": true
+      },
+      {
+        "n": "제16장",
+        "title": "Sixteenth Lesson. ‘Speedily, through bearing long;’ Or, The Power of Persevering Prayer",
+        "ready": true
+      },
+      {
+        "n": "제17장",
+        "title": "Seventeenth Lesson. ‘I know that Thou hearest me always;’ Or, Prayer in Harmony with the Being of God",
+        "ready": true
+      },
+      {
+        "n": "제18장",
+        "title": "Eighteenth Lesson. ‘Whose is this image?’ Or, Prayer in Harmony with the Destiny of Man",
+        "ready": true
+      },
+      {
+        "n": "제19장",
+        "title": "Ninteenth Lesson. ‘I go unto the Father!’ Or, Power for Praying and Working",
+        "ready": true
+      },
+      {
+        "n": "제20장",
+        "title": "Twentieth Lesson. ‘That the Father may be glorified;’ Or, The Chief End of Prayer",
+        "ready": true
+      },
+      {
+        "n": "제21장",
+        "title": "Twenty-First Lesson. ‘If ye abide in me;’ Or, The All-Inclusive Condition",
+        "ready": true
+      },
+      {
+        "n": "제22장",
+        "title": "Twenty-Second Lesson. ‘My words in you;’ Or, The Word and Prayer",
+        "ready": true
+      },
+      {
+        "n": "제23장",
+        "title": "Twenty-Third Lesson. ‘Bear fruit, that the Father may give what ye ask;’ Or, Obedience the Path to Power in Prayer",
+        "ready": true
+      },
+      {
+        "n": "제24장",
+        "title": "Twenty-Fourth Lesson. ‘In my Name;’ Or, The All-prevailing Plea",
+        "ready": true
+      },
+      {
+        "n": "제25장",
+        "title": "Twenty-Fifth Lesson. ‘At that day;’ Or, The Holy Spirit and Prayer",
+        "ready": true
+      },
+      {
+        "n": "제26장",
+        "title": "Twenty-Sixth Lesson. ‘I have prayed for thee;’ Or, Christ the Intercessor",
+        "ready": true
+      },
+      {
+        "n": "제27장",
+        "title": "Twenty-Seventh Lesson. ‘Father, I will;’ Or, Christ the High Priest",
+        "ready": true
+      },
+      {
+        "n": "제28장",
+        "title": "Twenty-Eighth Lesson. ‘Father! Not what I will;’ Or, Christ the Sacrifice",
+        "ready": true
+      },
+      {
+        "n": "제29장",
+        "title": "Twenty-Ninth Lesson. ‘According to His will;’ Or, Our Boldness in Prayer",
+        "ready": true
+      },
+      {
+        "n": "제30장",
+        "title": "Thirtieth Lesson. ‘An holy priesthood;’ Or, The Ministry of Intercession",
+        "ready": true
+      },
+      {
+        "n": "제31장",
+        "title": "Thirty-First Lesson. ‘Pray without ceasing;’ Or, A Life of Prayer",
+        "ready": true
+      },
+      {
+        "n": "제32장",
+        "title": "George Muller, and the Secret of his Power in Prayer",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "기도와 경건",
+      "성령론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "why-four-gospels",
+    "title": "Why Four Gospels?",
+    "titleKo": "왜 네 복음서인가?",
+    "authorId": "pink",
+    "year": "1921",
+    "yearNote": "1921년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "왜 네 복음서가 필요한지, 각 복음서의 독특한 관점과 목적을 다룬 책이다.",
+    "toc": [
+      {
+        "n": "머리말",
+        "title": "Front Matter",
+        "ready": true
+      },
+      {
+        "n": "표제",
+        "title": "Title",
+        "ready": true
+      },
+      {
+        "n": "서문",
+        "title": "Foreword",
+        "ready": true
+      },
+      {
+        "n": "서론",
+        "title": "Introduction",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "The Gospel of Matthew",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "The Gospel of Mark",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "The Gospel of Luke",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "The Gospel of John",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "Conclusion",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "성경론",
+      "기독론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "antichrist",
+    "title": "Antichrist",
+    "titleKo": "적그리스도",
+    "authorId": "pink",
+    "year": "1923",
+    "yearNote": "1923년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "적그리스도의 인격, 출현, 활동을 성경적으로 다룬 책이다. 다니엘서와 요한계시록을 중심으로 종말의 적그리스도를 설명한다.",
+    "toc": [
+      {
+        "n": "머리말",
+        "title": "Front Matter",
+        "ready": true
+      },
+      {
+        "n": "서문",
+        "title": "Foreword",
+        "ready": true
+      },
+      {
+        "n": "서론",
+        "title": "Introduction",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "The Papacy Not the Antichrist",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "The Person of the Antichrist",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "Names And Titles of the Antichrist",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "The Genius and Character of the Antichrist",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "The Career of the Antichrist",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "The Doom of the Antichrist",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "Antichrist in the Psalms",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "The Antichrist in the Prophets",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "Antichrist in the Gospels and Epistles",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "Antichrist in the Apocalypse",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "The Antichrist in Revelation 13",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "Types of the Antichrist",
+        "ready": true
+      },
+      {
+        "n": "제13장",
+        "title": "Babylon and the Antichrist",
+        "ready": true
+      },
+      {
+        "n": "제14장",
+        "title": "Antichrist and Babylon",
+        "ready": true
+      },
+      {
+        "n": "제15장",
+        "title": "Antichrist and Babylon. (Rev. 18)",
+        "ready": true
+      },
+      {
+        "n": "제16장",
+        "title": "Israel and the Antichrist",
+        "ready": true
+      },
+      {
+        "n": "제17장",
+        "title": "The Antichrist",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "종말론",
+      "성경론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "sovereignty-of-god",
+    "title": "Sovereignty of God",
+    "titleKo": "하나님의 주권",
+    "authorId": "pink",
+    "year": "1918",
+    "yearNote": "1918년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "하나님의 절대 주권을 다룬 핑크의 대표작이다. 창조, 섭리, 구원, 심판 안에서 역사하시는 하나님의 주권을 설명한다.",
+    "toc": [
+      {
+        "n": "서문",
+        "title": "Foreword",
+        "ready": true
+      },
+      {
+        "n": "서론",
+        "title": "Introduction",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Chapter 1 - God's Sovereignty Defined",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Chapter 2 - The Sovereignty of God in Creation",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "Chapter 3 - Sovereignty of God in Administration",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "Chapter 4 - The Sovereignty of God in Salvation",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "Chapter 5 - The Sovereignty of God in Reprobation",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "Chapter 6 - The Sovereignty of God in Operation",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "Chapter 7 - God's Sovereignty and the Human Will",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "Chapter 8 - Sovereignty and Human Responsibility",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "Chapter 9 - God's Sovereignty and Prayer",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "Chapter 10 - Our Attitude Toward His Sovereignty",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "Chapter 11 - Difficulties and Objections",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "Chapter 12 - The Value of this Doctrine",
+        "ready": true
+      },
+      {
+        "n": "제13장",
+        "title": "Conclusion",
+        "ready": true
+      },
+      {
+        "n": "제14장",
+        "title": "Appendix 1 - The Will of God",
+        "ready": true
+      },
+      {
+        "n": "제15장",
+        "title": "Appendix 2 - The Case of Adam",
+        "ready": true
+      },
+      {
+        "n": "제16장",
+        "title": "Appendix 3 - The Meaning of 'Kosmos' in John",
+        "ready": true
+      },
+      {
+        "n": "제17장",
+        "title": "Appendix 4 - 1 John 2:2",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "신론",
+      "예정론",
+      "하나님의 섭리"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "redeemers-return",
+    "title": "Redeemer’s Return",
+    "titleKo": "구속자의 재림",
+    "authorId": "pink",
+    "year": "1918",
+    "yearNote": "1918년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "구속자 예수 그리스도의 재림을 다룬 핑크의 대표작이다. 재림의 확실성, 방식, 시기와 그 소망을 설명한다.",
+    "toc": [
+      {
+        "n": "머리말",
+        "title": "Front Matter",
+        "ready": true
+      },
+      {
+        "n": "표제",
+        "title": "Title Page",
+        "ready": true
+      },
+      {
+        "n": "서문",
+        "title": "Foreword",
+        "ready": true
+      },
+      {
+        "n": "서론",
+        "title": "Introduction",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "The Need of the Redeemer's Return",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "The Hope of the Redeemer's Return",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "The Fact of the Redeemer's Return",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "The Time of the Redeemer's Return",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "The Imminency of the Redeemer's Return",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "The Signs of the Redeemer's Return",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "The Scope of the Rapture",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "The Churchward Results of the Redeemer's Return",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "The Worldward Results of the Redeemer's Return",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "The Millennial Reign",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "Conclusion",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "Appendix",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "종말론",
+      "기독론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "two-bears",
+    "title": "Two Bears: And Other Addresses to Children",
+    "titleKo": "두 마리 곰",
+    "authorId": "ryle",
+    "year": "1864",
+    "yearNote": "1864년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "어린이들을 위한 라일의 설교집이다. 열왕기하 2장의 두 마리 곰 이야기를 중심으로 어린이들에게 전하는 말씀을 모았다.",
+    "toc": [
+      {
+        "n": "머리말",
+        "title": "Front Matter",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "The Two Bears",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Children Walking in Truth",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "Little and Wise",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "No More Crying!",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "The Happy Little Girl",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "Little Things",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "Seeking the Lord Early",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "성경론",
+      "기도와 경건"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "expository-thoughts-on-matthew",
+    "title": "Expository Thoughts on Matthew",
+    "titleKo": "마태복음 강해",
+    "authorId": "ryle",
+    "year": "1856",
+    "yearNote": "1856년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "마태복음에 대한 라일의 강해이다. 각 구절을 풀어 설명하며 실제적 적용을 덧붙인다.",
+    "toc": [
+      {
+        "n": "제1장",
+        "title": "Matthew 1",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Matthew 2",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "Matthew 3",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "Matthew 4",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "Matthew 5",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "Matthew 6",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "Matthew 7",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "Matthew 8",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "Matthew 9",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "Matthew 10",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "Matthew 11",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "Matthew 12",
+        "ready": true
+      },
+      {
+        "n": "제13장",
+        "title": "Matthew 13",
+        "ready": true
+      },
+      {
+        "n": "제14장",
+        "title": "Matthew 15",
+        "ready": true
+      },
+      {
+        "n": "제15장",
+        "title": "Matthew 16",
+        "ready": true
+      },
+      {
+        "n": "제16장",
+        "title": "Matthew 17",
+        "ready": true
+      },
+      {
+        "n": "제17장",
+        "title": "Matthew 18",
+        "ready": true
+      },
+      {
+        "n": "제18장",
+        "title": "Matthew 19",
+        "ready": true
+      },
+      {
+        "n": "제19장",
+        "title": "Matthew 20",
+        "ready": true
+      },
+      {
+        "n": "제20장",
+        "title": "Matthew 21",
+        "ready": true
+      },
+      {
+        "n": "제21장",
+        "title": "Matthew 22",
+        "ready": true
+      },
+      {
+        "n": "제22장",
+        "title": "Matthew 23",
+        "ready": true
+      },
+      {
+        "n": "제23장",
+        "title": "Matthew 24",
+        "ready": true
+      },
+      {
+        "n": "제24장",
+        "title": "Matthew 25",
+        "ready": true
+      },
+      {
+        "n": "제25장",
+        "title": "Matthew 26",
+        "ready": true
+      },
+      {
+        "n": "제26장",
+        "title": "Matthew 27",
+        "ready": true
+      },
+      {
+        "n": "제27장",
+        "title": "Matthew 28",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "성경론",
+      "기독론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "upper-room",
+    "title": "Upper Room: Being a Few Truths for the Times",
+    "titleKo": "다락방",
+    "authorId": "ryle",
+    "year": "1888",
+    "yearNote": "1888년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "오늘의 시대에 필요한 몇 가지 진리를 다룬 라일의 책이다. 다락방 설교를 중심으로 시대를 향한 경고를 전한다.",
+    "toc": [
+      {
+        "n": "서문",
+        "title": "Preface",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Chapter I",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Chapter II",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "Chapter III",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "Chapter IV",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "Chapter V",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "Chapter VI",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "Chapter VII",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "Chapter VIII",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "Chapter IX",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "Chapter X",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "Chapter XI",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "Chapter XII",
+        "ready": true
+      },
+      {
+        "n": "제13장",
+        "title": "Chapter XIII",
+        "ready": true
+      },
+      {
+        "n": "제14장",
+        "title": "Chapter XIV",
+        "ready": true
+      },
+      {
+        "n": "제15장",
+        "title": "Chapter XV",
+        "ready": true
+      },
+      {
+        "n": "제16장",
+        "title": "Chapter XVI",
+        "ready": true
+      },
+      {
+        "n": "제17장",
+        "title": "Chapter XVII",
+        "ready": true
+      },
+      {
+        "n": "제18장",
+        "title": "Chapter XVIII",
+        "ready": true
+      },
+      {
+        "n": "제19장",
+        "title": "Chapter XIX",
+        "ready": true
+      },
+      {
+        "n": "제20장",
+        "title": "Chapter XX",
+        "ready": true
+      },
+      {
+        "n": "제21장",
+        "title": "Chapter XXI",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "칭의와 성화",
+      "종말론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "holiness",
+    "title": "Holiness: Its Nature, Hindrances, Difficulties, and Roots",
+    "titleKo": "거룩",
+    "authorId": "ryle",
+    "year": "1877",
+    "yearNote": "1877년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "거룩의 본질, 방해물, 어려움, 뿌리를 다룬 라일의 대표작이다. 성도의 거룩한 삶의 필요성과 실천을 설명한다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Prefatory Material",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Holiness",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "칭의와 성화",
+      "구원론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "saint-indeed",
+    "title": "Saint Indeed or the Great Work of a Christian in Keeping the Heart in the Several Conditions of Life",
+    "titleKo": "참된 성인",
+    "authorId": "flavel",
+    "year": "1668",
+    "yearNote": "1668년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "참된 성도가 삶의 여러 형편 속에서 마음을 지키는 위대한 일을 다룬 책이다. 잠언 4장 23절을 기초로 마음 지킴의 실천을 설명한다.",
+    "toc": [
+      {
+        "n": "서문",
+        "title": "Preface",
+        "ready": true
+      },
+      {
+        "n": "헌정 서신",
+        "title": "Epistle Dedicatory",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "A SAINT INDEED",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "A DOUBLE TABLE",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "칭의와 성화",
+      "기도와 경건",
+      "청교도 신앙"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "pneumatologia",
+    "title": "Pneumatologia: A Treatise of the Soul of Man",
+    "titleKo": "인간의 영혼에 관한 논고",
+    "authorId": "flavel",
+    "year": "1685",
+    "yearNote": "1685년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "인간의 영혼의 본질과 상태, 그리고 그 불멸성을 다룬 플라벨의 논고이다. 영혼의 기원, 능력, 죽음 이후의 상태를 성경적으로 논한다.",
+    "toc": [
+      {
+        "n": "헌정 서신",
+        "title": "The Epistle Dedicatory",
+        "ready": true
+      },
+      {
+        "n": "서문",
+        "title": "The Preface",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Sermon 1. Gen. 2:7",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Sermon 2. Rev. 6:9,10,11",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "Sermon 3. Eph. 5:29",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "Sermon 4. 2 Pet. 1:13,14",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "Sermon 5. Heb. 12:23",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "Sermon 6. 1 Pet. 3:19",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "Sermon 7. Matth. 16:26",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "Sermon 8. Eph. 5:16",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "인간론",
+      "성령론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "method-of-grace",
+    "title": "Method of Grace in the Gospel Redemption",
+    "titleKo": "복음적 구속의 은혜의 방법",
+    "authorId": "flavel",
+    "year": "1680",
+    "yearNote": "1680년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "복음적 구속에서 은혜가 역사하는 방법을 체계적으로 다룬 플라벨의 대표작이다. 소명, 회심, 믿음, 칭의의 과정을 성경적으로 설명한다.",
+    "toc": [
+      {
+        "n": "헌정 서신",
+        "title": "The Epistle Dedicatory",
+        "ready": true
+      },
+      {
+        "n": "독자에게",
+        "title": "The Epistle To The Reader",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Sermon 1. The general Nature of effectual  Application stated.",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Sermon 2.  Wherein the Union of the Believer with  Christ, as a principal Part  of effectual Application, is stated and practically improved.",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "Sermon 3.  Of the Nature and Use of the Gospel-ministry, as an external Mean of applying Christ.",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "Sermon 4.  Concerning the Work of the Spirit, as the internal, and most effectual Mean of the Application of Christ.",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "Sermon 5.  Of the Work of the Spirit more particularly, by which the Soul is enabled to apply Christ.",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "Sermon 6. Of that Act on our Part, by which we do actually and effectually apply Christ to our own Souls.",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "Sermon 7. John 1:12.",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "Sermon 8. Setting forth the Believer's Fellowship With Christ, the next End of his Application to them.",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "Sermon 9.  Containing the first general Use of Exhortation, inviting all Men to apply Jesus Christ.",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "Sermon 10. Wherein the general Exhortation is enforced by one Motive drawn from the first Title of Christ.",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "Sermon 11. Containing the Second Motive to enforce the general Exhortation, from a second Title of Christ.",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "Sermon 12. Containing a third Motive to enliven the general Exhortation from a  third Title of CHRIST.",
+        "ready": true
+      },
+      {
+        "n": "제13장",
+        "title": "Sermon 13. Alluring the Hearts of Men to come to Christ, by a fourth Motive contained in another Title of Christ.",
+        "ready": true
+      },
+      {
+        "n": "제14장",
+        "title": "Sermon 14. Containing the fifth Motive to apply Christ, drawn from another excellent Title of Christ.",
+        "ready": true
+      },
+      {
+        "n": "제15장",
+        "title": "Sermon 15. Opening the sixth Motive to come to Christ, contained in the sixth and last Title of Christ.",
+        "ready": true
+      },
+      {
+        "n": "제16장",
+        "title": "Sermon 16. Enforcing the general Exhortation, by a seventh Motive drawn from the first Benefit purchased by Christ.",
+        "ready": true
+      },
+      {
+        "n": "제17장",
+        "title": "Sermon 17. Opening the eighth Motive to come to CHRIST, drawn from the sixth Benefit purchased by Christ for Believers.",
+        "ready": true
+      },
+      {
+        "n": "제18장",
+        "title": "Sermon 18. The Liberty of Believers opened and stated.",
+        "ready": true
+      },
+      {
+        "n": "제19장",
+        "title": "Sermon 19. The Saints coming home to GOD by Reconciliation and Glorification, opened and applied.",
+        "ready": true
+      },
+      {
+        "n": "제20장",
+        "title": "Sermon 20. The great usefulness of the Law or Word of GOD, in order to the Application of CHRIST.",
+        "ready": true
+      },
+      {
+        "n": "제21장",
+        "title": "Sermon 21. Rom. 7:9.",
+        "ready": true
+      },
+      {
+        "n": "제22장",
+        "title": "Sermon 22. The Teachings of God opened, in their Nature and Necessity.",
+        "ready": true
+      },
+      {
+        "n": "제23장",
+        "title": "Sermon 23. John 6:45.",
+        "ready": true
+      },
+      {
+        "n": "제24장",
+        "title": "Sermon 24. Of the Manner and Importance of the Spirit's Indwelling",
+        "ready": true
+      },
+      {
+        "n": "제25장",
+        "title": "Sermon 25. Of the Nature and Necessity of the New Creature.",
+        "ready": true
+      },
+      {
+        "n": "제26장",
+        "title": "Sermon 26. 2 Cor. 5:17.",
+        "ready": true
+      },
+      {
+        "n": "제27장",
+        "title": "Sermon 27. Of the Nature, Principle, and Necessity of Mortification.",
+        "ready": true
+      },
+      {
+        "n": "제28장",
+        "title": "Sermon 28. Gal. 5:24.",
+        "ready": true
+      },
+      {
+        "n": "제29장",
+        "title": "Sermon 29. Of the Imitation of Christ in holiness of Life, and the necessity of it in Believers.",
+        "ready": true
+      },
+      {
+        "n": "제30장",
+        "title": "Sermon 30. 1 John 11:6.",
+        "ready": true
+      },
+      {
+        "n": "제31장",
+        "title": "Sermon 31.  Of the State of Spiritual Death, and the Misery thereof.",
+        "ready": true
+      },
+      {
+        "n": "제32장",
+        "title": "Sermon 32. The Condemnation of Unbelievers,  illustrated and applied.",
+        "ready": true
+      },
+      {
+        "n": "제33장",
+        "title": "Sermon 33.  Of the Aggravation of the Sin, and  Punishment of Unbelief under the  light of the Gospel.",
+        "ready": true
+      },
+      {
+        "n": "제34장",
+        "title": "Sermon 34.  The blinding Policies of Satan opened,  as the cause of Unbelief, and Forerunner of Destruction.",
+        "ready": true
+      },
+      {
+        "n": "제35장",
+        "title": "Sermon 35. 2 Cor. 4:3, 4.",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "구원론",
+      "칭의와 성화",
+      "성령론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "fountain-of-life",
+    "title": "Fountain of Life Opened Up",
+    "titleKo": "생명수의 샘",
+    "authorId": "flavel",
+    "year": "1671",
+    "yearNote": "1671년 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "플라벨이 요한복음 4장 14절을 본문으로, 그리스도 안에서 솟아나는 생명수의 샘을 설교한 책이다. 그리스도를 믿는 자 안에 있는 생명의 샘과 그 풍성함을 다룬다.",
+    "toc": [
+      {
+        "n": "목차",
+        "title": "Contents",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "To his much honoured and beloved Kinsman, Mr. John Flavel, of London, Merchant, and his virtuous Consort, the Author wisheth Grace, Mercy, and Peace.",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "To the Christian Readers,",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "The Fountain of Life",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "구원론",
+      "기독론",
+      "칭의와 성화"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "selected-sermons-whitefield",
+    "title": "Selected Sermons of George Whitefield",
+    "titleKo": "설교 선집",
+    "authorId": "whitefield",
+    "year": "18세기",
+    "yearNote": "18세기 설교들을 모은 선집임",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "조지 휫필드의 대표적 설교들을 모은 선집이다. 회심과 중생을 촉구하는 부흥 설교의 정수를 전한다.",
+    "toc": [
+      {
+        "n": "머리말",
+        "title": "Front Matter",
+        "ready": true
+      },
+      {
+        "n": "목차",
+        "title": "Table of Contents",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "01. The Seed of the Woman, and the Seed of the Serpent",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "02. Walking with God",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "03. Abraham's Offering Up His Son Isaac",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "04. The Great Duty of Family Religion",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "05. Christ the Best Husband: Or an Earnest Invitation to Young Women to Come and See Christ Preached to a Society of Young Women, in Fetter-Lane",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "06. Britain's Mercies, and Britain's Duty Preached at Philadelphia, on Sunday, August 14, 1746 and Occasioned by the Suppression of the Late Unnatural Rebellion",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "07. Thankfulness for Mercies Received, a Necessary Duty",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "08. The Necessity and Benefits of Religious Society",
+        "ready": true
+      },
+      {
+        "n": "제9장",
+        "title": "09. The Folly and Danger of Being Not Righteous Enough",
+        "ready": true
+      },
+      {
+        "n": "제10장",
+        "title": "10. A Preservative Against Unsettled Notions, and Want of Principles, in Regard to Righteousness and Christian Perfection Being a More Particular Answer to Doctor Trapp's Four Sermons Upon the Same Text",
+        "ready": true
+      },
+      {
+        "n": "제11장",
+        "title": "11. The Benefits of an Early Piety",
+        "ready": true
+      },
+      {
+        "n": "제12장",
+        "title": "12. Christ the Believer's Husband",
+        "ready": true
+      },
+      {
+        "n": "제13장",
+        "title": "13. The Potter and the Clay",
+        "ready": true
+      },
+      {
+        "n": "제14장",
+        "title": "14. The Lord Our Righteousness",
+        "ready": true
+      },
+      {
+        "n": "제15장",
+        "title": "15. The Righteousness of Christ, an Everlasting Righteousness",
+        "ready": true
+      },
+      {
+        "n": "제16장",
+        "title": "16. The Observation of the Birth of Christ, the Duty of All Christians; Or the True Way of Keeping Christmas",
+        "ready": true
+      },
+      {
+        "n": "제17장",
+        "title": "17. The Temptation of Christ",
+        "ready": true
+      },
+      {
+        "n": "제18장",
+        "title": "18. The Heinous Sin of Profane Cursing and Swearing",
+        "ready": true
+      },
+      {
+        "n": "제19장",
+        "title": "19. Christ the Support of the Tempted",
+        "ready": true
+      },
+      {
+        "n": "제20장",
+        "title": "20. Worldly Business No Plea for the Neglect of Religion",
+        "ready": true
+      },
+      {
+        "n": "제21장",
+        "title": "21. Christ the Only Rest for the Weary and Heavy-Laden",
+        "ready": true
+      },
+      {
+        "n": "제22장",
+        "title": "22. The Folly and Danger of Parting with Christ for the Pleasures and Profits of Life",
+        "ready": true
+      },
+      {
+        "n": "제23장",
+        "title": "23. Marks of a True Conversion",
+        "ready": true
+      },
+      {
+        "n": "제24장",
+        "title": "24. What Think Ye of Christ?",
+        "ready": true
+      },
+      {
+        "n": "제25장",
+        "title": "25. The Wise and Foolish Virgins",
+        "ready": true
+      },
+      {
+        "n": "제26장",
+        "title": "26. “The Eternity of Hell-Torments”",
+        "ready": true
+      },
+      {
+        "n": "제27장",
+        "title": "27. Blind Bartimeus",
+        "ready": true
+      },
+      {
+        "n": "제28장",
+        "title": "28. Directions How to Hear Sermons",
+        "ready": true
+      },
+      {
+        "n": "제29장",
+        "title": "29. The Extent and Reasonableness of Self-Denial",
+        "ready": true
+      },
+      {
+        "n": "제30장",
+        "title": "30. Christ's Transfiguration",
+        "ready": true
+      },
+      {
+        "n": "제31장",
+        "title": "31. The Care of the Soul Urged as the One Thing Needful",
+        "ready": true
+      },
+      {
+        "n": "제32장",
+        "title": "32. A Penitent Heart, the Best New Year's Gift",
+        "ready": true
+      },
+      {
+        "n": "제33장",
+        "title": "33. The Gospel Supper",
+        "ready": true
+      },
+      {
+        "n": "제34장",
+        "title": "34. The Pharisee and Publican",
+        "ready": true
+      },
+      {
+        "n": "제35장",
+        "title": "35. The Conversion of Zaccheus",
+        "ready": true
+      },
+      {
+        "n": "제36장",
+        "title": "36. The Marriage of Cana",
+        "ready": true
+      },
+      {
+        "n": "제37장",
+        "title": "37. The Duty of Searching the Scriptures",
+        "ready": true
+      },
+      {
+        "n": "제38장",
+        "title": "38. The Indwelling of the Spirit, the Common Privilege of All Believers",
+        "ready": true
+      },
+      {
+        "n": "제39장",
+        "title": "39. The Resurrection of Lazarus",
+        "ready": true
+      },
+      {
+        "n": "제40장",
+        "title": "40. The Holy Spirit Convincing the World of Sin, Righteousness, and Judgment",
+        "ready": true
+      },
+      {
+        "n": "제41장",
+        "title": "41. Saul's Conversion",
+        "ready": true
+      },
+      {
+        "n": "제42장",
+        "title": "42. Marks of Having Received the Holy Ghost",
+        "ready": true
+      },
+      {
+        "n": "제43장",
+        "title": "43. The Almost Christian",
+        "ready": true
+      },
+      {
+        "n": "제44장",
+        "title": "44. Christ, the Believer's Wisdom, Righteousness, Sanctification and Redemption",
+        "ready": true
+      },
+      {
+        "n": "제45장",
+        "title": "45. The Knowledge of Jesus Christ the Best Knowledge",
+        "ready": true
+      },
+      {
+        "n": "제46장",
+        "title": "46. Of Justification by Christ",
+        "ready": true
+      },
+      {
+        "n": "제47장",
+        "title": "47. The Great Duty of Charity Recommended",
+        "ready": true
+      },
+      {
+        "n": "제48장",
+        "title": "48. Satan's Devices",
+        "ready": true
+      },
+      {
+        "n": "제49장",
+        "title": "49. On Regeneration",
+        "ready": true
+      },
+      {
+        "n": "제50장",
+        "title": "50. Christians, Temples of the Living God",
+        "ready": true
+      },
+      {
+        "n": "제51장",
+        "title": "51. Christ the Only Preservative Against a Reprobate Spirit",
+        "ready": true
+      },
+      {
+        "n": "제52장",
+        "title": "52. The Heinous Sin of Drunkenness",
+        "ready": true
+      },
+      {
+        "n": "제53장",
+        "title": "53. The Power of Christ's Resurrection",
+        "ready": true
+      },
+      {
+        "n": "제54장",
+        "title": "54. Intercession Every Christian's Duty",
+        "ready": true
+      },
+      {
+        "n": "제55장",
+        "title": "55. Persecution Every Christian's Lot",
+        "ready": true
+      },
+      {
+        "n": "제56장",
+        "title": "56. An Exhortation to the People of God Not to Be Discouraged in Their Way, by the Scoffs and Contempt of Wicked Men",
+        "ready": true
+      },
+      {
+        "n": "제57장",
+        "title": "57. Preached Before the Governor, and Council, and the House of Assembly, in Georgia, on January 28, 1770",
+        "ready": true
+      },
+      {
+        "n": "제58장",
+        "title": "58. The Method of Grace",
+        "ready": true
+      },
+      {
+        "n": "제59장",
+        "title": "59. The Good Shepherd: A Farewell Sermon",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "구원론",
+      "기도와 경건",
+      "청교도 신앙"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "christian-in-complete-armour",
+    "title": "The Christian in Complete Armour",
+    "titleKo": "완전 무장한 그리스도인",
+    "authorId": "gurnall",
+    "year": "1655–1662",
+    "yearNote": "1655–1662년 분권 출간으로 확인됨",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "에베소서 6장 10–20절을 강해한 거널의 대표작이다. 하나님의 전신 갑주를 입고 마귀와 싸우는 그리스도인의 영적 전쟁을 다룬다.",
+    "toc": [
+      {
+        "n": "전권",
+        "title": "The Christian in Complete Armour",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "죄와 타락",
+      "칭의와 성화",
+      "청교도 신앙"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "manton-works-vol-1",
+    "title": "Complete Works of Thomas Manton, D.D. Vol. I",
+    "titleKo": "맨턴 전집 제1권",
+    "authorId": "manton",
+    "year": "1870–1875",
+    "yearNote": "전집 간행 연도(1870–1875년). 수록 설교는 17세기 것임",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "주기도문 강해와 그리스도의 시험·변화산, 구속에 대한 설교를 모은 맨턴 전집 제1권이다.",
+    "toc": [
+      {
+        "n": "머리말",
+        "title": "Front Matter",
+        "ready": true
+      },
+      {
+        "n": "표제",
+        "title": "Title Page.",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Prefatory Material.",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Some Memoirs of the Life and Character of the Reverend and Learned Thomas Manton, D.D.",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "A Practical Exposition of the Lord’s Prayer.",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "Christ’s Temptation and Transfiguration.",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "The Transfiguration of Christ.",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "Christ’s Eternal Existence and the Dignity of His Person  Asserted and Proved, in Opposition to the Doctrine of the Socinians.",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "기도와 경건",
+      "기독론",
+      "구원론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "manton-works-vol-2",
+    "title": "Complete Works of Thomas Manton, D.D. Vol. II",
+    "titleKo": "맨턴 전집 제2권",
+    "authorId": "manton",
+    "year": "1870–1875",
+    "yearNote": "전집 간행 연도(1870–1875년). 수록 설교는 17세기 것임",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "평화와 거룩을 증진하는 강론들과 여러 설교를 모은 맨턴 전집 제2권이다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page.",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Prefatory Material.",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "An Estimate of Manton.",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "Several Discourses Tending to Promote Peace and Holiness  Among Christians to Which Are Added Three Other Distinct Sermons.",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "Twenty Sermons.",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "Farewell Sermon. Preached in the Church of St Paul,  Covent Garden, 17th August 1662.",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "A Funeral Sermon.",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "The Saint’s Triumph over Death; A Sermn Preached at the Funeral of Mr. Christopher Love,  in Lawrence Church, August 25, 1651.",
+        "ready": true
+      },
+      {
+        "n": "제8장",
+        "title": "The Blessed Estate of Them That Die in the Lord, Opened in a  Sermon at the Funeral of Mistress Jane Blackwell, Wife of Master Elidad Blackwell,  Pastor of Andrews Undershaft, London.",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "칭의와 성화",
+      "교회론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "manton-works-vol-3",
+    "title": "Complete Works of Thomas Manton, D.D. Vol. III",
+    "titleKo": "맨턴 전집 제3권",
+    "authorId": "manton",
+    "year": "1870–1875",
+    "yearNote": "전집 간행 연도(1870–1875년). 수록 설교는 17세기 것임",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "데살로니가후서 2장에 대한 설교 열여덟 편을 모은 맨턴 전집 제3권이다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page.",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Prefatory Material.",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Eighteen Sermons on the Second Chapter of the Second Epistle to the Thessalonians, containing  The Description, Rise, Growth, and Fall of Antichrist, with Divers Cautions and Arguments to Establish Christians Against the Apostasy of the Church of Rome.",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "A Practical Exposition Upon the Firty-third Chapter of Isaiah.",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "종말론",
+      "성경론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "manton-works-vol-4",
+    "title": "Complete Works of Thomas Manton, D.D. Vol. IV",
+    "titleKo": "맨턴 전집 제4권",
+    "authorId": "manton",
+    "year": "1870–1875",
+    "yearNote": "전집 간행 연도(1870–1875년). 수록 설교는 17세기 것임",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "야고보서에 대한 실천적 주석을 모은 맨턴 전집 제4권이다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page.",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Prefatory Material.",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "A Practical Commentary, or an Exposition with Notes on the Epistle of James.",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "칭의와 성화",
+      "성경론"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "manton-works-vol-5",
+    "title": "Complete Works of Thomas Manton, D.D. Vol. V",
+    "titleKo": "맨턴 전집 제5권",
+    "authorId": "manton",
+    "year": "1870–1875",
+    "yearNote": "전집 간행 연도(1870–1875년). 수록 설교는 17세기 것임",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "유다서에 대한 실천적 주석과 「먹는 자에게서 나온 먹을 것」 설교를 모은 맨턴 전집 제5권이다.",
+    "toc": [
+      {
+        "n": "머리말",
+        "title": "Front Matter",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Prefatory Material.",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "A Practical Commentary, or an Exposition with Notes on the Epistle of Jude.",
+        "ready": true
+      },
+      {
+        "n": "제3장",
+        "title": "An Exposition, with Notes, upon the  Epistle of Jude.",
+        "ready": true
+      },
+      {
+        "n": "제4장",
+        "title": "Meat Out of the Eater; or, Hope os Unity in and by Divided and Distracted Times.",
+        "ready": true
+      },
+      {
+        "n": "제5장",
+        "title": "England’s Spiritual Languishing; with the Causes and Cure:",
+        "ready": true
+      },
+      {
+        "n": "제6장",
+        "title": "Sermons at the Morning Exercise:—",
+        "ready": true
+      },
+      {
+        "n": "제7장",
+        "title": "Editorial Note on Smectymnuus Redivivus.",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "성경론",
+      "칭의와 성화"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "manton-works-vol-6",
+    "title": "Works of Thomas Manton, D.D. Vol. VI",
+    "titleKo": "맨턴 전집 제6권",
+    "authorId": "manton",
+    "year": "1870–1875",
+    "yearNote": "전집 간행 연도(1870–1875년). 수록 설교는 17세기 것임",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "시편 119편에 대한 설교들(1–46절)을 모은 맨턴 전집 제6권이다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page.",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Prefatory Material.",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Several Sermons Upon the CXIX. Psalm.",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "성경론",
+      "기도와 경건"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "manton-works-vol-7",
+    "title": "Works of Thomas Manton, D.D. Vol. VII",
+    "titleKo": "맨턴 전집 제7권",
+    "authorId": "manton",
+    "year": "1870–1875",
+    "yearNote": "전집 간행 연도(1870–1875년). 수록 설교는 17세기 것임",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "시편 119편에 대한 설교들(47–98절)을 모은 맨턴 전집 제7권이다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page.",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Prefatory Material.",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Several Sermons upon the CXIX. Psalm.",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "성경론",
+      "기도와 경건"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "manton-works-vol-8",
+    "title": "Complete Works of Thomas Manton, D.D. Vol. VIII",
+    "titleKo": "맨턴 전집 제8권",
+    "authorId": "manton",
+    "year": "1870–1875",
+    "yearNote": "전집 간행 연도(1870–1875년). 수록 설교는 17세기 것임",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "시편 119편에 대한 설교들(98–141절)을 모은 맨턴 전집 제8권이다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page.",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Prefatory Material.",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Several Sermons Upon the CXIX. Psalm.",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "성경론",
+      "기도와 경건"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
+  },
+  {
+    "slug": "manton-works-vol-20",
+    "title": "Works of Thomas Manton, D.D. Vol. XX",
+    "titleKo": "맨턴 전집 제20권",
+    "authorId": "manton",
+    "year": "1870–1875",
+    "yearNote": "전집 간행 연도(1870–1875년). 수록 설교는 17세기 것임",
+    "translator": null,
+    "status": "reading",
+    "source": "CCEL 게재본 (퍼블릭 도메인)",
+    "license": "퍼블릭 도메인 (원문)",
+    "edition": "CCEL 게재본",
+    "intro": "빌립보서 3장 7–21절에 대한 설교들을 모은 맨턴 전집 제20권이다.",
+    "toc": [
+      {
+        "n": "표제",
+        "title": "Title Page.",
+        "ready": true
+      },
+      {
+        "n": "제1장",
+        "title": "Prefatory Material.",
+        "ready": true
+      },
+      {
+        "n": "제2장",
+        "title": "Sermons on Several Texts of Scripture.",
+        "ready": true
+      },
+      {
+        "n": "색인",
+        "title": "Indexes",
+        "ready": true
+      }
+    ],
+    "topics": [
+      "구원론",
+      "칭의와 성화"
+    ],
+    "refs": [],
+    "languages": [
+      "ko",
+      "en"
+    ],
+    "koStatus": "열람 가능"
   }
 ]

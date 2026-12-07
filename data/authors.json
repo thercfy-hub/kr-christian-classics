@@ -131,5 +131,33 @@
     "nameKo": "앤드류 머리",
     "years": "1828–1917",
     "desc": "남아프리카의 목회자이자 경건 서적 저술가."
+  },
+  {
+    "id": "flavel",
+    "name": "John Flavel",
+    "nameKo": "존 플라벨",
+    "years": "1630–1691",
+    "desc": "잉글랜드의 청교도 목회자. 『생명수의 샘』과 『은혜의 방법』의 저자."
+  },
+  {
+    "id": "gurnall",
+    "name": "William Gurnall",
+    "nameKo": "윌리엄 거널",
+    "years": "1617–1679",
+    "desc": "잉글랜드의 청교도 목회자. 『완전 무장한 그리스도인』의 저자."
+  },
+  {
+    "id": "manton",
+    "name": "Thomas Manton",
+    "nameKo": "토머스 맨턴",
+    "years": "1620–1677",
+    "desc": "잉글랜드의 청교도 신학자. 『맨턴 전집』의 저자."
+  },
+  {
+    "id": "whitefield",
+    "name": "George Whitefield",
+    "nameKo": "조지 휫필드",
+    "years": "1714–1770",
+    "desc": "잉글랜드의 부흥 설교자. 대각성 운동을 이끈 설교자."
   }
 ]
