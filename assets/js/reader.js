@@ -206,18 +206,31 @@
     if (sc) sc.textContent = "출처: " + book.source + ". 판본: " + (book.edition || "") + ".";
   }
   /* Chapter file follows the book slug: data/chapters/<slug>-book01.json.
-     Adding a new book needs no JS change — just add its JSON file in that name. */
+     Adding a new book needs no JS change — just add its JSON file in that name.
+     A book split across files sets data.nextFile (e.g. "book02"); its chapters
+     are appended so the reader shows one continuous volume. */
   var chapterFile = "data/chapters/" + bookSlug + "-book01.json";
+  function loadExtra(d, done) {
+    if (!d.nextFile) { done(); return; }
+    window.KRCC.getJSON("data/chapters/" + bookSlug + "-" + d.nextFile + ".json").then(function (d2) {
+      d.chapters = d.chapters.concat(d2.chapters);
+      d.nextFile = d2.nextFile;
+      loadExtra(d, done);
+    }).catch(function () { done(); });
+  }
   window.KRCC.getJSON(chapterFile).then(function (d) {
-    data = d; renderChapter();
-    if (bookSlug !== "city-of-god") {
-      Promise.all([window.KRCC.getJSON("data/books.json"), window.KRCC.getJSON("data/authors.json")]).then(function (res) {
-        var book = null, author = null;
-        res[0].forEach(function (b) { if (b.slug === bookSlug) book = b; });
-        if (book) res[1].forEach(function (a) { if (a.id === book.authorId) author = a; });
-        fillHeader(book, author);
-      }).catch(function () {});
-    }
+    data = d;
+    loadExtra(d, function () {
+      renderChapter();
+      if (bookSlug !== "city-of-god") {
+        Promise.all([window.KRCC.getJSON("data/books.json"), window.KRCC.getJSON("data/authors.json")]).then(function (res) {
+          var book = null, author = null;
+          res[0].forEach(function (b) { if (b.slug === bookSlug) book = b; });
+          if (book) res[1].forEach(function (a) { if (a.id === book.authorId) author = a; });
+          fillHeader(book, author);
+        }).catch(function () {});
+      }
+    });
   }).catch(function () {
     $("#chapterBody").innerHTML = '<div class="empty">본문 데이터를 불러오지 못했습니다. 이 책의 본문 파일(' + chapterFile + ')이 아직 준비되지 않았을 수 있습니다.</div>';
   });

@@ -3936,8 +3936,13 @@
     "intro": "에베소서 6장 10–20절을 강해한 거널의 대표작이다. 하나님의 전신 갑주를 입고 마귀와 싸우는 그리스도인의 영적 전쟁을 다룬다.",
     "toc": [
       {
-        "n": "전권",
-        "title": "The Christian in Complete Armour",
+        "n": "전권 (1부)",
+        "title": "The Christian in Complete Armour (Part 1)",
+        "ready": true
+      },
+      {
+        "n": "전권 (2부)",
+        "title": "The Christian in Complete Armour (Part 2)",
         "ready": true
       }
     ],
