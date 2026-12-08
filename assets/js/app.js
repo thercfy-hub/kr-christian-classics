@@ -51,9 +51,10 @@
        전부를 찾습니다. 42권 본문 전문 검색을 원하면 가벼운 별도 색인이 필요합니다. */
     Promise.all([
       getJSON("data/books.json"), getJSON("data/authors.json"),
-      getJSON("data/topics.json"), getJSON("data/chapters/city-of-god-book01.json")
+      getJSON("data/topics.json"), getJSON("data/chapters/city-of-god-book01.json"),
+      getJSON("data/chapters/mortification-of-sin-book01.json")
     ]).then(function (res) {
-      var books = res[0], authors = res[1], topics = res[2], chFiles = [res[3]];
+      var books = res[0], authors = res[1], topics = res[2], chFiles = [res[3], res[4]];
       var authorById = {}; authors.forEach(function (a) { authorById[a.id] = a; });
       var nq = norm(q), results = [];
       books.forEach(function (b) {
@@ -89,7 +90,7 @@
       });
       meta.textContent = "“" + q + "” — " + results.length + "건";
       if (!results.length) {
-        out.innerHTML = '<div class="empty"><p>검색 결과가 없습니다.</p><p class="small">다른 검색어를 입력해 보세요. 현재 검색 대상은 등록된 도서 48권, 저자 23명, 주제 16개와 『신국론』 제1권 발췌 본문입니다. CCEL 42권은 제목·저자·주제·소개글로 검색할 수 있습니다.</p></div>';
+        out.innerHTML = '<div class="empty"><p>검색 결과가 없습니다.</p><p class="small">다른 검색어를 입력해 보세요. 현재 검색 대상은 등록된 도서 48권, 저자 23명, 주제 16개와 『신국론』 제1권 발췌 본문, 『신자 안에 있는 죄의 죽임』 전권 본문입니다. CCEL 42권은 제목·저자·주제·소개글로 검색할 수 있습니다.</p></div>';
         return;
       }
       out.innerHTML = results.map(function (r) {
