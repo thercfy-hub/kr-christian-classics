@@ -58,8 +58,8 @@ Promise.all([KRCC.getJSON("data/authors.json"),KRCC.getJSON("data/books.json")])
  el.innerHTML='<h1>'+a.name+'</h1><p class="meta">'+a.nameKo+' · '+a.years+'</p><p>'+a.desc+'</p>'+
  '<h2>등록된 저작 ('+mine.length+'권)</h2>'+
  (mine.length?'<div class="grid">'+mine.map(function(b){
-  var badge=b.status==="reading"?'<span class="badge ready">일부 열람 가능</span>':'<span class="badge prep">준비 중</span>';
-  return '<article class="card">'+KRCC.coverHTML(b,a.name)+badge+'<h3><a href="book.html?slug='+b.slug+'">'+b.title+'</a></h3><p class="meta">'+b.year+'</p><p>'+b.intro.slice(0,90)+'…</p></article>';
+  var badge=KRCC.statusBadge(b);
+  return '<article class="card">'+KRCC.coverHTML(b,a.name,a.id)+badge+'<h3><a href="book.html?slug='+b.slug+'">'+b.title+'</a></h3><p class="meta">'+b.year+'</p><p>'+b.intro.slice(0,90)+'…</p></article>';
  }).join("")+'</div>':'<div class="empty">이 저자의 저작은 아직 등록되지 않았습니다. 준비되는 대로 추가합니다.</div>')+
  '<p><a href="authors.html">← 저자 목록으로 돌아가기</a></p>';
 });

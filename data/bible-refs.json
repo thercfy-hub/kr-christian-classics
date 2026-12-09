@@ -7,7 +7,8 @@
         "chapter": "preface",
         "para": "book-01-preface-p001"
       }
-    ]
+    ],
+    "refKo": "시편 94:15"
   },
   {
     "ref": "James 4:6",
@@ -17,7 +18,8 @@
         "chapter": "preface",
         "para": "book-01-preface-p002"
       }
-    ]
+    ],
+    "refKo": "야고보서 4:6"
   },
   {
     "ref": "1 Peter 5:5",
@@ -27,6 +29,7 @@
         "chapter": "preface",
         "para": "book-01-preface-p002"
       }
-    ]
+    ],
+    "refKo": "베드로전서 5:5"
   }
 ]

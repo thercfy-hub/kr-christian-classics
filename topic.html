@@ -57,8 +57,8 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
  el.innerHTML='<h1>'+topic+'</h1><p class="muted">이 주제를 다루는 등록 도서 '+mine.length+'권</p>'+
  (mine.length?'<div class="grid">'+mine.map(function(b){
   var a=byId[b.authorId]||{name:""};
-  var badge=b.status==="reading"?'<span class="badge ready">일부 열람 가능</span>':'<span class="badge prep">준비 중</span>';
-  return '<article class="card">'+KRCC.coverHTML(b,a.name)+badge+'<h3><a href="book.html?slug='+b.slug+'">'+b.title+'</a></h3><p class="meta">'+a.name+' · '+b.year+'</p></article>';
+  var badge=KRCC.statusBadge(b);
+  return '<article class="card">'+KRCC.coverHTML(b,a.name,b.authorId)+badge+'<h3><a href="book.html?slug='+b.slug+'">'+b.title+'</a></h3><p class="meta">'+a.name+' · '+b.year+'</p></article>';
  }).join("")+'</div>':'<div class="empty">이 주제를 다루는 등록 도서가 아직 없습니다.</div>')+
  '<p><a href="topics.html">← 주제 목록으로 돌아가기</a></p>';
 });

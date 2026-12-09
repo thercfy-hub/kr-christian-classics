@@ -307,3 +307,42 @@ body.dark-reader .parallel .col-ko { color: #b8b09a; }
 body.dark-reader .toc-sidebar a.disabled { color: #8a8378; }
 body.dark-reader .chapter-title { border-color: #4a463c; }
 body.dark-reader .footnotes-list { border-color: #4a463c; }
+
+/* ---------- 감사 수정 (2026-12-09): 검색 범위 안내·자동완성·광고 숨김·스켈레톤 ---------- */
+/* 빈 광고 자리 숨김 (AdSense 준비 전 — 게시자 ID가 정해지면 이 규칙을 지우고 광고를 넣는다) */
+.ad-rail, .ad-bottom, .ad-sticky-bottom { display: none !important; }
+body { padding-bottom: 0 !important; }
+/* 헤더 검색창 아래 범위 안내 */
+.header-search { position: relative; flex-wrap: wrap; }
+.header-search .search-scope { flex-basis: 100%; font-size: .72rem; color: #cfc5ac; line-height: 1.4; padding: 2px 0 0; }
+/* 자동완성 드롭다운 */
+.ac-dropdown { position: absolute; top: 100%; left: 0; right: 0; z-index: 120; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 8px 24px rgba(0,0,0,.18); margin-top: 4px; overflow: hidden; }
+.ac-dropdown[hidden] { display: none; }
+.ac-dropdown a { display: block; padding: .6em .9em; text-decoration: none; color: var(--ink); font-size: .92rem; border-top: 1px solid var(--line); }
+.ac-dropdown a:first-child { border-top: 0; }
+.ac-dropdown a:hover { background: var(--surface-2); color: var(--navy); }
+.search-box { position: relative; }
+.search-box .ac-dropdown { top: calc(100% + 4px); }
+/* 검색어 강조 */
+mark { background: #fdf3d0; color: inherit; padding: 0 .1em; border-radius: 2px; }
+/* 로딩 스켈레톤 */
+.skeleton { border-radius: 6px; background: linear-gradient(90deg, var(--surface-2) 25%, var(--surface) 50%, var(--surface-2) 75%);
+  background-size: 200% 100%; animation: sk-shimmer 1.4s linear infinite; }
+@keyframes sk-shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+.skeleton-line { height: 1em; margin: .7em 0; }
+.skeleton-card { height: 220px; margin-bottom: 18px; }
+/* 표지 구분: 저자별 색상 (P2-2) */
+.cover--pink { background: linear-gradient(150deg, #3a2a4a, #5a3d6e); }
+.cover--murray { background: linear-gradient(150deg, #1e3a2a, #2e5a40); }
+.cover--flavel { background: linear-gradient(150deg, #4a3524, #6e5238); }
+.cover--manton { background: linear-gradient(150deg, #2a3a4a, #3d5a6e); }
+.cover--ryle { background: linear-gradient(150deg, #3a2a1e, #6e4a2e); }
+.cover--owen { background: linear-gradient(150deg, #2a2a3a, #4a4468); }
+.cover--augustine { background: linear-gradient(150deg, #1e2a3a, #31445e); }
+.cover--gurnall { background: linear-gradient(150deg, #3a1e2a, #5e2a3a); }
+.cover--whitefield { background: linear-gradient(150deg, #24344a, #3d5a7e); }
+/* 히어로 축소 (P2-1) */
+.hero { padding: 44px 0 48px; }
+.hero-now { max-width: 640px; margin: 0 auto 1.4em; color: #d8cdb4; font-size: .98rem; }
+.hero-now a { color: #f3ead8; }

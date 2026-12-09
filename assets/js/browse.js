@@ -26,16 +26,18 @@
     return booksOf(authorId).filter(function (b) { return kindOf(b) === kind; }).length;
   }
   function statusBadge(b) {
-    return b.status === "reading"
-      ? '<span class="badge ready">열람 가능</span>'
-      : '<span class="badge prep">준비 중</span>';
+    return window.KRCC.statusBadge(b);
   }
   function bookCard(b) {
     var a = authorById[b.authorId] || {};
-    return '<article class="card">' + KRCC.coverHTML(b, a.name || "") + statusBadge(b) +
+    var range = window.KRCC.readRange(b);
+    var readBtn = b.status === "reading"
+      ? '<p><a class="btn" href="reader.html?book=' + esc(b.slug) + '&ch=preface">바로 읽기 →</a> <span class="small muted">' + esc(range) + '</span></p>'
+      : "";
+    return '<article class="card">' + KRCC.coverHTML(b, a.name || "", b.authorId) + statusBadge(b) +
       '<h3><a href="book.html?slug=' + esc(b.slug) + '">' + esc(b.title) + '</a></h3>' +
       '<p class="meta">' + esc(b.year || "") + ' · ' + KIND_LABEL[kindOf(b)] + '</p>' +
-      '<p>' + esc((b.intro || "").slice(0, 90)) + '…</p>' +
+      '<p>' + esc((b.intro || "").slice(0, 90)) + '…</p>' + readBtn +
       '<p><a href="book.html?slug=' + esc(b.slug) + '">자세히 보기 →</a></p></article>';
   }
   function bookGroup(kind, books) {
@@ -180,6 +182,6 @@
       parseHash(); render();
     });
   }).catch(function () {
-    root.innerHTML = '<div class="empty">찾아보기 데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.</div>';
+    root.innerHTML = '<div class="empty">찾아보기 데이터를 불러오지 못했습니다.<p><button class="btn secondary" type="button" onclick="location.reload()">다시 시도</button></p></div>';
   });
 })();

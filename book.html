@@ -60,12 +60,14 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
  document.getElementById("bookJsonLd").textContent=JSON.stringify({"@context":"https://schema.org","@type":"Book","name":b.title,"author":{"@type":"Person","name":a.name},"inLanguage":"en","datePublished":b.year});
  var langs=b.languages.length?b.languages.map(function(l){return l==="en"?"English":"한국어";}).join(", "):"없음";
  var readBtn=b.status==="reading"?'<p><a class="btn" href="reader.html?book='+b.slug+'&ch=preface">서문부터 읽기 →</a></p>':'<div class="notice"><strong>원문 열람 준비 중 / 번역 준비 중</strong><br>이 도서는 원문과 한국어 번역이 모두 준비 중입니다. 본문이 등록되는 대로 이곳에서 읽을 수 있습니다.</div>';
+ var statusText=KRCC.statusLabel(b)+(KRCC.readRange(b)?" · "+KRCC.readRange(b):"");
  var toc=b.toc.map(function(t){return '<li>'+t.n+' — '+t.title+(t.ready?' <span class="badge ready">열람 가능</span>':' <span class="badge prep">준비 중</span>')+'</li>';}).join("");
  var tags=b.topics.map(function(t){return '<a class="tag" href="topic.html?topic='+encodeURIComponent(t)+'">'+t+'</a>';}).join("");
  var refs=b.refs.length?b.refs.map(function(x){return '<a class="tag" href="bible.html?ref='+encodeURIComponent(x)+'">'+x+'</a>';}).join(""):'<span class="muted">등록된 본문에 성경 구절 참조가 아직 없습니다.</span>';
- el.innerHTML='<div class="book-detail"><div>'+KRCC.coverHTML(b,a.name)+'</div><div>'+
+ el.innerHTML='<div class="book-detail"><div>'+KRCC.coverHTML(b,a.name,b.authorId)+'</div><div>'+
  '<h1>'+b.title+'</h1><p class="slogan" style="font-family:var(--serif);color:var(--gold)">'+b.titleKo+'</p>'+
  '<dl class="facts"><dt>저자</dt><dd><a href="author.html?id='+b.authorId+'">'+a.name+'</a> ('+a.nameKo+', '+a.years+')</dd>'+
+ '<dt>열람 상태</dt><dd>'+KRCC.statusBadge(b)+' '+statusText+'</dd>'+
  '<dt>원제</dt><dd>'+b.title+'</dd><dt>저작 연도</dt><dd>'+b.year+' ('+b.yearNote+')</dd>'+
  '<dt>번역자</dt><dd>'+(b.translator||"번역 준비 중")+'</dd>'+
  '<dt>원문 출처</dt><dd>'+b.source+'</dd><dt>판본</dt><dd>'+b.edition+'</dd>'+
