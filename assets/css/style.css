@@ -202,7 +202,7 @@ body.dark-reader .toc-sidebar a:hover{background:#33332e}
   body{font-size:17px}
 }
 
-/* ---------- 홈페이지 개선 (2026-12-04): 타이포그래피·장식·추천·광고 자리 ---------- */
+/* ---------- 홈페이지 개선 (2026-12-04): 타이포그래피·장식·추천 ---------- */
 /* 타이포그래피: 제목 줄바꿈 균형, 본문 행간 소폭 확대, 모바일 히어로 제목 */
 h1, h2, h3 { text-wrap: balance; }
 body { line-height: 1.75; }
@@ -218,37 +218,10 @@ body { line-height: 1.75; }
 .featured-book .cover { height: auto; min-height: 240px; margin: 0; }
 .featured-book h3 .title-ko { font-size: .85em; color: var(--ink-soft); }
 .featured-book .btnrow { justify-content: flex-start; margin-top: 1em; }
-/* 양쪽 레일: 광고 예약 영역 (실제 광고 없음 — "광고 영역 · 준비 중" 표시만 있음).
-   넓은 화면(1440px 이상)에서만 표시. 너비는 화면 양쪽 여백 안에서만 커집니다.
-   가운데 콘텐츠(최대 1080px)를 절대 덮지 않습니다. */
-.ad-rail { position: fixed; top: 140px; z-index: 40; display: none; width: 160px; max-height: calc(100vh - 170px); overflow: hidden; border: 1px dashed var(--line); border-radius: 6px; background: var(--surface-2); color: var(--ink-faint); align-items: center; justify-content: center; text-align: center; }
-.ad-rail .ad-label { writing-mode: vertical-rl; font-size: .8rem; letter-spacing: .18em; padding: 18px 0; }
-.ad-rail-left { left: 0; }
-.ad-rail-right { right: 0; }
-@media (min-width: 1440px) {
-  .ad-rail { display: flex; width: clamp(120px, calc((100vw - 1080px) / 2 - 12px), 180px); }
-}
-.ad-bottom { border: 1px dashed var(--line); border-radius: 6px; background: var(--surface-2); color: var(--ink-faint); text-align: center; padding: 20px 12px; margin: 40px 0 0; font-size: .85rem; }
-/* ---------- 하단 고정 광고 (2026-12-04, 사용자 요청) ----------
-   1440px 미만(양쪽 레일이 안 보이는 화면)에서만 표시. 작게 화면 아래쪽에
-   고정돼 스크롤 중에도 보인다. 닫기(×)를 누르면 사라지고 아래 여백도 없어진다.
-   1440px 이상에서는 기존 아래쪽 광고(.ad-bottom)를 쓴다. */
-.ad-sticky-bottom { display: none; }
-.ad-sticky-close { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); background: none; border: 0; font-size: 1.2rem; line-height: 1; min-height: 36px; min-width: 36px; color: var(--ink-faint); cursor: pointer; }
-@media (max-width: 1439px) {
-  .ad-sticky-bottom { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; min-height: 52px; align-items: center; justify-content: center; border-top: 1px dashed var(--line); background: var(--surface-2); color: var(--ink-faint); font-size: .85rem; padding: 8px 48px 8px 12px; }
-  .ad-bottom { display: none; }
-  body { padding-bottom: 64px; }
-  body.no-sticky-ad { padding-bottom: 0; }
-}
-body.dark-reader .ad-sticky-bottom { background: #242420; border-color: #4a463c; color: #b8b09a; }
-/* 어두운 독서 화면에서도 광고 자리가 눈에 띄지 않게 */
-body.dark-reader .ad-bottom, body.dark-reader .ad-rail { background: #242420; border-color: #4a463c; color: #b8b09a; }
 @media (max-width: 768px) {
   .hero h1 { font-size: 1.85rem; }
   .featured-book { grid-template-columns: 1fr; gap: 18px; }
   .featured-book .cover { min-height: 200px; }
-  .ad-bottom { padding: 12px; margin-top: 28px; font-size: .8rem; }
 }
 
 /* ---------- 라운드 4 (2026-12-04): 서체·통계·읽기 진행률·인쇄 ---------- */
@@ -266,9 +239,9 @@ body.dark-reader .ad-bottom, body.dark-reader .ad-rail { background: #242420; bo
 body.dark-reader .reading-progress { background: var(--gold-soft); }
 /* 링크 복사 버튼 피드백 */
 .tool-btn.copied { background: var(--navy); color: #fff; border-color: var(--navy); }
-/* 인쇄: 본문만 깔끔하게 (헤더·도구·레일·광고·푸터·목차 숨김) */
+/* 인쇄: 본문만 깔끔하게 (헤더·도구·푸터·목차 숨김) */
 @media print {
-  .site-header, .reader-toolbar, .toc-sidebar, .ad-rail, .ad-bottom, .ad-sticky-bottom,
+  .site-header, .reader-toolbar, .toc-sidebar,
   .site-footer, .chapter-nav, .fn-backdrop, .fn-popup, .reading-progress, .skip-link { display: none !important; }
   body { background: #fff; color: #000; font-size: 12pt; }
   .wrap { max-width: none; padding: 0; }
@@ -311,10 +284,7 @@ body.dark-reader .toc-sidebar a.disabled { color: #8a8378; }
 body.dark-reader .chapter-title { border-color: #4a463c; }
 body.dark-reader .footnotes-list { border-color: #4a463c; }
 
-/* ---------- 감사 수정 (2026-12-09): 검색 범위 안내·자동완성·광고 숨김·스켈레톤 ---------- */
-/* 빈 광고 자리 숨김 (AdSense 준비 전 — 게시자 ID가 정해지면 이 규칙을 지우고 광고를 넣는다) */
-.ad-rail, .ad-bottom, .ad-sticky-bottom { display: none !important; }
-body { padding-bottom: 0 !important; }
+/* ---------- 감사 수정 (2026-12-09): 검색 범위 안내·자동완성·스켈레톤 ---------- */
 /* 헤더 검색창 아래 범위 안내 */
 .header-search { position: relative; flex-wrap: wrap; }
 .header-search .search-scope { flex-basis: 100%; font-size: .72rem; color: #cfc5ac; line-height: 1.4; padding: 2px 0 0; }
