@@ -33,7 +33,11 @@
 <input type="search" name="q" placeholder="책·저자·주제 검색" aria-label="검색어">
 <button type="submit">검색</button></form>
 </div></header>
-<main id="main"><div class="wrap"><section class="block"><div class="section-head"><h2>성경 구절 색인</h2></div>
+<main id="main"><div class="wrap"><section class="block"><div class="section-head"><h2>성경 구절로 주석 찾기</h2></div>
+<p class="muted">찾고 싶은 성경 장을 누르면, 그 장을 다루는 주석·설교가 바로 열려요. 지금은 도서관에 있는 주석 10권 범위예요. 책이 늘어나면 색인도 함께 늘어납니다.</p>
+<p class="notice info"><strong>마태복음 14장은 없어요</strong> — 원본(CCEL)에 라일 마태복음 14장 강해가 빠져 있어요. 원본 결함이라 복원되는 대로 추가할게요.</p>
+<div id="bibleIndex"><p class="muted">색인을 불러오는 중…</p></div></section>
+<section class="block"><div class="section-head"><h2>성경 구절 색인</h2></div>
 <p class="muted">이 색인에는 현재 사이트에 실제로 등록된 본문에서 언급된 성경 구절만 수록합니다. 성경 본문 전체를 복제하지 않습니다.</p>
 <p class="notice info"><strong>대표 구절 (준비 중)</strong> — 현재 색인에는 대표 구절 3개만 들어 있습니다(모두 어거스틴 『신국론』 서문에서 인용). 본문이 추가되는 대로 색인도 함께 늘어납니다. 구절을 누르면 그 구절을 인용한 본문으로 바로 갑니다.</p>
 <div id="refDetail"></div><div class="chips" id="refList"></div>
@@ -50,6 +54,24 @@
 <li><a href="copyright.html">저작권 및 이용 안내</a></li><li><a href="contact.html">문의</a></li></ul></div>
 </div><p class="copy">© 2026 KR Christian Classics. 본 사이트의 원문은 퍼블릭 도메인 자료를 사용합니다. 자세한 내용은 <a href="copyright.html">저작권 및 이용 안내</a>를 참조하세요.</p></div></footer>
 <script src="assets/js/app.js"></script>
+<script>
+KRCC.getJSON("data/bible-index.json").then(function(idx){
+ var el=document.getElementById("bibleIndex");
+ if(!idx||!idx.books){el.innerHTML='<div class="empty">색인을 불러올 수 없습니다.</div>';return;}
+ function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+ el.innerHTML=idx.books.map(function(b){
+  var rows=b.chapters.map(function(c){
+   var label=b.bookKo+" "+c.n+"장";
+   if(c.missing){return '<div class="bible-row"><strong>'+esc(label)+'</strong> <span class="muted">'+esc(c.note||"원본에 강해가 없어요")+'</span></div>';}
+   var links=c.items.map(function(it){
+    return '<a href="reader.html?book='+encodeURIComponent(it.slug)+'&ch='+encodeURIComponent(it.ch)+'">'+esc(it.label)+'</a> <span class="muted">'+esc(it.note||"")+'</span>';
+   }).join(" · ");
+   return '<div class="bible-row"><strong>'+esc(label)+'</strong> '+links+'</div>';
+  }).join("");
+  return '<h3>'+esc(b.bookKo)+' <span class="muted">'+esc(b.bookEn)+'</span></h3>'+rows;
+ }).join("");
+});
+</script>
 <script>
 var ref=(new URLSearchParams(location.search)).get("ref");
 KRCC.getJSON("data/bible-refs.json").then(function(refs){

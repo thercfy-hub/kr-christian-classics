@@ -1,0 +1,680 @@
+{
+ "generated": "2026-12-10",
+ "note": "도서관 주석 10권이 다루는 성경 장. 마태복음 14장은 원본(CCEL)에 강해가 없어 색인에서 빠짐.",
+ "books": [
+  {
+   "bookEn": "Psalms",
+   "bookKo": "시편",
+   "testament": "OT",
+   "chapters": [
+    {
+     "n": 119,
+     "items": [
+      {
+       "slug": "manton-works-vol-6",
+       "ch": "3",
+       "label": "맨턴 전집 제6권",
+       "note": "시편 119:1-46 설교"
+      },
+      {
+       "slug": "manton-works-vol-7",
+       "ch": "3",
+       "label": "맨턴 전집 제7권",
+       "note": "시편 119:47-98 설교"
+      },
+      {
+       "slug": "manton-works-vol-8",
+       "ch": "3",
+       "label": "맨턴 전집 제8권",
+       "note": "시편 119:98-141 설교"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bookEn": "Isaiah",
+   "bookKo": "이사야",
+   "testament": "OT",
+   "chapters": [
+    {
+     "n": 53,
+     "items": [
+      {
+       "slug": "manton-works-vol-3",
+       "ch": "4",
+       "label": "맨턴 전집 제3권",
+       "note": "이사야 53장 강해"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bookEn": "Zechariah",
+   "bookKo": "스가랴",
+   "testament": "OT",
+   "chapters": [
+    {
+     "n": 14,
+     "items": [
+      {
+       "slug": "manton-works-vol-5",
+       "ch": "5",
+       "label": "맨턴 전집 제5권",
+       "note": "스가랴 14:9 설교"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bookEn": "Matthew",
+   "bookKo": "마태복음",
+   "testament": "NT",
+   "chapters": [
+    {
+     "n": 1,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "1",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 1장 강해"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "2",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 2장 강해"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "3",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 3장 강해"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "4",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 4장 강해"
+      },
+      {
+       "slug": "manton-works-vol-1",
+       "ch": "6",
+       "label": "맨턴 전집 제1권",
+       "note": "시험 설교 (마 4:1-11)"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "5",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 5장 강해"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "6",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 6장 강해"
+      },
+      {
+       "slug": "manton-works-vol-1",
+       "ch": "5",
+       "label": "맨턴 전집 제1권",
+       "note": "주기도문 강해 (마 6:9-13)"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "7",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 7장 강해"
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "8",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 8장 강해"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "9",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 9장 강해"
+      },
+      {
+       "slug": "manton-works-vol-2",
+       "ch": "4",
+       "label": "맨턴 전집 제2권",
+       "note": "자비 강론 포함 (마 9:13)"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "10",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 10장 강해"
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "11",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 11장 강해"
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "12",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 12장 강해"
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "13",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 13장 강해"
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "missing": true,
+     "note": "원본(CCEL)에 마태복음 14장 강해가 없어요"
+    },
+    {
+     "n": 15,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "14",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 15장 강해"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "15",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 16장 강해"
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "16",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 17장 강해"
+      },
+      {
+       "slug": "manton-works-vol-1",
+       "ch": "7",
+       "label": "맨턴 전집 제1권",
+       "note": "변화산 설교 (마 17:1-8)"
+      }
+     ]
+    },
+    {
+     "n": 18,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "17",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 18장 강해"
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "18",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 19장 강해"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "19",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 20장 강해"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "20",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 21장 강해"
+      }
+     ]
+    },
+    {
+     "n": 22,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "21",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 22장 강해"
+      },
+      {
+       "slug": "manton-works-vol-20",
+       "ch": "3",
+       "label": "맨턴 전집 제20권",
+       "note": "마 22:14 설교"
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "22",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 23장 강해"
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "23",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 24장 강해"
+      }
+     ]
+    },
+    {
+     "n": 25,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "24",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 25장 강해"
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "25",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 26장 강해"
+      }
+     ]
+    },
+    {
+     "n": 27,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "26",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 27장 강해"
+      }
+     ]
+    },
+    {
+     "n": 28,
+     "items": [
+      {
+       "slug": "expository-thoughts-on-matthew",
+       "ch": "27",
+       "label": "라일 『마태복음 강해』",
+       "note": "마태복음 28장 강해"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bookEn": "Mark",
+   "bookKo": "마가복음",
+   "testament": "NT",
+   "chapters": [
+    {
+     "n": 7,
+     "items": [
+      {
+       "slug": "manton-works-vol-20",
+       "ch": "3",
+       "label": "맨턴 전집 제20권",
+       "note": "막 7:37 설교"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bookEn": "Romans",
+   "bookKo": "로마서",
+   "testament": "NT",
+   "chapters": [
+    {
+     "n": 8,
+     "items": [
+      {
+       "slug": "mortification-of-sin",
+       "ch": "1",
+       "label": "오웬 『신자 안에 있는 죄의 죽임』",
+       "note": "롬 8:13을 본문으로 한 전권"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bookEn": "2 Corinthians",
+   "bookKo": "고린도후서",
+   "testament": "NT",
+   "chapters": [
+    {
+     "n": 4,
+     "items": [
+      {
+       "slug": "manton-works-vol-20",
+       "ch": "3",
+       "label": "맨턴 전집 제20권",
+       "note": "고후 4:17 설교"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bookEn": "Ephesians",
+   "bookKo": "에베소서",
+   "testament": "NT",
+   "chapters": [
+    {
+     "n": 6,
+     "items": [
+      {
+       "slug": "christian-in-complete-armour",
+       "ch": "1",
+       "label": "거널 『완전 무장한 그리스도인』 1부",
+       "note": "엡 6:10-20 전신갑주 강해"
+      },
+      {
+       "slug": "christian-in-complete-armour",
+       "ch": "2",
+       "label": "거널 『완전 무장한 그리스도인』 2부",
+       "note": "엡 6:10-20 전신갑주 강해"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bookEn": "Philippians",
+   "bookKo": "빌립보서",
+   "testament": "NT",
+   "chapters": [
+    {
+     "n": 1,
+     "items": [
+      {
+       "slug": "manton-works-vol-20",
+       "ch": "3",
+       "label": "맨턴 전집 제20권",
+       "note": "빌 1:21 설교"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "items": [
+      {
+       "slug": "manton-works-vol-20",
+       "ch": "3",
+       "label": "맨턴 전집 제20권",
+       "note": "빌 3:7-14, 17-21 설교"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bookEn": "Colossians",
+   "bookKo": "골로새서",
+   "testament": "NT",
+   "chapters": [
+    {
+     "n": 1,
+     "items": [
+      {
+       "slug": "manton-works-vol-1",
+       "ch": "8",
+       "label": "맨턴 전집 제1권",
+       "note": "그리스도의 영원한 존재 (골 1:14-16)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bookEn": "2 Thessalonians",
+   "bookKo": "데살로니가후서",
+   "testament": "NT",
+   "chapters": [
+    {
+     "n": 1,
+     "items": [
+      {
+       "slug": "manton-works-vol-20",
+       "ch": "3",
+       "label": "맨턴 전집 제20권",
+       "note": "살후 1:4-12 설교"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "items": [
+      {
+       "slug": "manton-works-vol-3",
+       "ch": "3",
+       "label": "맨턴 전집 제3권",
+       "note": "데살로니가후서 2장 설교 18편"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bookEn": "James",
+   "bookKo": "야고보서",
+   "testament": "NT",
+   "chapters": [
+    {
+     "n": 1,
+     "items": [
+      {
+       "slug": "manton-works-vol-4",
+       "ch": "3",
+       "label": "맨턴 전집 제4권",
+       "note": "야고보서 주석 전권"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "items": [
+      {
+       "slug": "manton-works-vol-4",
+       "ch": "3",
+       "label": "맨턴 전집 제4권",
+       "note": "야고보서 주석 전권"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "items": [
+      {
+       "slug": "manton-works-vol-4",
+       "ch": "3",
+       "label": "맨턴 전집 제4권",
+       "note": "야고보서 주석 전권"
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "items": [
+      {
+       "slug": "manton-works-vol-4",
+       "ch": "3",
+       "label": "맨턴 전집 제4권",
+       "note": "야고보서 주석 전권"
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "items": [
+      {
+       "slug": "manton-works-vol-4",
+       "ch": "3",
+       "label": "맨턴 전집 제4권",
+       "note": "야고보서 주석 전권"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bookEn": "1 John",
+   "bookKo": "요한1서",
+   "testament": "NT",
+   "chapters": [
+    {
+     "n": 2,
+     "items": [
+      {
+       "slug": "manton-works-vol-20",
+       "ch": "3",
+       "label": "맨턴 전집 제20권",
+       "note": "요일 2:12-14 설교"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "items": [
+      {
+       "slug": "manton-works-vol-20",
+       "ch": "3",
+       "label": "맨턴 전집 제20권",
+       "note": "요일 3:1-4 설교"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bookEn": "Jude",
+   "bookKo": "유다서",
+   "testament": "NT",
+   "chapters": [
+    {
+     "n": 1,
+     "items": [
+      {
+       "slug": "manton-works-vol-5",
+       "ch": "3",
+       "label": "맨턴 전집 제5권",
+       "note": "유다서 주석"
+      },
+      {
+       "slug": "manton-works-vol-5",
+       "ch": "4",
+       "label": "맨턴 전집 제5권",
+       "note": "유다서 강해"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

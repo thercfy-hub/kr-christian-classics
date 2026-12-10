@@ -77,6 +77,9 @@ section.block{padding:44px 0 8px}
 .cover .ca{font-size:.85rem;color:var(--gold-soft);margin-top:.6em}
 .cover .rule{width:40px;border-top:1px solid var(--gold-soft);margin:10px 0 0}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
+.bible-row{padding:.5em 0;border-bottom:1px solid var(--line)}
+.bible-row strong{display:inline-block;min-width:8.5em}
+.bible-row:last-child{border-bottom:0}
 .chip{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:.5em 1em;text-decoration:none;color:var(--ink)}
 .chip:hover{border-color:var(--gold);color:var(--gold)}
 .empty{background:var(--surface);border:1px dashed var(--line);border-radius:6px;padding:28px;text-align:center;color:var(--ink-soft)}
