@@ -1,5 +1,0 @@
-# ads.txt — 한국 기독교 고전 도서관 (kr-christian-classics)
-# Google AdSense 게시자 ID가 아직 없습니다. AdSense 계정을 만들고 게시자 ID(pub-로 시작)를
-# 받으면 아래 주석을 지우고 실제 게시자 ID로 이 파일을 채우세요.
-# 예: google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
-# 현재 이 사이트에는 광고가 게재되지 않으며, 광고 코드도 들어 있지 않습니다.
