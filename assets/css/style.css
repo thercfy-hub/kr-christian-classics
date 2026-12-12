@@ -315,6 +315,7 @@ mark { background: #fdf3d0; color: inherit; padding: 0 .1em; border-radius: 2px;
 .cover--augustine { background: linear-gradient(150deg, #1e2a3a, #31445e); }
 .cover--gurnall { background: linear-gradient(150deg, #3a1e2a, #5e2a3a); }
 .cover--whitefield { background: linear-gradient(150deg, #24344a, #3d5a7e); }
+.cover--matthew-henry { background: linear-gradient(150deg, #1e3a3a, #2e5a5a); }
 /* 히어로 축소 (P2-1) */
 .hero { padding: 44px 0 48px; }
 .hero-now { max-width: 640px; margin: 0 auto 1.4em; color: #d8cdb4; font-size: .98rem; }

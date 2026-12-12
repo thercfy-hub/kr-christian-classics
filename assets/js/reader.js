@@ -12,6 +12,15 @@
   var lh = parseFloat(store.getItem("krcc-lh") || "1.9");
   var dark = store.getItem("krcc-dark") === "1";
   var mode = store.getItem("krcc-lang") || "en";
+  /* 한국어만 있는 책(매튜 헨리 주석)에서는 영어 원문이 없어서 en 모드가
+     빈 화면("null")이 되므로, 책 정보를 읽은 뒤 ko 모드로 고정한다. */
+  var koOnly = false;
+  function applyLangMode() {
+    $$("[data-lang-mode]").forEach(function (x) {
+      x.setAttribute("aria-pressed", x.dataset.langMode === mode ? "true" : "false");
+      if (koOnly && x.dataset.langMode !== "ko") x.style.display = "none";
+    });
+  }
   function applyPrefs() {
     document.documentElement.style.setProperty("--fs", fs + "rem");
     document.documentElement.style.setProperty("--lh", lh);
@@ -55,7 +64,9 @@
     return '<strong>한국어 번역 준비 중</strong><br><span class="small">이 문단(' + p.id + ')의 한국어 번역은 아직 준비되지 않았습니다. 영어 원문은 “English만 보기” 또는 “나란히 보기”에서 읽을 수 있습니다.</span>';
   }
   function paraHTML(p) {
-    var body = paraBody(p.en, p);
+    /* 영어 원문이 없는 문단(en이 null)은 한국어 본문으로 대신 보여준다.
+       없으면 paraBody가 "null"이라는 글자를 그대로 찍어낸다. */
+    var body = paraBody(p.en || p.ko, p);
     if (mode === "ko") {
       if (p.ko) return '<p class="body" id="' + p.id + '">' + paraBody(p.ko, p) + '</p>';
       return '<p class="body para-ko" id="' + p.id + '">' + koPendingHTML(p) + '</p>';
@@ -115,7 +126,7 @@
   }
   function lastRefPara(n) {
     var p = null;
-    current.paragraphs.forEach(function (para) { if (para.en.indexOf("{{fn:" + n + "}}") !== -1 || (para.ko && para.ko.indexOf("{{fn:" + n + "}}") !== -1)) p = para.id; });
+    current.paragraphs.forEach(function (para) { if ((para.en || "").indexOf("{{fn:" + n + "}}") !== -1 || (para.ko && para.ko.indexOf("{{fn:" + n + "}}") !== -1)) p = para.id; });
     return p;
   }
 
@@ -189,7 +200,9 @@
     var nt = $("#bookNotice");
     if (nt) {
       var hasKo = book.languages && book.languages.indexOf("ko") !== -1;
-      var koNote = hasKo ? "한국어 번역과 영어 원문을 함께 제공합니다." : "한국어 번역은 준비 중입니다.";
+      var hasEn = book.languages && book.languages.indexOf("en") !== -1;
+      var koNote = !hasEn && hasKo ? "한국어 번역만 제공합니다 (영어 원문은 이 책에 없습니다)."
+        : hasKo ? "한국어 번역과 영어 원문을 함께 제공합니다." : "한국어 번역은 준비 중입니다.";
       if (data.excerptNote === "전권 전문") {
         nt.innerHTML = "<strong>전권 안내:</strong> 이 화면은 『" + esc(data.bookTitleKo || data.bookTitle) + "』 전권을 제공합니다. " + koNote;
       } else {
@@ -227,6 +240,12 @@
           var book = null, author = null;
           res[0].forEach(function (b) { if (b.slug === bookSlug) book = b; });
           if (book) res[1].forEach(function (a) { if (a.id === book.authorId) author = a; });
+          if (book && book.languages && book.languages.length === 1 && book.languages[0] === "ko") {
+            koOnly = true;
+            if (mode !== "ko") { mode = "ko"; store.setItem("krcc-lang", "ko"); }
+            applyLangMode();
+            renderChapter();
+          }
           fillHeader(book, author);
         }).catch(function () {});
       }
