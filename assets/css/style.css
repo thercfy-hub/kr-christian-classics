@@ -9,11 +9,13 @@
   --serif:"Noto Serif KR","Georgia","Times New Roman",serif;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR","Malgun Gothic",sans-serif;
   --read-w:680px; --fs:1.06rem; --lh:1.9;
+  /* 사이트 설정(data/site-settings.json)이 바꾸는 값. 기본값은 현재 디자인과 동일 */
+  --base-fs:16px; --hero-top:#24344a; --gold-hover:#85681f;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
-  font-size:16px;line-height:1.7;-webkit-text-size-adjust:100%}
+  font-size:var(--base-fs);line-height:1.7;-webkit-text-size-adjust:100%}
 a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
 a:hover{color:var(--gold)}
 h1,h2,h3,h4{font-family:var(--serif);color:var(--navy);line-height:1.35;margin:0 0 .6em}
@@ -46,13 +48,13 @@ hr{border:0;border-top:1px solid var(--line);margin:2em 0}
 .menu-toggle{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:4px;padding:.4em .7em;font-size:1.1rem}
 
 /* ---------- Hero ---------- */
-.hero{background:linear-gradient(180deg,#24344a,#1e2a3a);color:#f3ead8;padding:64px 0 72px;text-align:center;
+.hero{background:linear-gradient(180deg,var(--hero-top),var(--navy));color:#f3ead8;padding:64px 0 72px;text-align:center;
   border-bottom:4px solid var(--gold)}
 .hero h1{color:#f7efdc;font-size:2.3rem;margin-bottom:.4em}
 .hero .slogan{font-family:var(--serif);font-size:1.25rem;color:var(--gold-soft);margin-bottom:1em}
 .hero p.lead{max-width:640px;margin:0 auto 1.8em;color:#d8cdb4;font-size:1.05rem;line-height:1.8}
 .btn{display:inline-block;background:var(--gold);color:#fff;text-decoration:none;padding:.75em 1.5em;border-radius:4px;border:0;font-size:1rem;min-height:44px}
-.btn:hover{background:#85681f;color:#fff}
+.btn:hover{background:var(--gold-hover);color:#fff}
 .btn.ghost{background:transparent;border:1px solid var(--gold-soft);color:#f3ead8}
 .btn.ghost:hover{background:rgba(201,169,97,.15);color:#fff}
 .btn.secondary{background:var(--navy)}
@@ -199,7 +201,7 @@ body.dark-reader .toc-sidebar a:hover{background:#33332e}
   .fn-popup{left:0 !important;right:0;top:auto !important;bottom:0;width:100%;max-width:100%;
     max-height:70vh;border-radius:14px 14px 0 0;border-bottom:0}
   .fn-popup::before{content:"";display:block;width:44px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 10px}
-  body{font-size:17px}
+  body{font-size:calc(var(--base-fs) + 1px)}
 }
 
 /* ---------- 홈페이지 개선 (2026-12-04): 타이포그래피·장식·추천 ---------- */
@@ -320,3 +322,13 @@ mark { background: #fdf3d0; color: inherit; padding: 0 .1em; border-radius: 2px;
 .hero { padding: 44px 0 48px; }
 .hero-now { max-width: 640px; margin: 0 auto 1.4em; color: #d8cdb4; font-size: .98rem; }
 .hero-now a { color: #f3ead8; }
+
+/* ---------- 사이트 설정: 상단 공지 배너 (2026-12-12) ---------- */
+.site-banner{background:var(--gold);color:#fff}
+.site-banner[hidden]{display:none}
+.site-banner-inner{display:flex;align-items:center;gap:14px;padding-top:10px;padding-bottom:10px;font-size:.95rem}
+.site-banner-inner span{flex:1}
+.site-banner-inner a{color:#fff;font-weight:700;white-space:nowrap}
+.site-banner-close{background:none;border:0;color:#fff;font-size:1.3rem;line-height:1;padding:4px 8px;min-height:36px;min-width:36px}
+body.dark-reader .site-banner{background:#4a3d1a;color:#f3ead8}
+@media print{.site-banner{display:none !important}}
