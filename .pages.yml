@@ -390,6 +390,17 @@ content:
                 - value: reading
                   label: "열람 가능 (본문 JSON이 실제로 있을 때만)"
             description: "본문 JSON 파일이 실제로 준비되기 전에는 '열람 가능'으로 바꾸지 마세요."
+          - name: kind
+            label: "종류 (주석 / 신학 글)"
+            type: select
+            required: true
+            options:
+              values:
+                - value: commentary
+                  label: "주석 (성경 본문 해설)"
+                - value: theology
+                  label: "신학 글 (그 외)"
+            description: "홈 찾아보기에서 주석과 신학 글을 나누는 기준입니다. 비워 두면 신학 글로 분류됩니다."
           - name: source
             label: "원문 출처"
             type: text
