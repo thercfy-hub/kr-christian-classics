@@ -1,0 +1,215 @@
+{
+ "book": "owen-poema",
+ "bookTitle": "Poema",
+ "bookTitleKo": "포에마",
+ "volumeLabel": "전권",
+ "excerptNote": "전권 전문",
+ "nextNote": null,
+ "chapters": [
+  {
+   "key": "preface",
+   "n": "머리말",
+   "title": "포에마",
+   "titleKo": "포에마",
+   "paragraphs": [
+    {
+     "id": "owen-poema-p00001",
+     "en": null,
+     "ko": "포에마.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00002",
+     "en": null,
+     "ko": "[서문 주석. 1654년 크롬웰이 네덜란드와 평화를 맺는 데 성공했을 때 그에게 바쳐진 축사들 가운데서, 옥스퍼드 대학교는 시적 작품들을 모은 작은 팸플릿 『옥스퍼드 뮤즈들의 올리브 가지 바침(Musarum Oxoniensium Elaiophoria)』 등을 출판함으로써 축하의 헌정에 동참하였다. 그 첫 번째 작품은 오웬 박사의 손에서 나온 것으로, 그의 시재(詩才)의 유일한 본보기이다. 이 작품 앞에는 크롬웰이 대학교에 베푼 봉사를 기리는 헌사가 붙어 있었다. 그 헌사와 시가 뒤에 이어진다. -- 편집자]\n__________________________________________________________________\nSerenissimo Olivero, Reipub. Ang., Scot., et Hiber., Domino Protectori,\net Acad. Oxon. Cancell.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00003",
+     "en": null,
+     "ko": "잉글랜드, 스코틀랜드, 아일랜드 공화국의 호국경(護國卿)이시며\n옥스퍼드 대학교 총장이신, 가장 평온하신 올리버께.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00004",
+     "en": null,
+     "ko": "Quòd serò admodùm gratulabunda videatur (suo more) tibi accedere academia tua Oxoniensis, ex stupore est ingentis beneficii, ex quo rerum potitus es, suscepti, unde non nisi iteratis gaudiis excitari potuit. Expergefacta tandem, undique mutuò sibi gratantium plausibus, pacemque reboantibus terrarum mariumque vocibus, festinanter, et vix forsan composite decurrens, coram Celsitudine vestrâ devoluta, vota, quæ dulci somno soluta conceperat, effundit. Ad littus appulsi reliquam sentiunt aliquamdiu a jactatione sali vertiginem; nec, nisi refecti, rectà incedunt. Nobis, haud ita pridem, apud ignaros morum quibus hic vivimus, res erat. Lubrica inde et infida statio. More autem hominum evenit, ut pronis auribus calumnia excipiatur, laudi rara fides. Hinc modò gentis gloria et deliciæ fuimus, mox pæne ludibrium. Nec frustra sane oderunt literas, qui posteritatis conscientiam reformidant. Dei immortalis beneficio, suo gradu, per te, sistitur academia. Nonnihil temporis admirationi dicant stupenda; haud aliis hâc tempestate stetit gentis togatæ salus. Sævis tandem erepta periculis subito calore, et festinandi quâdam libidine, in vota hæc erumpit. Nemini ea gravia fore sperat, nisi cui perennare bellum cordi est, donec desertas urbes teneant antris ejectæ feræ, et antra vicissim occupent, pulsi urbibus, homines. Neque enim illud genus hominum attendunt musæ, quod rebus gerendis cùm sit vehementer impar, vehementer tamen affectat rerum imperia. Inde vero extra tela positi videamur, quòd tute nostri patrocinium proxime suscipere non dedignaris: neque alio a teipso monitore apud Celsitudinem vestram nobis opus est. Intercessoribus plerumque infida spes, præsertim in aulis principum, ubi rara absentium memoria, nisi opprimendis. Pacis ideo laudes, apud teipsum, rebus bellicis omni nostrâ laude majorem, plurimis victoriis quæsitæ, et quaquà patet orbis Christianus æternùm celebrandæ, academiam tuam canorâ voce resonantem, benigne (hoc est tuo more) ut accipias, humillime precatur,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00005",
+     "en": null,
+     "ko": "그대의 옥스퍼드 대학교가 (그 습관대로) 축하하며 그대에게 나아오는 것이 매우 늦어 보이는 것은, 그대가 권력을 잡은 이래 받은 거대한 은혜에 대한 경탄 때문이다. 그 은혜로 말미암아 대학교는 거듭되는 기쁨으로만 일깨워질 수 있었다. 마침내 깨어나, 사방에서 서로 축하하는 박수 소리와, 땅과 바다의 소리들이 평화를 메아리치는 가운데, 서둘러 — 아마도 단정하지 못하게 — 달려와, 전하의 앞에 엎드려, 달콤한 잠에서 풀려 품었던 소원들을 쏟아낸다. 해안에 닿은 자들은 한동안 바다의 흔들림에서 남은 어지럼증을 느끼며, 회복되지 않고는 곧게 걷지 못한다. 얼마 전까지만 해도 우리는, 우리가 여기서 살아가는 관습을 알지 못하는 이들 곁에서 일을 겪고 있었다. 그로 말미암아 처지는 미끄럽고 불안정하였다. 그러나 인간의 습성상, 비방은 기울어진 귀에 쉽게 받아들여지고, 칭찬은 드물게 믿어지는 일이 일어난다. 이로 말미암아 우리는 한때 민족의 영광과 기쁨이었으나, 곧 거의 조롱거리가 되었다. 후세의 양심의 심판을 두려워하는 자들이 학문을 미워하는 것은 참으로 헛된 일이 아니다. 불멸하신 하나님의 은혜로, 그대를 통하여, 대학교는 자기 지위에 세워진다. 놀라운 일들은 경탄에 얼마간의 시간을 바치라. 이 시대에 학문하는 백성의 안전은 그대 아닌 다른 이에게 달려 있지 않았다. 마침내 잔혹한 위험들에서 건져진 대학교는 갑작스러운 열정과 서두르려는 어떤 열망으로 이 소원들을 터뜨린다. 대학교는 이 소원들이 누구에게도 무겁게 여겨지지 않기를 바란다. 다만 전쟁이 영원히 계속되기를 마음에 품은 자에게는 예외인데, 그 전쟁은 동굴에서 쫓겨난 짐승들이 버려진 도시들을 차지하고, 도시에서 쫓겨난 사람들이 거꾸로 동굴들을 차지하게 될 때까지 계속되기를 바라는 것이다. 뮤즈들은 그런 부류의 사람들을 주목하지 않는다. 그들은 일을 처리하는 데 몹시 부적합하면서도, 몹시 열렬히 권력을 탐하는 자들이다. 그러나 우리가 화살의 범위 밖에 놓인 것처럼 보이는 것은, 그대 자신이 최근에 우리의 보호를 맡기를 마다하지 않으셨기 때문이다. 전하 앞에서 우리에게는 그대 자신 외에 다른 중재자가 필요하지 않다. 중재자들에 대한 희망은 대개 믿을 수 없으니, 특히 군주들의 궁정에서는 더욱 그러하다. 거기서는 부재한 자들에 대한 기억이 드물고, 있다면 억압하기 위한 것뿐이다. 그러므로 대학교는 가장 겸손히 간청한다. 그대 자신 앞에서, 전쟁의 일들에서 우리의 모든 칭찬보다 크신 그대 앞에서, 수많은 승리로 얻어지고 기독교 세계가 뻗어 있는 모든 곳에서 영원히 기념될 평화의 찬양을 노래하는 목소리로 울려 퍼지는 그대의 대학교를, 자비롭게 (곧 그대의 습관대로) 받아 주시기를.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00006",
+     "en": null,
+     "ko": "Serenissimæ Celsitudini tuæ\nDevotitsimus cliens,\nEt\nIn celeberrima Academia tua\nProcancellarius,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00007",
+     "en": null,
+     "ko": "가장 평온하신 전하의\n가장 헌신적인 의뢰인이며,\n또한\n그대의 가장 명성 높은 대학교의\n부총장인,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00008",
+     "en": null,
+     "ko": "Jo. Owen.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00009",
+     "en": null,
+     "ko": "존 오웬.\n__________________________________________________________________\nAd Protectorem.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00010",
+     "en": null,
+     "ko": "호국경에게.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00011",
+     "en": null,
+     "ko": "Pacifica Augusti quem non fecere poetam?\n아우구스투스의 평화로운 일들이 누구를 시인으로 만들지 않았는가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00012",
+     "en": null,
+     "ko": "Sanctior, ingenium et musa mihi, genius:\n나에게는 더 거룩한 재능과 뮤즈, 곧 수호신이 있으니:",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00013",
+     "en": null,
+     "ko": "Concolor haud cygnis, vano nec percitus oestro,\n백조들과 같은 색이 아니며, 헛된 열광에 사로잡히지도 않고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00014",
+     "en": null,
+     "ko": "Ex humili subitus vate poeta cano.\n낮은 음유시인에서 갑자기 시인이 되어 노래한다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00015",
+     "en": null,
+     "ko": "Quin magis ut placeam numero, numerisque refertus\n오히려 그 수에 들어가 기쁘게 하려고, 운율로 가득 차서",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00016",
+     "en": null,
+     "ko": "Advolo: nempe omnis musa chelysque tua est.\n날아간다. 참으로 모든 뮤즈와 리라는 그대의 것이다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00017",
+     "en": null,
+     "ko": "Quòd nisi consiliis academia fulta fuisset\n만일 대학교가 그 조언들로 지탱되지 않았더라면,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00018",
+     "en": null,
+     "ko": "Cæsaris, auspiciis gensque togata tuis;\n카이사르의 조언들로, 그리고 학문하는 백성이 그대의 후원 아래 지탱되지 않았더라면;",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00019",
+     "en": null,
+     "ko": "Excideras Auguste tibi, victoria noctem\n아우구스투스여, 그대는 자신에게서 떨어져 나갔을 것이며, 승리는 밤을",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00020",
+     "en": null,
+     "ko": "Senserat, haud pacis gloria tanta foret.\n느꼈을 것이고, 평화의 영광은 그토록 크지 않았을 것이다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00021",
+     "en": null,
+     "ko": "IIas tibi pro musis grates academia mittit,\n대학교는 뮤즈들을 대신하여 그대에게 이 감사들을 보낸다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00022",
+     "en": null,
+     "ko": "Qui pax una foris diceris, una domi:\n그대는 밖에서 하나의 평화라 불리고, 집에서 하나의 평화라 불리는 분이니:",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00023",
+     "en": null,
+     "ko": "Nomine utroque tuas laudes hæc pagina gestit\n이 페이지는 두 이름으로 그대의 찬양을 높이기를 갈망하니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00024",
+     "en": null,
+     "ko": "Tollere, qui pacis nomen et omen habes.\n평화의 이름과 징조를 지닌 그대의 찬양을.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00025",
+     "en": null,
+     "ko": "Accipias facilis, meritò quos reddit honores,\n마땅히 드리는 영예를 자비롭게 받아 주소서.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00026",
+     "en": null,
+     "ko": "Heroi invicto, pacis amica cohors.\n무적의 영웅에게, 평화를 사랑하는 무리가 드리는 영예를.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00027",
+     "en": null,
+     "ko": "Jo. Owen,\nAcad. Procan.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "owen-poema-p00028",
+     "en": null,
+     "ko": "존 오웬,\n대학교 부총장.",
+     "refs": [],
+     "fns": []
+    }
+   ],
+   "footnotes": []
+  }
+ ]
+}
