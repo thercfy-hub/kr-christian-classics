@@ -166,5 +166,40 @@
     "nameKo": "매튜 헨리",
     "years": "1662–1714",
     "desc": "잉글랜드의 청교도 목회자. 『성경 주석』 완전판과 간추린 주석의 저자."
+  },
+  {
+    "id": "charnock",
+    "name": "Stephen Charnock",
+    "nameKo": "스티븐 차녹",
+    "years": "1628–1680",
+    "desc": "잉글랜드의 청교도 신학자. 『하나님의 존재와 속성』과 중생에 관한 논고들의 저자."
+  },
+  {
+    "id": "boyce",
+    "name": "James P. Boyce",
+    "nameKo": "제임스 P. 보이스",
+    "years": "1827–1888",
+    "desc": "미국 남침례신학교의 초대 총장. 『조직신학 개요』의 저자."
+  },
+  {
+    "id": "edersheim",
+    "name": "Alfred Edersheim",
+    "nameKo": "알프레드 에더샤임",
+    "years": "1825–1889",
+    "desc": "유대교 전통과 예수 시대 연구의 학자. 『예수 그리스도의 생애와 시대』의 저자."
+  },
+  {
+    "id": "schaff",
+    "name": "Philip Schaff",
+    "nameKo": "필립 샤프",
+    "years": "1819–1893",
+    "desc": "독일계 미국 신학자이자 교회사학자. 교부 전집(ANF·NPNF)과 『기독교 신조』의 편집자."
+  },
+  {
+    "id": "barnes",
+    "name": "Albert Barnes",
+    "nameKo": "앨버트 반스",
+    "years": "1798–1870",
+    "desc": "미국 장로교회 목회자. 『반스의 신약 주석』의 저자."
   }
 ]

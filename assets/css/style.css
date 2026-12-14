@@ -332,3 +332,22 @@ mark { background: #fdf3d0; color: inherit; padding: 0 .1em; border-radius: 2px;
 .site-banner-close{background:none;border:0;color:#fff;font-size:1.3rem;line-height:1;padding:4px 8px;min-height:36px;min-width:36px}
 body.dark-reader .site-banner{background:#4a3d1a;color:#f3ead8}
 @media print{.site-banner{display:none !important}}
+.cover--luther { background: linear-gradient(150deg, #3a2e1e, #5e4a2e); }
+.cover--calvin { background: linear-gradient(150deg, #1e2e3a, #2e4a5e); }
+.cover--edwards { background: linear-gradient(150deg, #2e1e3a, #4a2e5e); }
+.cover--hodge { background: linear-gradient(150deg, #1e3a2e, #2e5e4a); }
+.cover--bavinck { background: linear-gradient(150deg, #3a1e2e, #5e2e4a); }
+.cover--kuyper { background: linear-gradient(150deg, #2e3a1e, #4a5e2e); }
+.cover--berkhof { background: linear-gradient(150deg, #1e1e3a, #2e2e5e); }
+.cover--watson { background: linear-gradient(150deg, #3a3a1e, #5e5e2e); }
+.cover--charnock { background: linear-gradient(150deg, #2a1e1e, #4a2e2e); }
+.cover--boston { background: linear-gradient(150deg, #1e2a2a, #2e4a4a); }
+.cover--baxter { background: linear-gradient(150deg, #33261a, #54402a); }
+.cover--boyce { background: linear-gradient(150deg, #1a2a3a, #2a445e); }
+.cover--bunyan { background: linear-gradient(150deg, #3a2a14, #5e4420); }
+.cover--spurgeon { background: linear-gradient(150deg, #14243a, #243a5e); }
+.cover--edersheim { background: linear-gradient(150deg, #2a3320, #445434); }
+.cover--wesley { background: linear-gradient(150deg, #3a1420, #5e2434); }
+.cover--schaff { background: linear-gradient(150deg, #20242e, #343a4a); }
+.cover--barnes { background: linear-gradient(150deg, #14332a, #245444); }
+.cover--rutherford { background: linear-gradient(150deg, #2e2014, #4a3420); }

@@ -1,0 +1,4709 @@
+{
+ "book": "spurgeon-puritan-catechism",
+ "bookTitle": "Puritan Catechism",
+ "bookTitleKo": "청교도 요리문답",
+ "volumeLabel": "전권",
+ "excerptNote": "전권 전문",
+ "nextNote": null,
+ "chapters": [
+  {
+   "key": "preface",
+   "n": "머리말",
+   "title": "청교도 요리문답",
+   "titleKo": "청교도 요리문답",
+   "paragraphs": [
+    {
+     "id": "spurgeon-puritan-catechism-p00001",
+     "en": null,
+     "ko": "찰스 해든 스펄전, 『청교도 요리문답』 (Puritan Catechism)",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00002",
+     "en": null,
+     "ko": "청교도 요리문답",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00003",
+     "en": null,
+     "ko": "증거 구절 포함",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00004",
+     "en": null,
+     "ko": "편찬",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00005",
+     "en": null,
+     "ko": "C. H. 스펄전",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00006",
+     "en": null,
+     "ko": "\"청교도들의 후계자\"",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00007",
+     "en": null,
+     "ko": "나는 모든 가정에서 좋은 요리문답을 사용하는 것이 시대의 늘어나는 오류들에 대한 큰 방책이 될 것이라고 확신합니다. 그래서 나는 웨스트민스터 총회 요리문답과 침례교 요리문답에서 이 작은 소책자를 편찬하여, 나의 교회와 회중이 사용하도록 하였습니다. 가정이나 반에서 이것을 사용하는 사람들은 그 의미를 설명하려고 힘써야 합니다. 그러나 그 말들은 조심스럽게 외워야 합니다. 세월이 지날수록 더 잘 이해하게 될 것이기 때문입니다. 주께서 나의 사랑하는 친구들과 그들의 가정을 영원히 복 주시기를 바라는 것이, 그들을 사랑하는 목사의 기도입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00008",
+     "en": null,
+     "ko": "C. H. 스펄전",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00009",
+     "en": null,
+     "ko": "너는 진리의 말씀을 옳게 분별하며 부끄러울 것이 없는 일꾼으로 인정된 자로 자신을 하나님 앞에 드리기를 힘쓰라. 디모데후서 2:15",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00010",
+     "en": null,
+     "ko": "1855년 10월 14일경에 출판되었으며, 당시 스펄전은 21세였다. 10월 14일에 스펄전은 뉴 파크 스트리트 예배당에 그를 들으려고 모인 수천 명에게 설교 제46번을 설교하였다. 그 설교가 출판되었을 때 이 요리문답에 대한 안내가 포함되어 있었다. 그날 아침의 본문은 \"주여, 주는 대대에 우리의 거처가 되셨나이다\"였다. 시편 90:1",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00011",
+     "en": null,
+     "ko": "질문 주제 번호",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00012",
+     "en": null,
+     "ko": "1 사람의 제일 되는 목적은 무엇입니까? 5901",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00013",
+     "en": null,
+     "ko": "2 하나님께서는 우리가 어떻게 그를 영화롭게 할 수 있는지 지시하기 위해 어떤 규칙을 주셨습니까? 5902",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00014",
+     "en": null,
+     "ko": "3 성경은 주로 무엇을 가르칩니까? 5903",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00015",
+     "en": null,
+     "ko": "4 하나님은 누구십니까? 5904",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00016",
+     "en": null,
+     "ko": "5 하나님은 한 분보다 더 많습니까? 5905",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00017",
+     "en": null,
+     "ko": "6 신격에는 몇 위가 있습니까? 5906",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00018",
+     "en": null,
+     "ko": "7 하나님의 작정은 무엇입니까? 5907",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00019",
+     "en": null,
+     "ko": "8 하나님께서는 그의 작정을 어떻게 실행하십니까? 5908",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00020",
+     "en": null,
+     "ko": "9 창조의 사역은 무엇입니까? 5909",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00021",
+     "en": null,
+     "ko": "10 하나님께서는 사람을 어떻게 창조하셨습니까? 5910",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00022",
+     "en": null,
+     "ko": "11 하나님의 섭리의 사역은 무엇입니까? 5911",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00023",
+     "en": null,
+     "ko": "12 하나님께서는 사람이 창조된 상태에서 사람에게 어떤 특별한 섭리의 행위를 행하셨습니까? 5912",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00024",
+     "en": null,
+     "ko": "13 우리의 조상들은 그들이 창조된 상태에 계속 머물렀습니까? 5913",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00025",
+     "en": null,
+     "ko": "14 죄는 무엇입니까? 5914",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00026",
+     "en": null,
+     "ko": "15 모든 인류는 아담의 첫 범죄로 타락하였습니까? 5915",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00027",
+     "en": null,
+     "ko": "16 타락은 인류를 어떤 상태로 만들었습니까? 5916",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00028",
+     "en": null,
+     "ko": "17 사람이 타락한 그 상태의 죄악성은 무엇에 있습니까? 5917",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00029",
+     "en": null,
+     "ko": "18 사람이 타락한 그 상태의 비참함은 무엇입니까? 5918",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00030",
+     "en": null,
+     "ko": "19 하나님께서는 모든 인류를 죄와 비참의 상태에서 멸망하도록 버려두셨습니까? 5919",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00031",
+     "en": null,
+     "ko": "20 하나님의 택하신 자들의 구속자는 누구십니까? 5920",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00032",
+     "en": null,
+     "ko": "21 하나님의 아들이신 그리스도는 어떻게 사람이 되셨습니까? 5921",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00033",
+     "en": null,
+     "ko": "22 그리스도는 우리의 구속자로서 어떤 직분을 수행하십니까? 5922",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00034",
+     "en": null,
+     "ko": "23 그리스도는 선지자의 직분을 어떻게 수행하십니까? 5923",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00035",
+     "en": null,
+     "ko": "24 그리스도는 제사장의 직분을 어떻게 수행하십니까? 5924",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00036",
+     "en": null,
+     "ko": "25 그리스도는 왕의 직분을 어떻게 수행하십니까? 5925",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00037",
+     "en": null,
+     "ko": "26 그리스도의 낮아지심은 무엇에 있었습니까? 5926",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00038",
+     "en": null,
+     "ko": "27 그리스도의 높아지심은 무엇에 있습니까? 5927",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00039",
+     "en": null,
+     "ko": "28 우리는 그리스도께서 사신 구속에 어떻게 참여하게 됩니까? 5928",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00040",
+     "en": null,
+     "ko": "29 성령께서는 그리스도께서 사신 구속을 우리에게 어떻게 적용하십니까? 5929",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00041",
+     "en": null,
+     "ko": "30 유효한 부르심은 무엇입니까? 5930",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00042",
+     "en": null,
+     "ko": "31 유효하게 부름받은 자들은 이생에서 어떤 혜택에 참여합니까? 5931",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00043",
+     "en": null,
+     "ko": "32 칭의는 무엇입니까? 5932",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00044",
+     "en": null,
+     "ko": "33 양자됨은 무엇입니까? 5933",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00045",
+     "en": null,
+     "ko": "34 성화는 무엇입니까? 5934",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00046",
+     "en": null,
+     "ko": "35 이생에서 칭의, 양자됨, 성화에 동반하거나 거기서 흘러나오는 혜택은 무엇입니까? 5935",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00047",
+     "en": null,
+     "ko": "36 신자들은 죽을 때 그리스도에게서 어떤 혜택을 받습니까? 5936",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00048",
+     "en": null,
+     "ko": "37 신자들은 부활 때 그리스도에게서 어떤 혜택을 받습니까? 5937",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00049",
+     "en": null,
+     "ko": "38 악인에게는 죽을 때 어떤 일이 행해집니까? 5938",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00050",
+     "en": null,
+     "ko": "39 악인에게는 심판의 날에 어떤 일이 행해집니까? 5939",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00051",
+     "en": null,
+     "ko": "40 하나님께서는 사람의 순종을 위한 규칙으로 무엇을 계시하셨습니까? 5940",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00052",
+     "en": null,
+     "ko": "41 십계명의 요지는 무엇입니까? 5941",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00053",
+     "en": null,
+     "ko": "42 제1계명은 무엇입니까? 5942",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00054",
+     "en": null,
+     "ko": "43 제1계명에서 요구되는 것은 무엇입니까? 5943",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00055",
+     "en": null,
+     "ko": "44 제2계명은 무엇입니까? 5944",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00056",
+     "en": null,
+     "ko": "45 제2계명에서 요구되는 것은 무엇입니까? 5945",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00057",
+     "en": null,
+     "ko": "46 제2계명에서 금지되는 것은 무엇입니까? 5946",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00058",
+     "en": null,
+     "ko": "47 제3계명은 무엇입니까? 5947",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00059",
+     "en": null,
+     "ko": "48 제3계명에서 요구되는 것은 무엇입니까? 5948",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00060",
+     "en": null,
+     "ko": "49 제4계명은 무엇입니까? 5949",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00061",
+     "en": null,
+     "ko": "50 제4계명에서 요구되는 것은 무엇입니까? 5950",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00062",
+     "en": null,
+     "ko": "51 안식일은 어떻게 거룩하게 지켜야 합니까? 5951",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00063",
+     "en": null,
+     "ko": "52 제5계명은 무엇입니까? 5952",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00064",
+     "en": null,
+     "ko": "53 제5계명에서 요구되는 것은 무엇입니까? 5953",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00065",
+     "en": null,
+     "ko": "54 제5계명에 붙은 이유는 무엇입니까? 5954",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00066",
+     "en": null,
+     "ko": "55 제6계명은 무엇입니까? 5955",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00067",
+     "en": null,
+     "ko": "56 제6계명에서 금지되는 것은 무엇입니까? 5956",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00068",
+     "en": null,
+     "ko": "57 제7계명은 무엇입니까? 5957",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00069",
+     "en": null,
+     "ko": "58 제7계명에서 금지되는 것은 무엇입니까? 5958",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00070",
+     "en": null,
+     "ko": "59 제8계명은 무엇입니까? 5959",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00071",
+     "en": null,
+     "ko": "60 제8계명에서 금지되는 것은 무엇입니까? 5960",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00072",
+     "en": null,
+     "ko": "61 제9계명은 무엇입니까? 5961",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00073",
+     "en": null,
+     "ko": "62 제9계명에서 요구되는 것은 무엇입니까? 5962",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00074",
+     "en": null,
+     "ko": "63 제10계명은 무엇입니까? 5963",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00075",
+     "en": null,
+     "ko": "64 제10계명에서 금지되는 것은 무엇입니까? 5964",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00076",
+     "en": null,
+     "ko": "65 어떤 사람이라도 하나님의 계명을 온전히 지킬 수 있습니까? 5965",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00077",
+     "en": null,
+     "ko": "66 율법의 모든 범죄가 똑같이 흉악합니까? 5966",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00078",
+     "en": null,
+     "ko": "67 모든 죄는 무엇을 받아야 합니까? 5967",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00079",
+     "en": null,
+     "ko": "68 우리는 죄로 인해 우리에게 마땅한 그의 진노와 저주를 어떻게 피할 수 있습니까? 5968",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00080",
+     "en": null,
+     "ko": "69 예수 그리스도를 믿는 믿음은 무엇입니까? 5969",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00081",
+     "en": null,
+     "ko": "70 생명에 이르는 회개는 무엇입니까? 5970",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00082",
+     "en": null,
+     "ko": "71 성령께서 우리에게 구속의 혜택을 전달하시는 외적 수단은 무엇입니까? 5971",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00083",
+     "en": null,
+     "ko": "72 말씀은 어떻게 구원에 유효하게 됩니까? 5972",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00084",
+     "en": null,
+     "ko": "73 말씀은 구원에 유효하게 되도록 어떻게 읽고 들어야 합니까? 5973",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00085",
+     "en": null,
+     "ko": "74 세례와 주의 만찬은 어떻게 영적으로 도움이 됩니까? 5974",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00086",
+     "en": null,
+     "ko": "75 세례는 무엇입니까? 5975",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00087",
+     "en": null,
+     "ko": "76 세례는 누구에게 베풀어야 합니까? 5976",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00088",
+     "en": null,
+     "ko": "77 믿음을 고백하는 자들의 유아에게 세례를 베풀어야 합니까? 5977",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00089",
+     "en": null,
+     "ko": "78 세례는 어떻게 올바르게 베풀어야 합니까? 5978",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00090",
+     "en": null,
+     "ko": "79 올바르게 세례를 받은 자들의 의무는 무엇입니까? 5979",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00091",
+     "en": null,
+     "ko": "80 주의 만찬은 무엇입니까? 5980",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00092",
+     "en": null,
+     "ko": "81 주의 만찬을 합당하게 받는 데 무엇이 요구됩니까? 5981",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00093",
+     "en": null,
+     "ko": "82 사도 바울이 주의 만찬과 관련하여 사용한 \"그가 오실 때까지\"라는 말은 무엇을 의미합니까? 5982",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00094",
+     "en": null,
+     "ko": "관련 주제 보기 신앙고백 5450 구원 지식의 요지 5750",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00095",
+     "en": null,
+     "ko": "주제 번호 05901",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00096",
+     "en": null,
+     "ko": "질문 1. 사람의 제일 되는 목적은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00097",
+     "en": null,
+     "ko": "답 사람의 제일 되는 목적은 하나님을 영화롭게 하고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00098",
+     "en": null,
+     "ko": "# 고린도전서 10:31",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00099",
+     "en": null,
+     "ko": "그를 영원히 즐거워하는 것입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00100",
+     "en": null,
+     "ko": "# 시편 73:25,26",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00101",
+     "en": null,
+     "ko": "주제 번호 05902",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00102",
+     "en": null,
+     "ko": "질문 2. 하나님께서는 우리가 어떻게 그를 영화롭게 할 수 있는지 지시하기 위해 어떤 규칙을 주셨습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00103",
+     "en": null,
+     "ko": "답 구약과 신약 성경에 담긴 하나님의 말씀은",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00104",
+     "en": null,
+     "ko": "# 에베소서 2:20 디모데후서 3:16",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00105",
+     "en": null,
+     "ko": "우리가 어떻게 하나님을 영화롭게 하고 그를 즐거워할 수 있는지 지시하는 유일한 규칙입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00106",
+     "en": null,
+     "ko": "# 요한일서 1:3",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00107",
+     "en": null,
+     "ko": "주제 번호 05903",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00108",
+     "en": null,
+     "ko": "질문 3. 성경은 주로 무엇을 가르칩니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00109",
+     "en": null,
+     "ko": "답 성경은 주로 사람이 하나님에 관하여 무엇을 믿어야 하는지와, 하나님께서 사람에게 어떤 의무를 요구하시는지를 가르칩니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00110",
+     "en": null,
+     "ko": "# 디모데후서 1:13 전도서 12:13",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00111",
+     "en": null,
+     "ko": "주제 번호 05904",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00112",
+     "en": null,
+     "ko": "질문 4. 하나님은 누구십니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00113",
+     "en": null,
+     "ko": "답 하나님은 영이시며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00114",
+     "en": null,
+     "ko": "# 요한복음 4:24",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00115",
+     "en": null,
+     "ko": "무한하시고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00116",
+     "en": null,
+     "ko": "# 욥기 11:7",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00117",
+     "en": null,
+     "ko": "영원하시고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00118",
+     "en": null,
+     "ko": "# 시편 90:2 디모데전서 1:17",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00119",
+     "en": null,
+     "ko": "변함이 없으십니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00120",
+     "en": null,
+     "ko": "# 야고보서 1:17",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00121",
+     "en": null,
+     "ko": "그의 존재와,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00122",
+     "en": null,
+     "ko": "# 출애굽기 3:14",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00123",
+     "en": null,
+     "ko": "지혜, 능력,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00124",
+     "en": null,
+     "ko": "# 시편 147:5",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00125",
+     "en": null,
+     "ko": "거룩하심,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00126",
+     "en": null,
+     "ko": "# 요한계시록 4:8",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00127",
+     "en": null,
+     "ko": "공의, 선하심과 진실하심에 있어서 그러하십니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00128",
+     "en": null,
+     "ko": "# 출애굽기 34:6,7",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00129",
+     "en": null,
+     "ko": "주제 번호 05905",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00130",
+     "en": null,
+     "ko": "질문 5. 하나님은 한 분보다 더 많습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00131",
+     "en": null,
+     "ko": "답 오직 한 분만 계시니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00132",
+     "en": null,
+     "ko": "# 신명기 6:4",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00133",
+     "en": null,
+     "ko": "살아 계시고 참되신 하나님이십니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00134",
+     "en": null,
+     "ko": "# 예레미야 10:10",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00135",
+     "en": null,
+     "ko": "주제 번호 05906",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00136",
+     "en": null,
+     "ko": "질문 6. 신격에는 몇 위가 있습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00137",
+     "en": null,
+     "ko": "답 신격에는 성부, 성자, 성령 세 위가 계시며, 이 세 분은 한 하나님이시니, 본질이 같으시고 능력과 영광이 동등하십니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00138",
+     "en": null,
+     "ko": "# 요한일서 5:7 마태복음 28:19",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00139",
+     "en": null,
+     "ko": "주제 번호 05907",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00140",
+     "en": null,
+     "ko": "질문 7. 하나님의 작정은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00141",
+     "en": null,
+     "ko": "답 하나님의 작정은 그의 뜻의 경륜에 따른 그의 영원한 목적이니, 그로써 그는 자신의 영광을 위해 일어나는 모든 일을 미리 정하셨습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00142",
+     "en": null,
+     "ko": "# 에베소서 1:11,12",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00143",
+     "en": null,
+     "ko": "주제 번호 05908",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00144",
+     "en": null,
+     "ko": "질문 8. 하나님께서는 그의 작정을 어떻게 실행하십니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00145",
+     "en": null,
+     "ko": "답 하나님께서는 창조의 사역과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00146",
+     "en": null,
+     "ko": "# 요한계시록 4:11",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00147",
+     "en": null,
+     "ko": "섭리의 사역에서 그의 작정을 실행하십니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00148",
+     "en": null,
+     "ko": "# 다니엘 4:35",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00149",
+     "en": null,
+     "ko": "주제 번호 05909",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00150",
+     "en": null,
+     "ko": "질문 9. 창조의 사역은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00151",
+     "en": null,
+     "ko": "답 창조의 사역은 하나님께서 모든 것을 만드신 것이니",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00152",
+     "en": null,
+     "ko": "# 창세기 1:1",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00153",
+     "en": null,
+     "ko": "무에서, 그의 능력의 말씀으로,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00154",
+     "en": null,
+     "ko": "# 히브리서 11:3",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00155",
+     "en": null,
+     "ko": "연속된 보통의 엿새 동안에,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00156",
+     "en": null,
+     "ko": "# 출애굽기 20:11",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00157",
+     "en": null,
+     "ko": "그리고 모든 것이 심히 좋았습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00158",
+     "en": null,
+     "ko": "# 창세기 1:31",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00159",
+     "en": null,
+     "ko": "주제 번호 05910",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00160",
+     "en": null,
+     "ko": "질문 10. 하나님께서는 사람을 어떻게 창조하셨습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00161",
+     "en": null,
+     "ko": "답 하나님께서는 사람을 남자와 여자로, 그의 형상대로 창조하셨으니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00162",
+     "en": null,
+     "ko": "# 창세기 1:27",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00163",
+     "en": null,
+     "ko": "지식과 의와 거룩함으로",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00164",
+     "en": null,
+     "ko": "# 골로새서 3:10 에베소서 4:24",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00165",
+     "en": null,
+     "ko": "피조물들을 다스리는 권세를 주셨습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00166",
+     "en": null,
+     "ko": "# 창세기 1:28",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00167",
+     "en": null,
+     "ko": "주제 번호 05911",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00168",
+     "en": null,
+     "ko": "질문 11. 하나님의 섭리의 사역은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00169",
+     "en": null,
+     "ko": "답 하나님의 섭리의 사역은 그의 가장 거룩하시고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00170",
+     "en": null,
+     "ko": "# 시편 145:17",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00171",
+     "en": null,
+     "ko": "지혜로우시며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00172",
+     "en": null,
+     "ko": "# 이사야 28:29",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00173",
+     "en": null,
+     "ko": "능력 있으신,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00174",
+     "en": null,
+     "ko": "# 히브리서 1:3",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00175",
+     "en": null,
+     "ko": "그의 모든 피조물과 그들의 모든 행위를 보존하시고 다스리시는 것입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00176",
+     "en": null,
+     "ko": "# 시편 103:19 마태복음 10:29",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00177",
+     "en": null,
+     "ko": "주제 번호 05912",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00178",
+     "en": null,
+     "ko": "질문 12. 하나님께서는 사람이 창조된 상태에서 사람에게 어떤 특별한 섭리의 행위를 행하셨습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00179",
+     "en": null,
+     "ko": "답 하나님께서는 사람을 창조하신 후, 온전한 순종을 조건으로 그와 생명의 언약을 맺으셨으니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00180",
+     "en": null,
+     "ko": "# 갈라디아서 3:12",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00181",
+     "en": null,
+     "ko": "죽음의 형벌 아래 선악을 알게 하는 나무의 열매를 먹는 것을 그에게 금하셨습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00182",
+     "en": null,
+     "ko": "# 창세기 2:17",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00183",
+     "en": null,
+     "ko": "주제 번호 05913",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00184",
+     "en": null,
+     "ko": "질문 13. 우리의 첫 조상들은 그들이 창조된 상태에 계속 머물렀습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00185",
+     "en": null,
+     "ko": "답 우리의 첫 조상들은 그들 자신의 의지의 자유에 맡겨졌으나, 하나님께 죄를 지음으로 그들이 창조된 상태에서 타락하였으니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00186",
+     "en": null,
+     "ko": "# 전도서 7:29",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00187",
+     "en": null,
+     "ko": "금지된 열매를 먹음으로 그러하였습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00188",
+     "en": null,
+     "ko": "# 창세기 3:6-8",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00189",
+     "en": null,
+     "ko": "주제 번호 05914",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00190",
+     "en": null,
+     "ko": "질문 14. 죄는 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00191",
+     "en": null,
+     "ko": "답 죄는 하나님의 율법에 부합하지 못하는 모든 부족이나, 그 율법을 범하는 것입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00192",
+     "en": null,
+     "ko": "# 요한일서 3:4",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00193",
+     "en": null,
+     "ko": "주제 번호 05915",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00194",
+     "en": null,
+     "ko": "질문 15. 모든 인류는 아담의 첫 범죄로 타락하였습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00195",
+     "en": null,
+     "ko": "답 언약이 아담과 맺어졌으니, 그 자신만을 위해서가 아니라 그의 후손을 위해서도 맺어졌으므로, 보통의 출생으로 그에게서 내려온 모든 인류는 그 안에서 죄를 지었고, 그의 첫 범죄로 그와 함께 타락하였습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00196",
+     "en": null,
+     "ko": "# 고린도전서 15:22 로마서 5:12",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00197",
+     "en": null,
+     "ko": "주제 번호 05916",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00198",
+     "en": null,
+     "ko": "질문 16. 타락은 인류를 어떤 상태로 만들었습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00199",
+     "en": null,
+     "ko": "답 타락은 인류를 죄와 비참의 상태로 만들었습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00200",
+     "en": null,
+     "ko": "# 로마서 5:18",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00201",
+     "en": null,
+     "ko": "주제 번호 05917",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00202",
+     "en": null,
+     "ko": "질문 17. 사람이 타락한 그 상태의 죄악성은 무엇에 있습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00203",
+     "en": null,
+     "ko": "답 사람이 타락한 그 상태의 죄악성은 아담의 첫 죄의 죄책과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00204",
+     "en": null,
+     "ko": "# 로마서 5:19",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00205",
+     "en": null,
+     "ko": "본래의 의의 부족과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00206",
+     "en": null,
+     "ko": "# 로마서 3:10",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00207",
+     "en": null,
+     "ko": "그의 온 본성의 부패에 있으니, 이는 흔히 원죄라고 불리며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00208",
+     "en": null,
+     "ko": "# 에베소서 2:1 시편 51:5",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00209",
+     "en": null,
+     "ko": "거기서 나오는 모든 실제적인 범죄들과 함께 그러합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00210",
+     "en": null,
+     "ko": "# 마태복음 15:19",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00211",
+     "en": null,
+     "ko": "주제 번호 05918",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00212",
+     "en": null,
+     "ko": "질문 18. 사람이 타락한 그 상태의 비참함은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00213",
+     "en": null,
+     "ko": "답 모든 인류는 타락으로 하나님과의 교제를 잃었고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00214",
+     "en": null,
+     "ko": "# 창세기 3:8,24",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00215",
+     "en": null,
+     "ko": "그의 진노와 저주 아래 있으며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00216",
+     "en": null,
+     "ko": "# 에베소서 2:3 갈라디아서 3:10",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00217",
+     "en": null,
+     "ko": "그리하여 이생의 모든 비참과, 죽음 자체와, 영원한 지옥의 고통을 받아 마땅하게 되었습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00218",
+     "en": null,
+     "ko": "# 로마서 6:23 마태복음 25:41",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00219",
+     "en": null,
+     "ko": "주제 번호 05919",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00220",
+     "en": null,
+     "ko": "질문 19. 하나님께서는 모든 인류를 죄와 비참의 상태에서 멸망하도록 버려두셨습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00221",
+     "en": null,
+     "ko": "답 하나님께서는 영원 전부터 그의 선하신 기쁘심을 따라 어떤 자들을 영생으로 택하셨으므로,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00222",
+     "en": null,
+     "ko": "# 데살로니가후서 2:13",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00223",
+     "en": null,
+     "ko": "그들을 죄와 비참의 상태에서 건져내어 구속자를 통해 구원의 상태로 인도하기 위해 은혜 언약을 맺으셨습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00224",
+     "en": null,
+     "ko": "# 로마서 5:21",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00225",
+     "en": null,
+     "ko": "주제 번호 05920",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00226",
+     "en": null,
+     "ko": "질문 20. 하나님의 택하신 자들의 구속자는 누구십니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00227",
+     "en": null,
+     "ko": "답 하나님의 택하신 자들의 유일한 구속자는 주 예수 그리스도이시니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00228",
+     "en": null,
+     "ko": "# 디모데전서 2:5",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00229",
+     "en": null,
+     "ko": "그는 하나님의 영원한 아들이시면서 사람이 되셨고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00230",
+     "en": null,
+     "ko": "# 요한복음 1:14",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00231",
+     "en": null,
+     "ko": "그리하여 두 구별된 본성과 한 인격으로 영원히 하나님이시며 사람이십니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00232",
+     "en": null,
+     "ko": "# 디모데전서 3:16 골로새서 2:9",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00233",
+     "en": null,
+     "ko": "주제 번호 05921",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00234",
+     "en": null,
+     "ko": "질문 21. 하나님의 아들이신 그리스도는 어떻게 사람이 되셨습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00235",
+     "en": null,
+     "ko": "답 하나님의 아들이신 그리스도는 참된 몸과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00236",
+     "en": null,
+     "ko": "# 히브리서 2:14",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00237",
+     "en": null,
+     "ko": "합리적인 영혼을 취하심으로 사람이 되셨으니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00238",
+     "en": null,
+     "ko": "# 마태복음 26:38 히브리서 4:15",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00239",
+     "en": null,
+     "ko": "동정녀 마리아에게서 성령의 능력으로 잉태되어 그녀에게서 나셨으나,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00240",
+     "en": null,
+     "ko": "# 누가복음 1:31,35",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00241",
+     "en": null,
+     "ko": "죄는 없으셨습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00242",
+     "en": null,
+     "ko": "# 히브리서 7:26",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00243",
+     "en": null,
+     "ko": "주제 번호 05922",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00244",
+     "en": null,
+     "ko": "질문 22. 그리스도는 우리의 구속자로서 어떤 직분을 수행하십니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00245",
+     "en": null,
+     "ko": "답 그리스도는 우리의 구속자로서 선지자의 직분과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00246",
+     "en": null,
+     "ko": "# 사도행전 3:22",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00247",
+     "en": null,
+     "ko": "제사장의 직분과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00248",
+     "en": null,
+     "ko": "# 히브리서 5:6",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00249",
+     "en": null,
+     "ko": "왕의 직분을 수행하시니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00250",
+     "en": null,
+     "ko": "# 시편 2:6",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00251",
+     "en": null,
+     "ko": "낮아지신 상태와 높아지신 상태 모두에서 그러하십니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00252",
+     "en": null,
+     "ko": "주제 번호 05923",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00253",
+     "en": null,
+     "ko": "질문 23. 그리스도는 선지자의 직분을 어떻게 수행하십니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00254",
+     "en": null,
+     "ko": "답 그리스도는 선지자의 직분을 수행하시니, 우리에게 계시하심으로",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00255",
+     "en": null,
+     "ko": "# 요한복음 1:18",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00256",
+     "en": null,
+     "ko": "그의 말씀과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00257",
+     "en": null,
+     "ko": "# 요한복음 20:31",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00258",
+     "en": null,
+     "ko": "성령으로,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00259",
+     "en": null,
+     "ko": "# 요한복음 14:26",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00260",
+     "en": null,
+     "ko": "우리의 구원을 위한 하나님의 뜻을 계시하십니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00261",
+     "en": null,
+     "ko": "주제 번호 05924",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00262",
+     "en": null,
+     "ko": "질문 24. 그리스도는 제사장의 직분을 어떻게 수행하십니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00263",
+     "en": null,
+     "ko": "답 그리스도는 제사장의 직분을 수행하시니, 단번에 자신을 제물로 드려 하나님의 공의를 만족시키시고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00264",
+     "en": null,
+     "ko": "# 히브리서 9:28",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00265",
+     "en": null,
+     "ko": "우리를 하나님과 화목하게 하시며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00266",
+     "en": null,
+     "ko": "# 히브리서 2:17",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00267",
+     "en": null,
+     "ko": "우리를 위해 계속 중보하십니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00268",
+     "en": null,
+     "ko": "# 히브리서 7:25",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00269",
+     "en": null,
+     "ko": "주제 번호 05925",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00270",
+     "en": null,
+     "ko": "질문 25. 그리스도는 왕의 직분을 어떻게 수행하십니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00271",
+     "en": null,
+     "ko": "답 그리스도는 왕의 직분을 수행하시니, 우리를 그에게 복종하게 하시고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00272",
+     "en": null,
+     "ko": "# 시편 110:3",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00273",
+     "en": null,
+     "ko": "우리를 다스리시고 지키시며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00274",
+     "en": null,
+     "ko": "# 마태복음 2:6 고린도전서 15:25",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00275",
+     "en": null,
+     "ko": "그의 원수와 우리의 원수 모두를 억제하시고 정복하십니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00276",
+     "en": null,
+     "ko": "주제 번호 05926",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00277",
+     "en": null,
+     "ko": "질문 26. 그리스도의 낮아지심은 무엇에 있었습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00278",
+     "en": null,
+     "ko": "답 그리스도의 낮아지심은 그가 나시되 낮은 처지에 나시고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00279",
+     "en": null,
+     "ko": "# 누가복음 2:7",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00280",
+     "en": null,
+     "ko": "율법 아래 나시며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00281",
+     "en": null,
+     "ko": "# 갈라디아서 4:4",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00282",
+     "en": null,
+     "ko": "이생의 비참을 겪으시고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00283",
+     "en": null,
+     "ko": "# 이사야 53:3",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00284",
+     "en": null,
+     "ko": "하나님의 진노와,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00285",
+     "en": null,
+     "ko": "# 마태복음 27:46",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00286",
+     "en": null,
+     "ko": "십자가의 저주받은 죽음을 겪으시며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00287",
+     "en": null,
+     "ko": "# 빌립보서 2:8",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00288",
+     "en": null,
+     "ko": "장사되시고 한동안 죽음의 권세 아래 머무르신 데 있었습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00289",
+     "en": null,
+     "ko": "# 마태복음 12:40",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00290",
+     "en": null,
+     "ko": "주제 번호 05927",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00291",
+     "en": null,
+     "ko": "질문 27. 그리스도의 높아지심은 무엇에 있습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00292",
+     "en": null,
+     "ko": "답 그리스도의 높아지심은 그가 셋째 날에 죽은 자 가운데서 다시 살아나시고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00293",
+     "en": null,
+     "ko": "# 고린도전서 15:4",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00294",
+     "en": null,
+     "ko": "하늘에 오르시고 하나님 아버지의 우편에 앉으시며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00295",
+     "en": null,
+     "ko": "# 마가복음 16:19",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00296",
+     "en": null,
+     "ko": "마지막 날에 세상을 심판하러 오시는 데 있습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00297",
+     "en": null,
+     "ko": "# 사도행전 17:31",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00298",
+     "en": null,
+     "ko": "주제 번호 05928",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00299",
+     "en": null,
+     "ko": "질문 28. 우리는 그리스도께서 사신 구속에 어떻게 참여하게 됩니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00300",
+     "en": null,
+     "ko": "답 우리는 그리스도께서 사신 구속에 참여하게 되니, 그것이 우리에게 유효하게 적용됨으로",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00301",
+     "en": null,
+     "ko": "# 요한복음 1:12",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00302",
+     "en": null,
+     "ko": "그의 성령으로 그러합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00303",
+     "en": null,
+     "ko": "# 디도서 3:5,6",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00304",
+     "en": null,
+     "ko": "주제 번호 05929",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00305",
+     "en": null,
+     "ko": "질문 29. 성령께서는 그리스도께서 사신 구속을 우리에게 어떻게 적용하십니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00306",
+     "en": null,
+     "ko": "답 성령께서는 그리스도께서 사신 구속을 우리에게 적용하시니, 우리 안에 믿음을 일으키시고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00307",
+     "en": null,
+     "ko": "# 에베소서 2:8",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00308",
+     "en": null,
+     "ko": "그 믿음으로 유효한 부르심 안에서 우리를 그리스도와 연합하게 하십니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00309",
+     "en": null,
+     "ko": "# 에베소서 3:17",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00310",
+     "en": null,
+     "ko": "주제 번호 05930",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00311",
+     "en": null,
+     "ko": "질문 30. 유효한 부르심은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00312",
+     "en": null,
+     "ko": "답 유효한 부르심은 하나님의 성령의 사역이니",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00313",
+     "en": null,
+     "ko": "# 디모데후서 1:9",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00314",
+     "en": null,
+     "ko": "그로써 우리에게 우리의 죄와 비참을 깨닫게 하시고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00315",
+     "en": null,
+     "ko": "# 사도행전 2:37",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00316",
+     "en": null,
+     "ko": "그리스도를 아는 지식으로 우리의 마음을 밝히시며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00317",
+     "en": null,
+     "ko": "# 사도행전 26:18",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00318",
+     "en": null,
+     "ko": "우리의 의지를 새롭게 하심으로,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00319",
+     "en": null,
+     "ko": "# 에스겔 36:26",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00320",
+     "en": null,
+     "ko": "복음에서 우리에게 값없이 제공된 예수 그리스도를 받아들이도록 우리를 설득하시고 가능하게 하십니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00321",
+     "en": null,
+     "ko": "# 요한복음 6:44,45",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00322",
+     "en": null,
+     "ko": "주제 번호 05931",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00323",
+     "en": null,
+     "ko": "질문 31. 유효하게 부름받은 자들은 이생에서 어떤 혜택에 참여합니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00324",
+     "en": null,
+     "ko": "답 유효하게 부름받은 자들은 이생에서 칭의와,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00325",
+     "en": null,
+     "ko": "# 로마서 8:30",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00326",
+     "en": null,
+     "ko": "양자됨과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00327",
+     "en": null,
+     "ko": "# 에베소서 1:5",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00328",
+     "en": null,
+     "ko": "성화와, 이생에서 그것들에 동반하거나 거기서 흘러나오는 여러 혜택에 참여합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00329",
+     "en": null,
+     "ko": "# 고린도전서 1:30",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00330",
+     "en": null,
+     "ko": "주제 번호 05932",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00331",
+     "en": null,
+     "ko": "질문 32. 칭의는 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00332",
+     "en": null,
+     "ko": "답 칭의는 하나님의 값없는 은혜의 행위이니, 그로써 그는 우리의 모든 죄를 용서하시고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00333",
+     "en": null,
+     "ko": "# 로마서 3:24 에베소서 1:7",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00334",
+     "en": null,
+     "ko": "우리에게 전가된 그리스도의 의로 말미암아 오직,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00335",
+     "en": null,
+     "ko": "# 고린도후서 5:21",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00336",
+     "en": null,
+     "ko": "그의 눈앞에 우리를 의롭다고 받아들이시며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00337",
+     "en": null,
+     "ko": "# 로마서 5:19",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00338",
+     "en": null,
+     "ko": "그 의는 오직 믿음으로 받아들여집니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00339",
+     "en": null,
+     "ko": "# 갈라디아서 2:16 빌립보서 3:9",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00340",
+     "en": null,
+     "ko": "주제 번호 05933",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00341",
+     "en": null,
+     "ko": "질문 33. 양자됨은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00342",
+     "en": null,
+     "ko": "답 양자됨은 하나님의 값없는 은혜의 행위이니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00343",
+     "en": null,
+     "ko": "# 요한일서 3:1",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00344",
+     "en": null,
+     "ko": "그로써 우리는 하나님의 자녀들의 수에 받아들여지고, 그들의 모든 특권에 대한 권리를 갖게 됩니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00345",
+     "en": null,
+     "ko": "# 요한복음 1:12 로마서 8:17",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00346",
+     "en": null,
+     "ko": "주제 번호 05934",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00347",
+     "en": null,
+     "ko": "질문 34. 성화는 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00348",
+     "en": null,
+     "ko": "답 성화는 하나님의 성령의 사역이니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00349",
+     "en": null,
+     "ko": "# 데살로니가후서 2:13",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00350",
+     "en": null,
+     "ko": "그로써 우리는 하나님의 형상을 따라 온 사람이 새롭게 되고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00351",
+     "en": null,
+     "ko": "# 에베소서 4:24",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00352",
+     "en": null,
+     "ko": "점점 더 죄에 대하여 죽고 의에 대하여 살 수 있게 됩니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00353",
+     "en": null,
+     "ko": "# 로마서 6:11",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00354",
+     "en": null,
+     "ko": "주제 번호 05935",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00355",
+     "en": null,
+     "ko": "질문 35. 이생에서 칭의, 양자됨, 성화에 동반하거나 거기서 흘러나오는 혜택은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00356",
+     "en": null,
+     "ko": "답 이생에서 칭의에 동반하거나 거기서 흘러나오는 혜택은,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00357",
+     "en": null,
+     "ko": "# 로마서 5:1,2,5",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00358",
+     "en": null,
+     "ko": "하나님의 사랑의 확신, 양심의 평안, 성령 안에서의 기쁨,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00359",
+     "en": null,
+     "ko": "# 로마서 14:17",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00360",
+     "en": null,
+     "ko": "은혜의 증가, 끝까지 그 안에 인내하는 것입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00361",
+     "en": null,
+     "ko": "# 잠언 4:18 요한일서 5:13 베드로전서 1:5",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00362",
+     "en": null,
+     "ko": "주제 번호 05936",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00363",
+     "en": null,
+     "ko": "질문 36. 신자들은 죽을 때 그리스도에게서 어떤 혜택을 받습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00364",
+     "en": null,
+     "ko": "답 신자들의 영혼은 죽을 때 거룩함으로 온전하게 되고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00365",
+     "en": null,
+     "ko": "# 히브리서 12:23",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00366",
+     "en": null,
+     "ko": "즉시 영광으로 들어가며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00367",
+     "en": null,
+     "ko": "# 빌립보서 1:23 고린도후서 5:8 누가복음 23:43",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00368",
+     "en": null,
+     "ko": "그들의 몸은 여전히 그리스도와 연합되어,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00369",
+     "en": null,
+     "ko": "# 데살로니가전서 4:14",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00370",
+     "en": null,
+     "ko": "그들의 무덤에서 안식합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00371",
+     "en": null,
+     "ko": "# 이사야 57:2",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00372",
+     "en": null,
+     "ko": "부활 때까지 그러합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00373",
+     "en": null,
+     "ko": "# 욥기 19:26",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00374",
+     "en": null,
+     "ko": "주제 번호 05937",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00375",
+     "en": null,
+     "ko": "질문 37. 신자들은 부활 때 그리스도에게서 어떤 혜택을 받습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00376",
+     "en": null,
+     "ko": "답 부활 때 신자들은 영광으로 일으켜져,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00377",
+     "en": null,
+     "ko": "# 고린도전서 15:43",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00378",
+     "en": null,
+     "ko": "심판의 날에 공개적으로 인정받고 무죄로 판결받으며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00379",
+     "en": null,
+     "ko": "# 마태복음 10:32",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00380",
+     "en": null,
+     "ko": "하나님을 온전히 즐거워함으로 영혼과 몸 모두에서 완전히 복되게 됩니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00381",
+     "en": null,
+     "ko": "# 요한일서 3:2",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00382",
+     "en": null,
+     "ko": "영원히 그러합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00383",
+     "en": null,
+     "ko": "# 데살로니가전서 4:17",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00384",
+     "en": null,
+     "ko": "주제 번호 05938",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00385",
+     "en": null,
+     "ko": "질문 38. 악인에게는 죽을 때 어떤 일이 행해집니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00386",
+     "en": null,
+     "ko": "답 악인의 영혼은 죽을 때 지옥의 고통으로 던져지고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00387",
+     "en": null,
+     "ko": "# 누가복음 16:22-24",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00388",
+     "en": null,
+     "ko": "그들의 몸은 부활과 큰 날의 심판까지 무덤에 누워 있습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00389",
+     "en": null,
+     "ko": "# 시편 49:14",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00390",
+     "en": null,
+     "ko": "주제 번호 05939",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00391",
+     "en": null,
+     "ko": "질문 39. 악인에게는 심판의 날에 어떤 일이 행해집니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00392",
+     "en": null,
+     "ko": "답 심판의 날에 악인의 몸은 무덤에서 일으켜져, 그들의 영혼과 함께 마귀와 그의 천사들과 함께 영원한 말할 수 없는 고통으로 판결받습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00393",
+     "en": null,
+     "ko": "# 다니엘 12:2 요한복음 5:28,29 데살로니가후서 1:9 마태복음 25:41",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00394",
+     "en": null,
+     "ko": "주제 번호 05940",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00395",
+     "en": null,
+     "ko": "질문 40. 하나님께서는 사람의 순종을 위한 규칙으로 무엇을 계시하셨습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00396",
+     "en": null,
+     "ko": "답 하나님께서 처음에 사람에게 그의 순종을 위해 계시하신 규칙은 도덕법이니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00397",
+     "en": null,
+     "ko": "# 신명기 10:4 마태복음 19:17",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00398",
+     "en": null,
+     "ko": "이는 십계명에 요약되어 있습니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00399",
+     "en": null,
+     "ko": "주제 번호 05941",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00400",
+     "en": null,
+     "ko": "질문 41. 십계명의 요지는 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00401",
+     "en": null,
+     "ko": "답 십계명의 요지는 우리의 마음을 다하고, 우리의 영혼을 다하고, 우리의 힘을 다하고, 우리의 뜻을 다하여 주 우리 하나님을 사랑하고, 우리 이웃을 우리 자신과 같이 사랑하는 것입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00402",
+     "en": null,
+     "ko": "# 마태복음 22:37-40",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00403",
+     "en": null,
+     "ko": "주제 번호 05942",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00404",
+     "en": null,
+     "ko": "질문 42. 제1계명은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00405",
+     "en": null,
+     "ko": "답 제1계명은 \"너는 나 외에는 다른 신들을 네게 두지 말라\"입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00406",
+     "en": null,
+     "ko": "주제 번호 05943",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00407",
+     "en": null,
+     "ko": "질문 43. 제1계명에서 요구되는 것은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00408",
+     "en": null,
+     "ko": "답 제1계명은 우리가 하나님을 알고",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00409",
+     "en": null,
+     "ko": "# 역대상 28:9",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00410",
+     "en": null,
+     "ko": "하나님을 유일한 참 하나님이시며 우리의 하나님으로 인정하고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00411",
+     "en": null,
+     "ko": "# 신명기 26:17",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00412",
+     "en": null,
+     "ko": "그에 따라 그를 예배하고 영화롭게 할 것을 요구합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00413",
+     "en": null,
+     "ko": "# 마태복음 4:10",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00414",
+     "en": null,
+     "ko": "주제 번호 05944",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00415",
+     "en": null,
+     "ko": "질문 44. 제2계명은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00416",
+     "en": null,
+     "ko": "답 제2계명은 \"너를 위하여 새긴 우상을 만들지 말고 또 위로 하늘에 있는 것이나 아래로 땅에 있는 것이나 땅 아래 물 속에 있는 것의 어떤 형상도 만들지 말며 그것들에게 절하지 말며 그것들을 섬기지 말라. 나 네 하나님 여호와는 질투하는 하나님인즉 나를 미워하는 자의 죄를 갚되 아버지로부터 아들에게로 삼사 대까지 이르게 하거니와 나를 사랑하고 내 계명을 지키는 자에게는 천 대까지 은혜를 베푸느니라\"입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00417",
+     "en": null,
+     "ko": "주제 번호 05945",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00418",
+     "en": null,
+     "ko": "질문 45. 제2계명에서 요구되는 것은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00419",
+     "en": null,
+     "ko": "답 제2계명은 하나님께서 그의 말씀에 정하신 모든 종교적 예배와 규례를 받아들이고, 준수하며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00420",
+     "en": null,
+     "ko": "# 신명기 32:46 마태복음 28:20",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00421",
+     "en": null,
+     "ko": "순수하고 온전히 지키는 것을 요구합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00422",
+     "en": null,
+     "ko": "# 신명기 12:32",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00423",
+     "en": null,
+     "ko": "주제 번호 05946",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00424",
+     "en": null,
+     "ko": "질문 46. 제2계명에서 금지되는 것은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00425",
+     "en": null,
+     "ko": "답 제2계명은 형상으로 하나님을 예배하는 것을 금하니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00426",
+     "en": null,
+     "ko": "# 신명기 4:15,16",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00427",
+     "en": null,
+     "ko": "또는 그의 말씀에 정하지 않은 다른 어떤 방식으로도 금합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00428",
+     "en": null,
+     "ko": "# 골로새서 2:18",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00429",
+     "en": null,
+     "ko": "주제 번호 05947",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00430",
+     "en": null,
+     "ko": "질문 47. 제3계명은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00431",
+     "en": null,
+     "ko": "답 제3계명은 \"너는 네 하나님 여호와의 이름을 망령되게 부르지 말라. 나 여호와는 내 이름을 망령되게 부르는 자를 죄 없다 하지 아니하리라\"입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00432",
+     "en": null,
+     "ko": "주제 번호 05948",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00433",
+     "en": null,
+     "ko": "질문 48. 제3계명에서 요구되는 것은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00434",
+     "en": null,
+     "ko": "답 제3계명은 하나님의 이름과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00435",
+     "en": null,
+     "ko": "# 시편 29:2",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00436",
+     "en": null,
+     "ko": "호칭, 속성,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00437",
+     "en": null,
+     "ko": "# 요한계시록 15:3,4",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00438",
+     "en": null,
+     "ko": "규례,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00439",
+     "en": null,
+     "ko": "# 전도서 5:1",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00440",
+     "en": null,
+     "ko": "말씀,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00441",
+     "en": null,
+     "ko": "# 시편 138:2",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00442",
+     "en": null,
+     "ko": "그리고 사역을 거룩하고 경외하는 마음으로 사용하는 것을 요구합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00443",
+     "en": null,
+     "ko": "# 욥기 36:24 신명기 28:58,59",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00444",
+     "en": null,
+     "ko": "주제 번호 05949",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00445",
+     "en": null,
+     "ko": "질문 49. 제4계명은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00446",
+     "en": null,
+     "ko": "답 제4계명은 \"안식일을 기억하여 거룩하게 지키라. 엿새 동안은 힘써 네 모든 일을 행할 것이나 일곱째 날은 네 하나님 여호와의 안식일인즉 너나 네 아들이나 네 딸이나 네 남종이나 네 여종이나 네 가축이나 네 문 안에 머무는 객이라도 아무 일도 하지 말라. 이는 엿새 동안에 나 여호와가 하늘과 땅과 바다와 그 가운데 모든 것을 만들고 일곱째 날에 쉬었음이라. 그러므로 나 여호와가 안식일을 복되게 하여 그 날을 거룩하게 하였느니라\"입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00447",
+     "en": null,
+     "ko": "주제 번호 05950",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00448",
+     "en": null,
+     "ko": "질문 50. 제4계명에서 요구되는 것은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00449",
+     "en": null,
+     "ko": "답 제4계명은 하나님께서 그의 말씀에 정하신 정한 때를 하나님께 거룩하게 지키는 것을 요구하니, 특히 칠일 중 온전한 하루를 그 자신을 위한 거룩한 안식일로 지키는 것입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00450",
+     "en": null,
+     "ko": "# 레위기 19:30 신명기 5:12",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00451",
+     "en": null,
+     "ko": "주제 번호 05951",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00452",
+     "en": null,
+     "ko": "질문 51. 안식일은 어떻게 거룩하게 지켜야 합니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00453",
+     "en": null,
+     "ko": "답 안식일은 그날 온종일 거룩하게 쉬는 것으로 거룩하게 지켜야 하니, 다른 날에는 합법적인 세상적인 일과 오락에서도 쉬며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00454",
+     "en": null,
+     "ko": "# 레위기 23:3",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00455",
+     "en": null,
+     "ko": "온 시간을 공적·사적으로 하나님을 예배하는 일에 보내며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00456",
+     "en": null,
+     "ko": "# 시편 92:1,2 이사야 58:13,14",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00457",
+     "en": null,
+     "ko": "필요와 자비의 일에 드는 시간만큼은 예외로 합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00458",
+     "en": null,
+     "ko": "# 마태복음 12:11,12",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00459",
+     "en": null,
+     "ko": "주제 번호 05952",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00460",
+     "en": null,
+     "ko": "질문 52. 제5계명은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00461",
+     "en": null,
+     "ko": "답 제5계명은 \"네 아버지와 네 어머니를 공경하라. 그리하면 네 하나님 나 여호와가 네게 준 땅에서 네 생명이 길리라\"입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00462",
+     "en": null,
+     "ko": "주제 번호 05953",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00463",
+     "en": null,
+     "ko": "질문 53. 제5계명에서 요구되는 것은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00464",
+     "en": null,
+     "ko": "답 제5계명은 각 사람이 그들의 여러 지위와 관계에서 명예를 지키고 그에 속한 의무를 행하는 것을 요구하니, 윗사람으로서,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00465",
+     "en": null,
+     "ko": "# 에베소서 5:21,22 6:1,5 로마서 13:1",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00466",
+     "en": null,
+     "ko": "아랫사람으로서,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00467",
+     "en": null,
+     "ko": "# 에베소서 6:9",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00468",
+     "en": null,
+     "ko": "또는 동등한 자로서 그러합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00469",
+     "en": null,
+     "ko": "# 로마서 12:10",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00470",
+     "en": null,
+     "ko": "주제 번호 05954",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00471",
+     "en": null,
+     "ko": "질문 54. 제5계명에 붙은 이유는 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00472",
+     "en": null,
+     "ko": "답 제5계명에 붙은 이유는, 이 계명을 지키는 모든 자에게 — 그것이 하나님의 영광과 그들 자신의 선을 위해 기여하는 한 — 장수와 번영의 약속입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00473",
+     "en": null,
+     "ko": "# 에베소서 6:2,3",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00474",
+     "en": null,
+     "ko": "주제 번호 05955",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00475",
+     "en": null,
+     "ko": "질문 55. 제6계명은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00476",
+     "en": null,
+     "ko": "답 제6계명은 \"살인하지 말라\"입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00477",
+     "en": null,
+     "ko": "주제 번호 05956",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00478",
+     "en": null,
+     "ko": "질문 56. 제6계명에서 금지되는 것은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00479",
+     "en": null,
+     "ko": "답 제6계명은 우리 자신의 생명을 빼앗는 것을 금하니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00480",
+     "en": null,
+     "ko": "# 사도행전 16:28",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00481",
+     "en": null,
+     "ko": "또는 불의하게 우리 이웃의 생명을 빼앗는 것을 금하며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00482",
+     "en": null,
+     "ko": "# 창세기 9:6",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00483",
+     "en": null,
+     "ko": "또는 그로 이어지는 모든 것을 금합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00484",
+     "en": null,
+     "ko": "# 잠언 24:11,12",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00485",
+     "en": null,
+     "ko": "주제 번호 05957",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00486",
+     "en": null,
+     "ko": "질문 57. 제7계명은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00487",
+     "en": null,
+     "ko": "답 제7계명은 \"간음하지 말라\"입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00488",
+     "en": null,
+     "ko": "주제 번호 05958",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00489",
+     "en": null,
+     "ko": "질문 58. 제7계명에서 금지되는 것은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00490",
+     "en": null,
+     "ko": "답 제7계명은 모든 음란한 생각과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00491",
+     "en": null,
+     "ko": "# 마태복음 5:28 골로새서 4:6",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00492",
+     "en": null,
+     "ko": "말과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00493",
+     "en": null,
+     "ko": "# 에베소서 5:4 디모데후서 2:22",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00494",
+     "en": null,
+     "ko": "행위를 금합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00495",
+     "en": null,
+     "ko": "# 에베소서 5:3",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00496",
+     "en": null,
+     "ko": "주제 번호 05959",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00497",
+     "en": null,
+     "ko": "질문 59. 제8계명은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00498",
+     "en": null,
+     "ko": "답 제8계명은 \"도둑질하지 말라\"입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00499",
+     "en": null,
+     "ko": "주제 번호 05960",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00500",
+     "en": null,
+     "ko": "질문 60. 제8계명에서 금지되는 것은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00501",
+     "en": null,
+     "ko": "답 제8계명은 우리 자신의,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00502",
+     "en": null,
+     "ko": "# 디모데전서 5:8 잠언 28:19 21:6",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00503",
+     "en": null,
+     "ko": "또는 우리 이웃의 재물이나 외적 상태를 불의하게 방해하는 모든 것을 금합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00504",
+     "en": null,
+     "ko": "# 에베소서 4:28",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00505",
+     "en": null,
+     "ko": "주제 번호 05961",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00506",
+     "en": null,
+     "ko": "질문 61. 제9계명은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00507",
+     "en": null,
+     "ko": "답 제9계명은 \"네 이웃에 대하여 거짓 증거하지 말라\"입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00508",
+     "en": null,
+     "ko": "주제 번호 05962",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00509",
+     "en": null,
+     "ko": "질문 62. 제9계명에서 요구되는 것은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00510",
+     "en": null,
+     "ko": "답 제9계명은 사람과 사람 사이의 진실을 유지하고 증진하며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00511",
+     "en": null,
+     "ko": "# 스가랴 8:16",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00512",
+     "en": null,
+     "ko": "우리 자신의,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00513",
+     "en": null,
+     "ko": "# 베드로전서 3:16 사도행전 25:10",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00514",
+     "en": null,
+     "ko": "그리고 우리 이웃의 좋은 이름을 지키는 것을 요구하니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00515",
+     "en": null,
+     "ko": "# 요한삼서 1:12",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00516",
+     "en": null,
+     "ko": "특히 증언할 때 그러합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00517",
+     "en": null,
+     "ko": "# 잠언 14:5,25",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00518",
+     "en": null,
+     "ko": "주제 번호 05963",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00519",
+     "en": null,
+     "ko": "질문 63. 제10계명은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00520",
+     "en": null,
+     "ko": "답 제10계명은 \"네 이웃의 집을 탐내지 말라. 네 이웃의 아내나 그의 남종이나 그의 여종이나 그의 소나 그의 나귀나 무릇 네 이웃의 소유를 탐내지 말라\"입니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00521",
+     "en": null,
+     "ko": "주제 번호 05964",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00522",
+     "en": null,
+     "ko": "질문 64. 제10계명에서 금지되는 것은 무엇입니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00523",
+     "en": null,
+     "ko": "답 제10계명은 우리 자신의 상태에 대한 모든 불만족과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00524",
+     "en": null,
+     "ko": "# 고린도전서 10:10",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00525",
+     "en": null,
+     "ko": "우리 이웃의 선을 시기하거나 슬퍼하는 것과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00526",
+     "en": null,
+     "ko": "# 갈라디아서 5:26",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00527",
+     "en": null,
+     "ko": "그의 어떤 것에 대한 모든 무절제한 감정과 애착을 금합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00528",
+     "en": null,
+     "ko": "# 골로새서 3:5",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00529",
+     "en": null,
+     "ko": "주제 번호 05965",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00530",
+     "en": null,
+     "ko": "질문 65. 어떤 사람이라도 하나님의 계명을 온전히 지킬 수 있습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00531",
+     "en": null,
+     "ko": "답 타락 이후 어떤 단순한 사람도 그의 삶에서 하나님의 계명을 온전히 지킬 수 없으며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00532",
+     "en": null,
+     "ko": "# 전도서 7:20",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00533",
+     "en": null,
+     "ko": "날마다 생각과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00534",
+     "en": null,
+     "ko": "# 창세기 8:21",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00535",
+     "en": null,
+     "ko": "말과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00536",
+     "en": null,
+     "ko": "# 야고보서 3:8",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00537",
+     "en": null,
+     "ko": "행위로 그것들을 범합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00538",
+     "en": null,
+     "ko": "# 야고보서 3:2",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00539",
+     "en": null,
+     "ko": "주제 번호 05966",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00540",
+     "en": null,
+     "ko": "질문 66. 율법의 모든 범죄가 똑같이 흉악합니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00541",
+     "en": null,
+     "ko": "답 어떤 죄는 그 자체로, 그리고 여러 가중 사유로 인해, 다른 죄보다 하나님의 눈앞에 더 흉악합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00542",
+     "en": null,
+     "ko": "# 요한복음 19:11 요한일서 5:15",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00543",
+     "en": null,
+     "ko": "주제 번호 05967",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00544",
+     "en": null,
+     "ko": "질문 67. 모든 죄는 무엇을 받아야 합니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00545",
+     "en": null,
+     "ko": "답 모든 죄는 이생과 오는 세상 모두에서 하나님의 진노와 저주를 받아야 합니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00546",
+     "en": null,
+     "ko": "# 에베소서 5:6 시편 11:6",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00547",
+     "en": null,
+     "ko": "주제 번호 05968",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00548",
+     "en": null,
+     "ko": "질문 68. 우리는 죄로 인해 우리에게 마땅한 그의 진노와 저주를 어떻게 피할 수 있습니까?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00549",
+     "en": null,
+     "ko": "답 죄로 인해 우리에게 마땅한 하나님의 진노와 저주를 피하려면, 우리는 주 예수 그리스도를 믿어야 하니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00550",
+     "en": null,
+     "ko": "# 요한복음 3:16",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00551",
+     "en": null,
+     "ko": "오직 그의 피와 의를 신뢰해야 합니다. 이 믿음에는 과거에 대한 회개가 동반되며",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00552",
+     "en": null,
+     "ko": "# 사도행전 20:21",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00553",
+     "en": null,
+     "ko": "미래의 거룩함으로 이끕니다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00554",
+     "en": null,
+     "ko": "주제 번호 05969",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00555",
+     "en": null,
+     "ko": "질문 69. 예수 그리스도를 믿는 믿음이란 무엇인가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00556",
+     "en": null,
+     "ko": "답: 예수 그리스도를 믿는 믿음은 구원하는 은혜로서,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00557",
+     "en": null,
+     "ko": "# 히브리서 10:39",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00558",
+     "en": null,
+     "ko": "이로써 우리는 받아들이고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00559",
+     "en": null,
+     "ko": "# 요한복음 1:12",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00560",
+     "en": null,
+     "ko": "구원을 위하여 오직 그분만을 의지하게 되는데,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00561",
+     "en": null,
+     "ko": "# 빌립보서 3:9",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00562",
+     "en": null,
+     "ko": "이는 그분이 복음 가운데 제시되신 그대로이다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00563",
+     "en": null,
+     "ko": "# 이사야 33:22",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00564",
+     "en": null,
+     "ko": "주제 번호 05970",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00565",
+     "en": null,
+     "ko": "질문 70. 생명에 이르는 회개란 무엇인가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00566",
+     "en": null,
+     "ko": "답: 생명에 이르는 회개는 구원하는 은혜로서,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00567",
+     "en": null,
+     "ko": "# 사도행전 11:18",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00568",
+     "en": null,
+     "ko": "이로써 죄인은 자기 죄에 대한 참된 깨달음과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00569",
+     "en": null,
+     "ko": "# 사도행전 2:37",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00570",
+     "en": null,
+     "ko": "그리스도 안에 있는 하나님의 자비에 대한 깨달음으로 말미암아,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00571",
+     "en": null,
+     "ko": "# 요엘 2:13",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00572",
+     "en": null,
+     "ko": "자기 죄를 슬퍼하고 미워하며 그 죄에서 돌이켜 하나님께로 나아가게 되며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00573",
+     "en": null,
+     "ko": "# 예레미야 31:18,19",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00574",
+     "en": null,
+     "ko": "온전한 뜻으로 새로운 순종을 힘써 추구하게 된다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00575",
+     "en": null,
+     "ko": "# 시편 119:59",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00576",
+     "en": null,
+     "ko": "주제 번호 05971",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00577",
+     "en": null,
+     "ko": "질문 71. 성령께서 우리에게 구속의 유익을 전달하시는 외적 수단은 무엇인가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00578",
+     "en": null,
+     "ko": "답: 성령께서 우리에게 그리스도의 구속의 유익을 전달하시는 외적이고 통상적인 수단은 말씀으로서, 이 말씀으로 영혼이 영적 생명으로 태어나게 되며, 세례, 성만찬, 기도, 묵상인데, 이 모든 것으로 신자들은 가장 거룩한 믿음 안에서 더욱 덕을 세움을 받게 된다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00579",
+     "en": null,
+     "ko": "# 사도행전 2:41,42 야고보서 1:18",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00580",
+     "en": null,
+     "ko": "주제 번호 05972",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00581",
+     "en": null,
+     "ko": "질문 72. 말씀은 어떻게 구원에 효력이 있게 되는가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00582",
+     "en": null,
+     "ko": "답: 하나님의 영은 말씀을 읽는 것, 특히 말씀을 전하는 것을 죄인을 책망하고 회개시키는 효력 있는 수단으로 삼으시고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00583",
+     "en": null,
+     "ko": "# 시편 19:7",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00584",
+     "en": null,
+     "ko": "그들을 거룩함과 위로 안에서 세우시며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00585",
+     "en": null,
+     "ko": "# 데살로니가전서 1:6",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00586",
+     "en": null,
+     "ko": "믿음을 통하여 구원에 이르게 하신다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00587",
+     "en": null,
+     "ko": "# 로마서 1:16",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00588",
+     "en": null,
+     "ko": "주제 번호 05973",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00589",
+     "en": null,
+     "ko": "질문 73. 말씀이 구원에 효력이 있게 되려면 어떻게 읽고 들어야 하는가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00590",
+     "en": null,
+     "ko": "답: 말씀이 구원에 효력이 있게 되려면, 우리는 부지런함으로 그 말씀에 주의하고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00591",
+     "en": null,
+     "ko": "# 잠언 8:34",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00592",
+     "en": null,
+     "ko": "준비함과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00593",
+     "en": null,
+     "ko": "# 베드로전서 2:1,2",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00594",
+     "en": null,
+     "ko": "기도로써 대하고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00595",
+     "en": null,
+     "ko": "# 시편 119:18",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00596",
+     "en": null,
+     "ko": "믿음으로 받아들이고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00597",
+     "en": null,
+     "ko": "# 히브리서 4:2",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00598",
+     "en": null,
+     "ko": "사랑으로 받아들이며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00599",
+     "en": null,
+     "ko": "# 데살로니가후서 2:10",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00600",
+     "en": null,
+     "ko": "우리 마음에 간직하고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00601",
+     "en": null,
+     "ko": "# 시편 119:11",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00602",
+     "en": null,
+     "ko": "우리 삶에서 실천해야 한다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00603",
+     "en": null,
+     "ko": "# 야고보서 1:25",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00604",
+     "en": null,
+     "ko": "주제 번호 05974",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00605",
+     "en": null,
+     "ko": "질문 74. 세례와 성만찬은 어떻게 영적으로 유익하게 되는가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00606",
+     "en": null,
+     "ko": "답: 세례와 성만찬은 그 자체에 있는 어떤 효력이나 그것을 베푸는 사람에게 있는 효력으로 말미암아 영적으로 유익하게 되는 것이 아니라,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00607",
+     "en": null,
+     "ko": "# 고린도전서 3:7 베드로전서 3:21",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00608",
+     "en": null,
+     "ko": "오직 그리스도의 복과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00609",
+     "en": null,
+     "ko": "# 고린도전서 3:6",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00610",
+     "en": null,
+     "ko": "믿음으로 그것들을 받는 자들 안에 역사하시는 성령으로 말미암아 유익하게 된다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00611",
+     "en": null,
+     "ko": "# 고린도전서 12:13",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00612",
+     "en": null,
+     "ko": "주제 번호 05975",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00613",
+     "en": null,
+     "ko": "질문 75. 세례란 무엇인가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00614",
+     "en": null,
+     "ko": "답: 세례는 예수 그리스도께서 제정하신 신약의 규례로서,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00615",
+     "en": null,
+     "ko": "# 마태복음 28:19",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00616",
+     "en": null,
+     "ko": "세례받는 자에게 그분의 죽음과 장사와 부활 안에서 그분과 교제하는 표징이 되고,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00617",
+     "en": null,
+     "ko": "# 로마서 6:3 골로새서 2:12",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00618",
+     "en": null,
+     "ko": "그분께 접붙임 받는 것과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00619",
+     "en": null,
+     "ko": "# 갈라디아서 3:27",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00620",
+     "en": null,
+     "ko": "죄 사함과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00621",
+     "en": null,
+     "ko": "# 마가복음 1:4 사도행전 22:16",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00622",
+     "en": null,
+     "ko": "예수 그리스도를 통하여 자신을 하나님께 드려 새로운 생명 안에서 살며 행하는 것의 표징이 된다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00623",
+     "en": null,
+     "ko": "# 로마서 6:4,5",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00624",
+     "en": null,
+     "ko": "주제 번호 05976",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00625",
+     "en": null,
+     "ko": "질문 76. 세례는 누구에게 베풀어야 하는가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00626",
+     "en": null,
+     "ko": "답: 세례는 실제로 하나님을 향한 회개를 고백하는 모든 사람에게 베풀어야 하며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00627",
+     "en": null,
+     "ko": "# 사도행전 2:38 마태복음 3:6 마가복음 16:16 사도행전 8:12,36,37 10:47,48",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00628",
+     "en": null,
+     "ko": "우리 주 예수 그리스도를 믿는 믿음을 고백하는 자에게 베풀어야 하며, 그 외의 누구에게도 베풀어서는 안 된다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00629",
+     "en": null,
+     "ko": "주제 번호 05977",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00630",
+     "en": null,
+     "ko": "질문 77. 신앙을 고백하는 자들의 유아에게 세례를 베풀어야 하는가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00631",
+     "en": null,
+     "ko": "답: 신앙을 고백하는 신자들의 유아에게는 세례를 베풀어서는 안 되는데, 이는 성경에 그들의 세례에 대한 명령도 모범도 없기 때문이다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00632",
+     "en": null,
+     "ko": "# 출애굽기 23:13 잠언 30:6",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00633",
+     "en": null,
+     "ko": "주제 번호 05978",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00634",
+     "en": null,
+     "ko": "질문 78. 세례는 어떻게 바르게 베푸는가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00635",
+     "en": null,
+     "ko": "답: 세례는 침례로, 곧 사람의 온 몸을 물에 잠그는 방식으로 바르게 베풀어지며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00636",
+     "en": null,
+     "ko": "# 마태복음 3:16 요한복음 3:23",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00637",
+     "en": null,
+     "ko": "성부와 성자와 성령의 이름으로, 그리스도의 제정과 사도들의 실행에 따라 베풀어지며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00638",
+     "en": null,
+     "ko": "# 마태복음 28:19,20",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00639",
+     "en": null,
+     "ko": "사람의 전통에 따라 물을 뿌리거나 붓거나 몸의 일부를 잠그는 방식으로 베풀어서는 안 된다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00640",
+     "en": null,
+     "ko": "# 요한복음 4:1,2 사도행전 8:38,39",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00641",
+     "en": null,
+     "ko": "주제 번호 05979",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00642",
+     "en": null,
+     "ko": "질문 79. 바르게 세례받은 자들의 의무는 무엇인가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00643",
+     "en": null,
+     "ko": "답: 바르게 세례받은 자들의 의무는 자신을 예수 그리스도의 어느 특정하고 질서 있는 교회에 드리는 것으로서,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00644",
+     "en": null,
+     "ko": "# 사도행전 2:47 사도행전 9:26 베드로전서 2:5",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00645",
+     "en": null,
+     "ko": "그들이 주의 모든 계명과 규례 안에서 흠 없이 행하게 하기 위함이다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00646",
+     "en": null,
+     "ko": "# 누가복음 1:6",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00647",
+     "en": null,
+     "ko": "주제 번호 05980",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00648",
+     "en": null,
+     "ko": "질문 80. 성만찬이란 무엇인가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00649",
+     "en": null,
+     "ko": "답: 성만찬은 예수 그리스도께서 제정하신 신약의 규례로서, 그 안에서 그분의 정하심에 따라 떡과 포도주를 주고받음으로써 그분의 죽음이 드러나게 되며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00650",
+     "en": null,
+     "ko": "# 고린도전서 11:23-26",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00651",
+     "en": null,
+     "ko": "합당하게 받는 자들은 육체적이고 육적인 방식이 아니라 믿음으로 그분의 몸과 피와 그분의 모든 유익에 참여하게 되어, 영적 양육과 은혜 안에서의 성장을 얻게 된다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00652",
+     "en": null,
+     "ko": "# 고린도전서 10:16",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00653",
+     "en": null,
+     "ko": "주제 번호 05981",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00654",
+     "en": null,
+     "ko": "질문 81. 성만찬을 합당하게 받기 위해서는 무엇이 요구되는가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00655",
+     "en": null,
+     "ko": "답: 성만찬에 합당하게 참여하고자 하는 자들에게 요구되는 것은, 주의 몸을 분별하는 지식에 관하여 스스로를 살피는 것이며,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00656",
+     "en": null,
+     "ko": "# 고린도전서 11:28,29",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00657",
+     "en": null,
+     "ko": "그분을 양식으로 삼는 믿음과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00658",
+     "en": null,
+     "ko": "# 고린도후서 13:5",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00659",
+     "en": null,
+     "ko": "회개와,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00660",
+     "en": null,
+     "ko": "# 고린도전서 11:31",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00661",
+     "en": null,
+     "ko": "사랑과,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00662",
+     "en": null,
+     "ko": "# 고린도전서 11:18-20",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00663",
+     "en": null,
+     "ko": "새로운 순종에 관하여 스스로를 살피는 것이니,",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00664",
+     "en": null,
+     "ko": "# 고린도전서 5:8",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00665",
+     "en": null,
+     "ko": "합당하지 않게 나아와 자기 자신에게 심판을 먹고 마시지 않게 하기 위함이다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00666",
+     "en": null,
+     "ko": "# 고린도전서 11:27-29",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00667",
+     "en": null,
+     "ko": "주제 번호 05982",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00668",
+     "en": null,
+     "ko": "질문 82. 사도 바울이 성만찬과 관련하여 사용한 \"그가 오실 때까지\"라는 말씀은 무엇을 의미하는가?",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00669",
+     "en": null,
+     "ko": "답: 그 말씀은 우리 주 예수 그리스도께서 두 번째로 오실 것을 분명히 가르치는데, 이는 모든 신자의 기쁨이며 소망이다.",
+     "refs": [],
+     "fns": []
+    },
+    {
+     "id": "spurgeon-puritan-catechism-p00670",
+     "en": null,
+     "ko": "# 사도행전 1:11 데살로니가전서 4:16",
+     "refs": [],
+     "fns": []
+    }
+   ],
+   "footnotes": []
+  }
+ ]
+}
