@@ -223,13 +223,45 @@
      A book split across files sets data.nextFile (e.g. "book02"); its chapters
      are appended so the reader shows one continuous volume. */
   var chapterFile = "data/chapters/" + bookSlug + "-book01.json";
+  /* 영어 원문 분리 저장소: 용량 한계 때문에 CCEL 신규 책의 영어 문단은
+     별도 사이트(data/en/<같은 파일명>)에 두고 문단 id로 병합한다.
+     내부 en이 있는 책(기존 한영 대조본)은 외부 요청을 하지 않는다.
+     테스트용으로 ?enbase=<주소> 로 바꿀 수 있다. */
+  var EN_DATA_BASE = params.get("enbase") ||
+    "https://thercfy-hub.github.io/kr-christian-classics-en/data/en/";
+  var loadedFiles = [bookSlug + "-book01.json"];
   function loadExtra(d, done) {
     if (!d.nextFile) { done(); return; }
-    window.KRCC.getJSON("data/chapters/" + bookSlug + "-" + d.nextFile + ".json").then(function (d2) {
+    var fname = bookSlug + "-" + d.nextFile + ".json";
+    window.KRCC.getJSON("data/chapters/" + fname).then(function (d2) {
+      loadedFiles.push(fname);
       d.chapters = d.chapters.concat(d2.chapters);
       d.nextFile = d2.nextFile;
       loadExtra(d, done);
     }).catch(function () { done(); });
+  }
+  function loadExternalEnglish(book) {
+    if (!book || !book.languages || book.languages.indexOf("en") === -1) return;
+    var hasInternalEn = data.chapters.some(function (c) {
+      return c.paragraphs.some(function (p) { return !!p.en; });
+    });
+    if (hasInternalEn) return;
+    var byId = {};
+    data.chapters.forEach(function (c) {
+      c.paragraphs.forEach(function (p) { byId[p.id] = p; });
+    });
+    Promise.all(loadedFiles.map(function (fname) {
+      return window.KRCC.getJSON(EN_DATA_BASE + fname).catch(function () { return null; });
+    })).then(function (results) {
+      var merged = 0;
+      results.forEach(function (res) {
+        if (!res || !res.paragraphs) return;
+        Object.keys(res.paragraphs).forEach(function (id) {
+          if (byId[id] && !byId[id].en) { byId[id].en = res.paragraphs[id]; merged++; }
+        });
+      });
+      if (merged > 0) renderChapter();
+    }).catch(function () { /* 영어 불러오기 실패 시 한국어만 표시 */ });
   }
   window.KRCC.getJSON(chapterFile).then(function (d) {
     data = d;
@@ -247,6 +279,7 @@
             renderChapter();
           }
           fillHeader(book, author);
+          loadExternalEnglish(book);
         }).catch(function () {});
       }
     });
