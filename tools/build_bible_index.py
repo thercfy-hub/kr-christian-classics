@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """성경 구절로 주석 찾기 색인 생성기.
 
-도서관에 있는 주석 10권이 실제로 다루는 성경 장(章)을 장 JSON에서 직접 확인해
+도서관에 있는 주석이 실제로 다루는 성경 장(章)을 장 JSON에서 직접 확인해
 data/bible-index.json으로 만든다. 장(key)은 파일에서 검증한다.
 
 검증 근거 (2026-12-10 직접 확인):
@@ -34,11 +34,16 @@ def load(rel):
 
 
 def chapter_keys(slug):
-    """장 JSON 파일명 규칙: <slug>-book01.json (거널은 book01/book02)."""
+    """장 JSON 파일명 규칙: <slug>-book01.json (분할본은 nextFile을 따라감)."""
     if slug == "christian-in-complete-armour":
         return None
-    d = load(f"data/chapters/{slug}-book01.json")
-    return {c["key"]: c for c in d["chapters"]}
+    chapters = {}
+    part = "book01"
+    while part:
+        d = load(f"data/chapters/{slug}-{part}.json")
+        chapters.update({c["key"]: c for c in d["chapters"]})
+        part = d.get("nextFile")
+    return chapters
 
 
 books = {b["slug"]: b for b in load("data/books.json")}
@@ -107,6 +112,57 @@ ENTRIES.append(("Ephesians", 6, "christian-in-complete-armour", "1", "거널 『
 ENTRIES.append(("Ephesians", 6, "christian-in-complete-armour", "2", "거널 『완전 무장한 그리스도인』 2부", "엡 6:10-20 전신갑주 강해"))
 ENTRIES.append(("Romans", 8, "mortification-of-sin", "1", "오웬 『신자 안에 있는 죄의 죽임』", "롬 8:13을 본문으로 한 전권"))
 
+# 매튜 헨리 완전판·간추린 주석: books.json에 등록된 66권씩, 장 JSON key로 전수 검증
+CANON = [
+    ("genesis", "Genesis", "창세기"), ("exodus", "Exodus", "출애굽기"),
+    ("leviticus", "Leviticus", "레위기"), ("numbers", "Numbers", "민수기"),
+    ("deuteronomy", "Deuteronomy", "신명기"), ("joshua", "Joshua", "여호수아"),
+    ("judges", "Judges", "사사기"), ("ruth", "Ruth", "룻기"),
+    ("1-samuel", "1 Samuel", "사무엘상"), ("2-samuel", "2 Samuel", "사무엘하"),
+    ("1-kings", "1 Kings", "열왕기상"), ("2-kings", "2 Kings", "열왕기하"),
+    ("1-chronicles", "1 Chronicles", "역대상"), ("2-chronicles", "2 Chronicles", "역대하"),
+    ("ezra", "Ezra", "에스라"), ("nehemiah", "Nehemiah", "느헤미야"),
+    ("esther", "Esther", "에스더"), ("job", "Job", "욥기"),
+    ("psalms", "Psalms", "시편"), ("proverbs", "Proverbs", "잠언"),
+    ("ecclesiastes", "Ecclesiastes", "전도서"), ("song-of-solomon", "Song of Solomon", "아가"),
+    ("isaiah", "Isaiah", "이사야"), ("jeremiah", "Jeremiah", "예레미야"),
+    ("lamentations", "Lamentations", "예레미야애가"), ("ezekiel", "Ezekiel", "에스겔"),
+    ("daniel", "Daniel", "다니엘"), ("hosea", "Hosea", "호세아"),
+    ("joel", "Joel", "요엘"), ("amos", "Amos", "아모스"),
+    ("obadiah", "Obadiah", "오바댜"), ("jonah", "Jonah", "요나"),
+    ("micah", "Micah", "미가"), ("nahum", "Nahum", "나훔"),
+    ("habakkuk", "Habakkuk", "하박국"), ("zephaniah", "Zephaniah", "스바냐"),
+    ("haggai", "Haggai", "학개"), ("zechariah", "Zechariah", "스가랴"),
+    ("malachi", "Malachi", "말라기"), ("matthew", "Matthew", "마태복음"),
+    ("mark", "Mark", "마가복음"), ("luke", "Luke", "누가복음"),
+    ("john", "John", "요한복음"), ("acts", "Acts", "사도행전"),
+    ("romans", "Romans", "로마서"), ("1-corinthians", "1 Corinthians", "고린도전서"),
+    ("2-corinthians", "2 Corinthians", "고린도후서"), ("galatians", "Galatians", "갈라디아서"),
+    ("ephesians", "Ephesians", "에베소서"), ("philippians", "Philippians", "빌립보서"),
+    ("colossians", "Colossians", "골로새서"), ("1-thessalonians", "1 Thessalonians", "데살로니가전서"),
+    ("2-thessalonians", "2 Thessalonians", "데살로니가후서"), ("1-timothy", "1 Timothy", "디모데전서"),
+    ("2-timothy", "2 Timothy", "디모데후서"), ("titus", "Titus", "디도서"),
+    ("philemon", "Philemon", "빌레몬서"), ("hebrews", "Hebrews", "히브리서"),
+    ("james", "James", "야고보서"), ("1-peter", "1 Peter", "베드로전서"),
+    ("2-peter", "2 Peter", "베드로후서"), ("1-john", "1 John", "요한1서"),
+    ("2-john", "2 John", "요한2서"), ("3-john", "3 John", "요한3서"),
+    ("jude", "Jude", "유다서"), ("revelation", "Revelation", "요한계시록"),
+]
+for prefix, label_prefix in (("matthew-henry", "매튜 헨리"),
+                             ("matthew-henry-concise", "매튜 헨리 간추린")):
+    for bible_slug, book_en, book_ko in CANON:
+        slug = f"{prefix}-{bible_slug}"
+        if slug not in books:
+            continue
+        unit = "편" if bible_slug == "psalms" else "장"
+        for key in chapter_keys(slug):
+            if key == "preface":
+                continue
+            n = int(key[2:])
+            ENTRIES.append((book_en, n, slug, key,
+                            f"{label_prefix} {book_ko} 주석",
+                            f"{book_ko} {n}{unit} 강해"))
+
 # 검증: 모든 slug·key가 실제 파일에 존재하는지
 key_cache = {}
 for book, ch, slug, key, label, note in ENTRIES:
@@ -121,26 +177,16 @@ for book, ch, slug, key, label, note in ENTRIES:
             key_cache[slug] = chapter_keys(slug)
         assert key in key_cache[slug], (slug, key)
 
-KO = {
-    "Psalms": "시편", "Isaiah": "이사야", "Zechariah": "스가랴",
-    "Matthew": "마태복음", "Mark": "마가복음", "Romans": "로마서",
-    "2 Corinthians": "고린도후서", "Ephesians": "에베소서",
-    "Philippians": "빌립보서", "Colossians": "골로새서",
-    "2 Thessalonians": "데살로니가후서", "James": "야고보서",
-    "1 John": "요한1서", "Jude": "유다서",
-}
-ORDER = ["Psalms", "Isaiah", "Zechariah", "Matthew", "Mark", "Romans",
-         "2 Corinthians", "Ephesians", "Philippians", "Colossians",
-         "2 Thessalonians", "James", "1 John", "Jude"]
-TESTAMENT = {"Psalms": "OT", "Isaiah": "OT", "Zechariah": "OT"}
-
+KO = {book_en: book_ko for _, book_en, book_ko in CANON}
+ORDER = [book_en for _, book_en, _ in CANON]
+TESTAMENT = {book_en: "OT" for _, book_en, _ in CANON[:39]}
 grouped = {}
 for book, ch, slug, key, label, note in ENTRIES:
     grouped.setdefault(book, {}).setdefault(ch, []).append(
         {"slug": slug, "ch": key, "label": label, "note": note})
 
-out = {"generated": "2026-12-10",
-       "note": "도서관 주석 10권이 다루는 성경 장. 마태복음 14장은 원본(CCEL)에 강해가 없어 색인에서 빠짐.",
+out = {"generated": "2026-12-13",
+       "note": "도서관 주석이 다루는 성경 장. 매튜 헨리 완전판·간추린 주석 각 66권 포함. 라일 마태복음 14장 강해는 원본(CCEL)에 없음.",
        "books": []}
 for book in ORDER:
     if book not in grouped:
@@ -151,12 +197,7 @@ for book in ORDER:
         "chapters": [{"n": n, "items": grouped[book][n]}
                      for n in sorted(grouped[book])],
     })
-# 마태복음 14장 빠짐을 명시
-for b in out["books"]:
-    if b["bookEn"] == "Matthew":
-        b["chapters"].append({"n": 14, "missing": True,
-                              "note": "원본(CCEL)에 마태복음 14장 강해가 없어요"})
-        b["chapters"].sort(key=lambda c: c["n"])
+# 마태복음 14장은 매튜 헨리 주석으로 열람 가능하므로 missing으로 표시하지 않는다.
 
 with open(os.path.join(LIB, "data/bible-index.json"), "w", encoding="utf-8") as f:
     json.dump(out, f, ensure_ascii=False, indent=1)
