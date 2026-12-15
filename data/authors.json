@@ -1,205 +1,233 @@
 [
-  {
-    "id": "augustine",
-    "name": "Augustine",
-    "nameKo": "어거스틴",
-    "years": "354–430",
-    "desc": "히포의 주교. 『고백록』과 『신국론』의 저자."
-  },
-  {
-    "id": "luther",
-    "name": "Martin Luther",
-    "nameKo": "마르틴 루터",
-    "years": "1483–1546",
-    "desc": "독일의 종교개혁자. 『95개조 논제』의 저자."
-  },
-  {
-    "id": "calvin",
-    "name": "John Calvin",
-    "nameKo": "존 칼빈",
-    "years": "1509–1564",
-    "desc": "제네바의 종교개혁자. 『기독교 강요』의 저자."
-  },
-  {
-    "id": "owen",
-    "name": "John Owen",
-    "nameKo": "존 오웬",
-    "years": "1616–1683",
-    "desc": "잉글랜드의 청교도 신학자. 『죄의 죽임』의 저자."
-  },
-  {
-    "id": "edwards",
-    "name": "Jonathan Edwards",
-    "nameKo": "조나단 에드워즈",
-    "years": "1703–1758",
-    "desc": "미국의 신학자이자 부흥 설교자. 『종교적 정서론』의 저자."
-  },
-  {
-    "id": "hodge",
-    "name": "Charles Hodge",
-    "nameKo": "찰스 하지",
-    "years": "1797–1878",
-    "desc": "프린스턴 신학교의 신학자. 『조직신학』의 저자."
-  },
-  {
-    "id": "bavinck",
-    "name": "Herman Bavinck",
-    "nameKo": "헤르만 바빙크",
-    "years": "1854–1921",
-    "desc": "네덜란드의 개혁주의 신학자. 『개혁교의학』의 저자."
-  },
-  {
-    "id": "kuyper",
-    "name": "Abraham Kuyper",
-    "nameKo": "아브라함 카이퍼",
-    "years": "1837–1920",
-    "desc": "네덜란드의 신학자이자 정치가. 영역 주권 사상의 대표자."
-  },
-  {
-    "id": "berkhof",
-    "name": "Louis Berkhof",
-    "nameKo": "루이스 벌코프",
-    "years": "1873–1957",
-    "desc": "미국의 개혁주의 신학자. 『조직신학』의 저자."
-  },
-  {
-    "id": "watson",
-    "name": "Thomas Watson",
-    "nameKo": "토마스 왓슨",
-    "years": "c. 1620–1686",
-    "desc": "잉글랜드의 청교도 설교자. 『신학의 체계』의 저자."
-  },
-  {
-    "id": "boston",
-    "name": "Thomas Boston",
-    "nameKo": "토마스 보스턴",
-    "years": "1676–1732",
-    "desc": "스코틀랜드의 목회자. 『인간의 네 가지 상태』의 저자."
-  },
-  {
-    "id": "baxter",
-    "name": "Richard Baxter",
-    "nameKo": "리처드 백스터",
-    "years": "1615–1691",
-    "desc": "잉글랜드의 청교도 목회자. 『개혁된 목사』의 저자."
-  },
-  {
-    "id": "bunyan",
-    "name": "John Bunyan",
-    "nameKo": "존 번연",
-    "years": "1628–1688",
-    "desc": "잉글랜드의 설교자. 『천로역정』의 저자."
-  },
-  {
-    "id": "spurgeon",
-    "name": "Charles Spurgeon",
-    "nameKo": "찰스 스펄전",
-    "years": "1834–1892",
-    "desc": "런던 메트로폴리탄 태버내클의 설교자. '설교의 왕자'로 불린다."
-  },
-  {
-    "id": "wesley",
-    "name": "John Wesley",
-    "nameKo": "존 웨슬리",
-    "years": "1703–1791",
-    "desc": "잉글랜드의 감리교 창시자. 설교자이자 신학자."
-  },
-  {
-    "id": "rutherford",
-    "name": "Samuel Rutherford",
-    "nameKo": "사무엘 러더포드",
-    "years": "c. 1600–1661",
-    "desc": "스코틀랜드의 신학자이자 목회자. 『렉스, 렉스』의 저자."
-  },
-  {
-    "id": "pink",
-    "name": "A. W. Pink",
-    "nameKo": "A. W. 핑크",
-    "years": "1886–1952",
-    "desc": "잉글랜드 출신의 개혁주의 저술가. 『하나님의 주권』의 저자."
-  },
-  {
-    "id": "ryle",
-    "name": "J. C. Ryle",
-    "nameKo": "J. C. 라일",
-    "years": "1816–1900",
-    "desc": "잉글랜드 성공회의 리버풀 초대 주교. 복음주의 저술가."
-  },
-  {
-    "id": "murray",
-    "name": "Andrew Murray",
-    "nameKo": "앤드류 머리",
-    "years": "1828–1917",
-    "desc": "남아프리카의 목회자이자 경건 서적 저술가."
-  },
-  {
-    "id": "flavel",
-    "name": "John Flavel",
-    "nameKo": "존 플라벨",
-    "years": "1630–1691",
-    "desc": "잉글랜드의 청교도 목회자. 『생명수의 샘』과 『은혜의 방법』의 저자."
-  },
-  {
-    "id": "gurnall",
-    "name": "William Gurnall",
-    "nameKo": "윌리엄 거널",
-    "years": "1617–1679",
-    "desc": "잉글랜드의 청교도 목회자. 『완전 무장한 그리스도인』의 저자."
-  },
-  {
-    "id": "manton",
-    "name": "Thomas Manton",
-    "nameKo": "토머스 맨턴",
-    "years": "1620–1677",
-    "desc": "잉글랜드의 청교도 신학자. 『맨턴 전집』의 저자."
-  },
-  {
-    "id": "whitefield",
-    "name": "George Whitefield",
-    "nameKo": "조지 휫필드",
-    "years": "1714–1770",
-    "desc": "잉글랜드의 부흥 설교자. 대각성 운동을 이끈 설교자."
-  },
-  {
-    "id": "matthew-henry",
-    "name": "Matthew Henry",
-    "nameKo": "매튜 헨리",
-    "years": "1662–1714",
-    "desc": "잉글랜드의 청교도 목회자. 『성경 주석』 완전판과 간추린 주석의 저자."
-  },
-  {
-    "id": "charnock",
-    "name": "Stephen Charnock",
-    "nameKo": "스티븐 차녹",
-    "years": "1628–1680",
-    "desc": "잉글랜드의 청교도 신학자. 『하나님의 존재와 속성』과 중생에 관한 논고들의 저자."
-  },
-  {
-    "id": "boyce",
-    "name": "James P. Boyce",
-    "nameKo": "제임스 P. 보이스",
-    "years": "1827–1888",
-    "desc": "미국 남침례신학교의 초대 총장. 『조직신학 개요』의 저자."
-  },
-  {
-    "id": "edersheim",
-    "name": "Alfred Edersheim",
-    "nameKo": "알프레드 에더샤임",
-    "years": "1825–1889",
-    "desc": "유대교 전통과 예수 시대 연구의 학자. 『예수 그리스도의 생애와 시대』의 저자."
-  },
-  {
-    "id": "schaff",
-    "name": "Philip Schaff",
-    "nameKo": "필립 샤프",
-    "years": "1819–1893",
-    "desc": "독일계 미국 신학자이자 교회사학자. 교부 전집(ANF·NPNF)과 『기독교 신조』의 편집자."
-  },
-  {
-    "id": "barnes",
-    "name": "Albert Barnes",
-    "nameKo": "앨버트 반스",
-    "years": "1798–1870",
-    "desc": "미국 장로교회 목회자. 『반스의 신약 주석』의 저자."
-  }
+ {
+  "id": "augustine",
+  "name": "Augustine",
+  "nameKo": "어거스틴",
+  "years": "354–430",
+  "desc": "히포의 주교. 『고백록』과 『신국론』의 저자."
+ },
+ {
+  "id": "luther",
+  "name": "Martin Luther",
+  "nameKo": "마르틴 루터",
+  "years": "1483–1546",
+  "desc": "독일의 종교개혁자. 『95개조 논제』의 저자."
+ },
+ {
+  "id": "calvin",
+  "name": "John Calvin",
+  "nameKo": "존 칼빈",
+  "years": "1509–1564",
+  "desc": "제네바의 종교개혁자. 『기독교 강요』의 저자."
+ },
+ {
+  "id": "owen",
+  "name": "John Owen",
+  "nameKo": "존 오웬",
+  "years": "1616–1683",
+  "desc": "잉글랜드의 청교도 신학자. 『죄의 죽임』의 저자."
+ },
+ {
+  "id": "edwards",
+  "name": "Jonathan Edwards",
+  "nameKo": "조나단 에드워즈",
+  "years": "1703–1758",
+  "desc": "미국의 신학자이자 부흥 설교자. 『종교적 정서론』의 저자."
+ },
+ {
+  "id": "hodge",
+  "name": "Charles Hodge",
+  "nameKo": "찰스 하지",
+  "years": "1797–1878",
+  "desc": "프린스턴 신학교의 신학자. 『조직신학』의 저자."
+ },
+ {
+  "id": "bavinck",
+  "name": "Herman Bavinck",
+  "nameKo": "헤르만 바빙크",
+  "years": "1854–1921",
+  "desc": "네덜란드의 개혁주의 신학자. 『개혁교의학』의 저자."
+ },
+ {
+  "id": "kuyper",
+  "name": "Abraham Kuyper",
+  "nameKo": "아브라함 카이퍼",
+  "years": "1837–1920",
+  "desc": "네덜란드의 신학자이자 정치가. 영역 주권 사상의 대표자."
+ },
+ {
+  "id": "berkhof",
+  "name": "Louis Berkhof",
+  "nameKo": "루이스 벌코프",
+  "years": "1873–1957",
+  "desc": "미국의 개혁주의 신학자. 『조직신학』의 저자."
+ },
+ {
+  "id": "watson",
+  "name": "Thomas Watson",
+  "nameKo": "토마스 왓슨",
+  "years": "c. 1620–1686",
+  "desc": "잉글랜드의 청교도 설교자. 『신학의 체계』의 저자."
+ },
+ {
+  "id": "boston",
+  "name": "Thomas Boston",
+  "nameKo": "토마스 보스턴",
+  "years": "1676–1732",
+  "desc": "스코틀랜드의 목회자. 『인간의 네 가지 상태』의 저자."
+ },
+ {
+  "id": "baxter",
+  "name": "Richard Baxter",
+  "nameKo": "리처드 백스터",
+  "years": "1615–1691",
+  "desc": "잉글랜드의 청교도 목회자. 『개혁된 목사』의 저자."
+ },
+ {
+  "id": "bunyan",
+  "name": "John Bunyan",
+  "nameKo": "존 번연",
+  "years": "1628–1688",
+  "desc": "잉글랜드의 설교자. 『천로역정』의 저자."
+ },
+ {
+  "id": "spurgeon",
+  "name": "Charles Spurgeon",
+  "nameKo": "찰스 스펄전",
+  "years": "1834–1892",
+  "desc": "런던 메트로폴리탄 태버내클의 설교자. '설교의 왕자'로 불린다."
+ },
+ {
+  "id": "wesley",
+  "name": "John Wesley",
+  "nameKo": "존 웨슬리",
+  "years": "1703–1791",
+  "desc": "잉글랜드의 감리교 창시자. 설교자이자 신학자."
+ },
+ {
+  "id": "rutherford",
+  "name": "Samuel Rutherford",
+  "nameKo": "사무엘 러더포드",
+  "years": "c. 1600–1661",
+  "desc": "스코틀랜드의 신학자이자 목회자. 『렉스, 렉스』의 저자."
+ },
+ {
+  "id": "pink",
+  "name": "A. W. Pink",
+  "nameKo": "A. W. 핑크",
+  "years": "1886–1952",
+  "desc": "잉글랜드 출신의 개혁주의 저술가. 『하나님의 주권』의 저자."
+ },
+ {
+  "id": "ryle",
+  "name": "J. C. Ryle",
+  "nameKo": "J. C. 라일",
+  "years": "1816–1900",
+  "desc": "잉글랜드 성공회의 리버풀 초대 주교. 복음주의 저술가."
+ },
+ {
+  "id": "murray",
+  "name": "Andrew Murray",
+  "nameKo": "앤드류 머리",
+  "years": "1828–1917",
+  "desc": "남아프리카의 목회자이자 경건 서적 저술가."
+ },
+ {
+  "id": "flavel",
+  "name": "John Flavel",
+  "nameKo": "존 플라벨",
+  "years": "1630–1691",
+  "desc": "잉글랜드의 청교도 목회자. 『생명수의 샘』과 『은혜의 방법』의 저자."
+ },
+ {
+  "id": "gurnall",
+  "name": "William Gurnall",
+  "nameKo": "윌리엄 거널",
+  "years": "1617–1679",
+  "desc": "잉글랜드의 청교도 목회자. 『완전 무장한 그리스도인』의 저자."
+ },
+ {
+  "id": "manton",
+  "name": "Thomas Manton",
+  "nameKo": "토머스 맨턴",
+  "years": "1620–1677",
+  "desc": "잉글랜드의 청교도 신학자. 『맨턴 전집』의 저자."
+ },
+ {
+  "id": "whitefield",
+  "name": "George Whitefield",
+  "nameKo": "조지 휫필드",
+  "years": "1714–1770",
+  "desc": "잉글랜드의 부흥 설교자. 대각성 운동을 이끈 설교자."
+ },
+ {
+  "id": "matthew-henry",
+  "name": "Matthew Henry",
+  "nameKo": "매튜 헨리",
+  "years": "1662–1714",
+  "desc": "잉글랜드의 청교도 목회자. 『성경 주석』 완전판과 간추린 주석의 저자."
+ },
+ {
+  "id": "charnock",
+  "name": "Stephen Charnock",
+  "nameKo": "스티븐 차녹",
+  "years": "1628–1680",
+  "desc": "잉글랜드의 청교도 신학자. 『하나님의 존재와 속성』과 중생에 관한 논고들의 저자."
+ },
+ {
+  "id": "boyce",
+  "name": "James P. Boyce",
+  "nameKo": "제임스 P. 보이스",
+  "years": "1827–1888",
+  "desc": "미국 남침례신학교의 초대 총장. 『조직신학 개요』의 저자."
+ },
+ {
+  "id": "edersheim",
+  "name": "Alfred Edersheim",
+  "nameKo": "알프레드 에더샤임",
+  "years": "1825–1889",
+  "desc": "유대교 전통과 예수 시대 연구의 학자. 『예수 그리스도의 생애와 시대』의 저자."
+ },
+ {
+  "id": "schaff",
+  "name": "Philip Schaff",
+  "nameKo": "필립 샤프",
+  "years": "1819–1893",
+  "desc": "독일계 미국 신학자이자 교회사학자. 교부 전집(ANF·NPNF)과 『기독교 신조』의 편집자."
+ },
+ {
+  "id": "barnes",
+  "name": "Albert Barnes",
+  "nameKo": "앨버트 반스",
+  "years": "1798–1870",
+  "desc": "미국 장로교회 목회자. 『반스의 신약 주석』의 저자."
+ },
+ {
+  "id": "gill",
+  "name": "John Gill",
+  "nameKo": "존 길",
+  "years": "1697–1771",
+  "desc": "영국의 침례교 목사·신학자. 성경 전권에 대한 절별 주석 『성경 주석』(Exposition of the Bible)의 저자."
+ },
+ {
+  "id": "jamieson",
+  "name": "Robert Jamieson",
+  "nameKo": "로버트 제이미슨",
+  "years": "1802–1880",
+  "desc": "스코틀랜드 교회 목사. 제이미슨·포셋·브라운 주석에서 창세기부터 에스더까지를 담당했다."
+ },
+ {
+  "id": "fausset",
+  "name": "A. R. Fausset",
+  "nameKo": "A. R. 포셋",
+  "years": "1821–1910",
+  "desc": "아일랜드 출신 성공회 성직자·성경학자. 제이미슨·포셋·브라운 주석에서 욥기부터 말라기, 고린도전서부터 요한계시록까지를 담당했다."
+ },
+ {
+  "id": "brown",
+  "name": "David Brown",
+  "nameKo": "데이비드 브라운",
+  "years": "1803–1897",
+  "desc": "스코틀랜드 자유교회 목사·신학 교수. 제이미슨·포셋·브라운 주석에서 마태복음부터 사도행전과 로마서를 담당했다."
+ }
 ]

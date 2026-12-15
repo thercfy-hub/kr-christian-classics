@@ -275,7 +275,14 @@
      Adding a new book needs no JS change — just add its JSON file in that name.
      A book split across files sets data.nextFile (e.g. "book02"); its chapters
      are appended so the reader shows one continuous volume. */
-  var chapterFile = "data/chapters/" + bookSlug + "-book01.json";
+  /* 한국어 본문 분리 저장소: 용량 한계 때문에 신규 주석 책의 장 데이터는
+     별도 사이트(kr-christian-classics-ko2)에 둔다. books.json 항목에
+     dataBase:"ko2"가 있는 책만 그쪽에서 불러오고, 나머지는 기존 경로.
+     테스트용으로 ?ko2base=<주소> 로 바꿀 수 있다. */
+  var KO2_DATA_BASE = params.get("ko2base") ||
+    "https://thercfy-hub.github.io/kr-christian-classics-ko2/data/chapters/";
+  var chapterBase = "data/chapters/";
+  var chapterFile = chapterBase + bookSlug + "-book01.json";
   /* 영어 원문 분리 저장소: 용량 한계 때문에 CCEL 신규 책의 영어 문단은
      별도 사이트(data/en/<같은 파일명>)에 두고 문단 id로 병합한다.
      내부 en이 있는 책(기존 한영 대조본)은 외부 요청을 하지 않는다.
@@ -286,7 +293,7 @@
   function loadExtra(d, done) {
     if (!d.nextFile) { done(); return; }
     var fname = bookSlug + "-" + d.nextFile + ".json";
-    window.KRCC.getJSON("data/chapters/" + fname).then(function (d2) {
+    window.KRCC.getJSON(chapterBase + fname).then(function (d2) {
       loadedFiles.push(fname);
       d.chapters = d.chapters.concat(d2.chapters);
       d.nextFile = d2.nextFile;
@@ -321,20 +328,33 @@
       }
     }).catch(function () { /* 영어 불러오기 실패 시 한국어만 표시 */ });
   }
-  window.KRCC.getJSON(chapterFile).then(function (d) {
-    data = d;
-    loadExtra(d, function () {
-      if (chIndexParam !== null) {
-        var ci = parseInt(chIndexParam, 10);
-        if (!isNaN(ci) && d.chapters[ci]) chKey = d.chapters[ci].key;
-      }
-      renderChapter();
-      if (wantChapterScroll && !location.hash) scrollToChapterTitle();
-      if (bookSlug !== "city-of-god") {
-        Promise.all([window.KRCC.getJSON("data/books.json"), window.KRCC.getJSON("data/authors.json")]).then(function (res) {
+  /* 책 정보를 먼저 읽어 본문 위치(dataBase)를 정한 뒤 장 파일을 불러온다.
+     books.json을 못 읽으면 기존 경로로 시도한다. */
+  var bookInfoPromise = (bookSlug === "city-of-god")
+    ? Promise.resolve([null, null])
+    : Promise.all([window.KRCC.getJSON("data/books.json"), window.KRCC.getJSON("data/authors.json")])
+        .then(function (res) {
           var book = null, author = null;
           res[0].forEach(function (b) { if (b.slug === bookSlug) book = b; });
           if (book) res[1].forEach(function (a) { if (a.id === book.authorId) author = a; });
+          return [book, author];
+        }).catch(function () { return [null, null]; });
+  bookInfoPromise.then(function (info) {
+    var book = info[0], author = info[1];
+    if (book && book.dataBase === "ko2") {
+      chapterBase = KO2_DATA_BASE;
+      chapterFile = chapterBase + bookSlug + "-book01.json";
+    }
+    return window.KRCC.getJSON(chapterFile).then(function (d) {
+      data = d;
+      loadExtra(d, function () {
+        if (chIndexParam !== null) {
+          var ci = parseInt(chIndexParam, 10);
+          if (!isNaN(ci) && d.chapters[ci]) chKey = d.chapters[ci].key;
+        }
+        renderChapter();
+        if (wantChapterScroll && !location.hash) scrollToChapterTitle();
+        if (bookSlug !== "city-of-god") {
           if (book && book.languages && book.languages.length === 1 && book.languages[0] === "ko") {
             koOnly = true;
             if (mode !== "ko") { mode = "ko"; store.setItem("krcc-lang", "ko"); }
@@ -345,8 +365,8 @@
           /* 머리말이 바뀌며 높이가 달라질 수 있어, 목차에서 들어온 경우 다시 맞춤 */
           if (wantChapterScroll && !location.hash) scrollToChapterTitle();
           loadExternalEnglish(book);
-        }).catch(function () {});
-      }
+        }
+      });
     });
   }).catch(function () {
     $("#chapterBody").innerHTML = '<div class="empty">본문 데이터를 불러오지 못했습니다. 이 책의 본문 파일(' + chapterFile + ')이 아직 준비되지 않았을 수 있습니다.</div>';
