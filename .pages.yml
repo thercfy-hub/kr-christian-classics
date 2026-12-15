@@ -273,7 +273,7 @@ content:
               - name: btn2Url
                 label: "두 번째 버튼 주소"
                 type: string
-                description: "예: authors.html"
+                description: "예: books.html"
           - name: homeSections
             label: "홈 화면 섹션 순서"
             type: object
@@ -312,7 +312,7 @@ content:
               - name: link
                 label: "공지 링크 주소 (선택)"
                 type: string
-                description: "예: about.html 또는 https:// 로 시작하는 전체 주소. 비워 두면 링크 없이 문구만 보입니다."
+                description: "예: bible.html 또는 https:// 로 시작하는 전체 주소. 비워 두면 링크 없이 문구만 보입니다."
               - name: linkLabel
                 label: "공지 링크 글자 (선택)"
                 type: string

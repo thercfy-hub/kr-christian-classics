@@ -351,3 +351,27 @@ body.dark-reader .site-banner{background:#4a3d1a;color:#f3ead8}
 .cover--schaff { background: linear-gradient(150deg, #20242e, #343a4a); }
 .cover--barnes { background: linear-gradient(150deg, #14332a, #245444); }
 .cover--rutherford { background: linear-gradient(150deg, #2e2014, #4a3420); }
+
+/* ---------- 단순화 (저자 A–Z 문자 리스트) ---------- */
+.simple-hero{padding:48px 0 40px}
+.simple-hero .lead{margin-bottom:1.2em}
+.home-search{max-width:560px;margin:0 auto 16px;display:flex;gap:8px}
+.home-search input{flex:1;border:1px solid var(--line);border-radius:6px;padding:.6em .8em}
+.simple-page{max-width:760px;margin:0 auto}
+.az{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 10px}
+.az a{border:1px solid var(--line);background:var(--surface);border-radius:999px;
+  padding:.25em .8em;font-size:.9rem;text-decoration:none;color:var(--ink)}
+.az a:hover{border-color:var(--gold);color:var(--gold)}
+.az-title{font-size:1rem;letter-spacing:.06em;color:var(--gold);margin-top:8px}
+.author-list{list-style:none;padding:0;margin:0}
+.author-list li{display:flex;justify-content:space-between;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line)}
+.author-list a{font-weight:600;text-decoration:none}
+.author-list span{color:var(--ink-faint)}
+.author-head{margin:28px 0 6px;font-size:1.2rem;scroll-margin-top:84px}
+.author-head small{font-family:var(--sans);color:var(--ink-faint);font-size:.85rem;font-weight:400}
+.book-list{list-style:none;padding:0;margin:0 0 8px}
+.book-list li{padding:8px 2px;border-bottom:1px solid #e9e1cf;line-height:1.45}
+.book-list a{text-decoration:none;color:var(--ink)}
+.book-list a:hover{color:var(--gold)}
+.prep-mark{color:var(--gold);font-style:normal;font-size:.85rem}
+.simple-detail{grid-template-columns:1fr}

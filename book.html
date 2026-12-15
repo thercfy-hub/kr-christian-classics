@@ -28,21 +28,16 @@ try{var c=JSON.parse(localStorage.getItem("krcc-settings-cache-v1")||"null");if(
 <a class="brand" href="index.html"><strong id="brandTitle">KR Christian Classics</strong><span id="brandSubtitle">한국 기독교 고전 도서관</span></a>
 <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="메뉴 열기">☰</button>
 <nav class="main-nav" id="mainNav" aria-label="주요 메뉴">
-<a href="index.html">홈</a><a href="authors.html">저자별 도서관</a><a href="books.html">도서 목록</a>
-<a href="topics.html">주제별 탐색</a><a href="bible.html">성경 구절 색인</a><a href="about.html">소개</a>
+<a href="index.html">홈</a><a href="books.html">저자별 도서</a><a href="bible.html">성경 구절</a><a href="search.html">검색</a>
 </nav>
-<form class="header-search" data-search role="search" aria-label="사이트 검색" action="search.html" method="get">
-<input type="search" name="q" placeholder="책·저자·주제 검색" aria-label="검색어">
-<button type="submit">검색</button></form>
 </div></header>
 <div id="siteBanner" class="site-banner" hidden></div>
 <main id="main"><div class="wrap"><section class="block"><div id="bookDetail"></div></section></div></main>
 <footer class="site-footer"><div class="wrap"><div class="cols">
 <div><h3 id="footerTitle">KR Christian Classics</h3><p id="footerText">한국 기독교 고전 도서관 — 시대를 넘어 이어지는 신앙의 지혜.<br>
 기독교 고전 문헌의 보존, 번역, 검색, 열람 및 연구를 지원합니다.</p></div>
-<div><h3>도서관</h3><ul><li><a href="authors.html">저자별 도서관</a></li><li><a href="books.html">도서 목록</a></li>
-<li><a href="topics.html">주제별 탐색</a></li><li><a href="bible.html">성경 구절 색인</a></li></ul></div>
-<div><h3>안내</h3><ul><li><a href="about.html">소개</a></li><li><a href="privacy.html">개인정보처리방침</a></li>
+<div><h3>도서관</h3><ul><li><a href="books.html">저자별 도서</a></li><li><a href="bible.html">성경 구절</a></li><li><a href="search.html">검색</a></li></ul></div>
+<div><h3>안내</h3><ul><li><a href="privacy.html">개인정보처리방침</a></li>
 <li><a href="copyright.html">저작권 및 이용 안내</a></li><li><a href="contact.html">문의</a></li></ul></div>
 </div><p class="copy"><span id="footerCopyText">© 2026 KR Christian Classics. 본 사이트의 원문은 퍼블릭 도메인 자료를 사용합니다.</span> 자세한 내용은 <a href="copyright.html">저작권 및 이용 안내</a>를 참조하세요.</p></div></footer>
 <script src="assets/js/site-settings.js"></script>
@@ -54,7 +49,7 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
  var books=r[0],authors=r[1],byId={};authors.forEach(function(a){byId[a.id]=a;});
  var b=books.find(function(x){return x.slug===slug;});
  var el=document.getElementById("bookDetail");
- if(!b){el.innerHTML='<div class="empty"><h2>도서를 찾을 수 없습니다</h2><p>요청한 도서가 등록되어 있지 않습니다.</p><p><a href="books.html">도서 목록으로 돌아가기 →</a></p></div>';return;}
+ if(!b){el.innerHTML='<div class="empty"><h2>도서를 찾을 수 없습니다</h2><p>요청한 도서가 등록되어 있지 않습니다.</p><p><a href="books.html">저자별 도서로 돌아가기 →</a></p></div>';return;}
  var a=byId[b.authorId]||{name:""};
  document.title=b.title+" — KR Christian Classics";
  var md=document.querySelector('meta[name="description"]');if(md)md.setAttribute("content",a.name+"의 "+b.title+"("+b.titleKo+") — "+b.intro);
@@ -62,13 +57,13 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
  var langs=b.languages.length?b.languages.map(function(l){return l==="en"?"English":"한국어";}).join(", "):"없음";
  var readBtn=b.status==="reading"?'<p><a class="btn" href="reader.html?book='+b.slug+'&ch=preface">서문부터 읽기 →</a></p>':'<div class="notice"><strong>원문 열람 준비 중 / 번역 준비 중</strong><br>이 도서는 원문과 한국어 번역이 모두 준비 중입니다. 본문이 등록되는 대로 이곳에서 읽을 수 있습니다.</div>';
  var statusText=KRCC.statusLabel(b)+(KRCC.readRange(b)?" · "+KRCC.readRange(b):"");
- var toc=b.toc.map(function(t){return '<li>'+t.n+' — '+t.title+(t.ready?' <span class="badge ready">열람 가능</span>':' <span class="badge prep">준비 중</span>')+'</li>';}).join("");
- var tags=b.topics.map(function(t){return '<a class="tag" href="topic.html?topic='+encodeURIComponent(t)+'">'+t+'</a>';}).join("");
+ var toc=b.toc.map(function(t){return '<li>'+t.n+' — '+t.title+(t.ready?'':' <em class="prep-mark">준비 중</em>')+'</li>';}).join("");
+ var tags='';
  var refs=b.refs.length?b.refs.map(function(x){return '<a class="tag" href="bible.html?ref='+encodeURIComponent(x)+'">'+x+'</a>';}).join(""):'<span class="muted">등록된 본문에 성경 구절 참조가 아직 없습니다.</span>';
- el.innerHTML='<div class="book-detail"><div>'+KRCC.coverHTML(b,a.name,b.authorId)+'</div><div>'+
+ el.innerHTML='<div class="book-detail simple-detail"><div>'+
  '<h1>'+b.title+'</h1><p class="slogan" style="font-family:var(--serif);color:var(--gold)">'+b.titleKo+'</p>'+
- '<dl class="facts"><dt>저자</dt><dd><a href="author.html?id='+b.authorId+'">'+a.name+'</a> ('+a.nameKo+', '+a.years+')</dd>'+
- '<dt>열람 상태</dt><dd>'+KRCC.statusBadge(b)+' '+statusText+'</dd>'+
+ '<dl class="facts"><dt>저자</dt><dd><a href="books.html#'+b.authorId+'">'+a.name+'</a> ('+a.nameKo+', '+a.years+')</dd>'+
+ '<dt>열람 상태</dt><dd>'+statusText+'</dd>'+
  '<dt>원제</dt><dd>'+b.title+'</dd><dt>저작 연도</dt><dd>'+b.year+' ('+b.yearNote+')</dd>'+
  '<dt>번역자</dt><dd>'+(b.translator||"번역 준비 중")+'</dd>'+
  '<dt>원문 출처</dt><dd>'+b.source+'</dd><dt>판본</dt><dd>'+b.edition+'</dd>'+

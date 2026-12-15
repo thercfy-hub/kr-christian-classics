@@ -71,7 +71,7 @@
 
   /* ---- Header search scope notice + autocomplete (all pages) ----
      검색 범위 안내를 헤더 검색창 아래에 보이게 넣고, 입력 시 자동완성을 보여준다. */
-  var SEARCH_SCOPE = "본문 검색은 신국론 발췌와 오웬 전권 2권에서만 가능합니다. 나머지 46권은 제목·저자·주제·소개글로 검색됩니다.";
+  var SEARCH_SCOPE = "책 제목과 저자 이름으로 검색할 수 있습니다.";
   var SEARCH_SYNONYMS = {
     "신국": ["city of god"], "신국론": ["city of god"],
     "city of god": ["신국론", "신국"],
@@ -126,13 +126,6 @@
   $$("form[data-search]").forEach(function (f) {
     var inp = f.querySelector("input[type=search]");
     if (!inp) return;
-    /* scope notice under the header search */
-    if (f.classList.contains("header-search")) {
-      var note = document.createElement("span");
-      note.className = "search-scope";
-      note.textContent = SEARCH_SCOPE;
-      f.appendChild(note);
-    }
     /* autocomplete dropdown */
     var dd = document.createElement("div");
     dd.className = "ac-dropdown"; dd.hidden = true;
@@ -153,7 +146,7 @@
         });
         authors.forEach(function (a) {
           if (matchVariant(a.name + " " + a.nameKo, vars)) {
-            items.push({ label: a.name + " (" + a.nameKo + ")", link: "author.html?id=" + a.id, score: 1 });
+            items.push({ label: a.name + " (" + a.nameKo + ")", link: "books.html#" + a.id, score: 1 });
           }
         });
         items.sort(function (x, y) { return y.score - x.score || x.label.localeCompare(y.label, "ko"); });
@@ -200,9 +193,7 @@
         list = list.slice().sort(function (a, b) { return (b.score - a.score) || String(a.title).localeCompare(String(b.title), "ko"); });
       }
       var readable = allResults.filter(function (r) { return (r.kind === "도서" && r.status === "reading") || r.kind === "본문"; }).length;
-      meta.textContent = onlyReadable
-        ? "“" + q + "” — 열람 가능 " + list.length + "건만 표시 (전체 " + allResults.length + "건)"
-        : "“" + q + "” — 검색 결과 " + allResults.length + "건 중 열람 가능 " + readable + "건";
+      meta.textContent = "“" + q + "” 검색 결과";
       if (!list.length) {
         out.innerHTML = '<div class="empty"><p>“' + esc(q) + "”에 대한 검색 결과가 없습니다.</p><p class=\"small\">이 책은 아직 도서관에 등록되지 않았습니다. 등록된 도서는 <a href=\"books.html\">도서 목록</a>에서 확인해 주세요.</p><p class=\"small\">" + esc(SEARCH_SCOPE) + "</p></div>";
         return;
@@ -221,15 +212,13 @@
       out.innerHTML = '<div class="empty">책 제목, 저자 이름, 주제, 성경 구절, 신학 용어로 검색할 수 있습니다.</div>';
     } else {
       meta.textContent = "“" + q + "” 검색 중…";
-      /* NOTE (2026-12-06): CCEL 42권의 장 JSON은 총 약 74MB라서 본문 전문 검색용으로
-         여기에 바로 올리지 않았습니다. 도서·저자·주제·소개글 검색은 books.json으로 48권
-         전부를 찾습니다. 42권 본문 전문 검색을 원하면 가벼운 별도 색인이 필요합니다. */
+      /* 본문 전문 검색은 신국론·죄의 죽임 2권만. 나머지는 제목·저자·소개글 검색. */
       Promise.all([
         getJSON("data/books.json"), getJSON("data/authors.json"),
-        getJSON("data/topics.json"), getJSON("data/chapters/city-of-god-book01.json"),
+        getJSON("data/chapters/city-of-god-book01.json"),
         getJSON("data/chapters/mortification-of-sin-book01.json")
       ]).then(function (res) {
-        var books = res[0], authors = res[1], topics = res[2], chFiles = [res[3], res[4]];
+        var books = res[0], authors = res[1], chFiles = [res[2], res[3]];
         var authorById = {}; authors.forEach(function (a) { authorById[a.id] = a; });
         var vars = buildVariants(q, books, authors);
         var results = [];
@@ -251,14 +240,8 @@
           if (!matchVariant(hay, vars)) return;
           var reason = matchVariant(a.name + " " + a.nameKo, vars) ? "저자 일치" : "소개글 일치";
           results.push({ kind: "저자", title: a.name + " (" + a.nameKo + ", " + a.years + ")", sortKey: a.nameKo || a.name,
-            sub: a.desc, text: "", link: "author.html?id=" + a.id,
+            sub: a.desc, text: "", link: "books.html#" + a.id,
             score: reason === "저자 일치" ? 80 : 40, reason: reason, terms: vars });
-        });
-        topics.forEach(function (t) {
-          if (!matchVariant(t.name, vars)) return;
-          results.push({ kind: "주제", title: t.name, sortKey: t.name,
-            sub: "주제별 탐색", text: "", link: "topic.html?topic=" + encodeURIComponent(t.name),
-            score: 60, reason: "주제 일치", terms: vars });
         });
         chFiles.forEach(function (ch) {
           ch.chapters.forEach(function (c) {
