@@ -66,7 +66,7 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
  var refs=b.refs.length?b.refs.map(function(x){return '<a class="tag" href="bible.html?ref='+encodeURIComponent(x)+'">'+x+'</a>';}).join(""):'<span class="muted">등록된 본문에 성경 구절 참조가 아직 없습니다.</span>';
  el.innerHTML='<div class="book-detail simple-detail"><div>'+
  '<h1>'+b.title+'</h1><p class="slogan" style="font-family:var(--serif);color:var(--gold)">'+b.titleKo+'</p>'+
- '<dl class="facts"><dt>저자</dt><dd><a href="books.html#'+b.authorId+'">'+a.name+'</a> ('+a.nameKo+', '+a.years+')</dd>'+
+ '<dl class="facts"><dt>저자</dt><dd><a href="books.html#'+(['jamieson','fausset','brown'].includes(b.authorId)?'jamieson-fausset-brown':b.authorId)+'">'+a.name+'</a> ('+a.nameKo+', '+a.years+')</dd>'+
  '<dt>열람 상태</dt><dd>'+statusText+'</dd>'+
  '<dt>원제</dt><dd>'+b.title+'</dd><dt>저작 연도</dt><dd>'+b.year+' ('+b.yearNote+')</dd>'+
  '<dt>번역자</dt><dd>'+(b.translator||"번역 준비 중")+'</dd>'+

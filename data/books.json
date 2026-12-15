@@ -2,7 +2,7 @@
  {
   "slug": "city-of-god",
   "title": "The City of God",
-  "titleKo": "신국론",
+  "titleKo": "신국론 (영어 발췌)",
   "authorId": "augustine",
   "year": "c. 413–426",
   "yearNote": "집필 연도(약 413–426년)로 확인됨",
@@ -20997,32 +20997,32 @@
   "toc": [
    {
     "n": "머리말",
-    "title": "고백록과 엔키리디온",
+    "title": "제1권 제1장–제6장",
     "ready": true
    },
    {
-    "n": "제7장",
-    "title": "제7장",
+    "n": "제1권 제7장–제4권 제14장",
+    "title": "제1권 제7장–제4권 제14장",
     "ready": true
    },
    {
-    "n": "제15장",
-    "title": "제15장",
+    "n": "제4권 제15장–제7권 제8장",
+    "title": "제4권 제15장–제7권 제8장",
     "ready": true
    },
    {
-    "n": "제9장",
-    "title": "제9장",
+    "n": "제7권 제9장–제9권 제3장",
+    "title": "제7권 제9장–제9권 제3장",
     "ready": true
    },
    {
-    "n": "제4장",
-    "title": "제4장",
+    "n": "제9권 제4장–제12권 제10장",
+    "title": "제9권 제4장–제12권 제10장",
     "ready": true
    },
    {
-    "n": "제11장",
-    "title": "제11장",
+    "n": "제12권 제11장–제13권 제38장",
+    "title": "제12권 제11장–제13권 제38장",
     "ready": true
    }
   ],
@@ -21057,8 +21057,8 @@
     "ready": true
    },
    {
-    "n": "제9장",
-    "title": "제9장",
+    "n": "제9장–제122장",
+    "title": "제9장–제122장",
     "ready": true
    }
   ],
@@ -21093,28 +21093,28 @@
     "ready": true
    },
    {
-    "n": "제1권",
-    "title": "제1권",
+    "n": "제1권 제1장–제23장",
+    "title": "제1권 제1장–제23장",
     "ready": true
    },
    {
-    "n": "제24장",
-    "title": "제24장",
+    "n": "제1권 제24장–제2권 제15장",
+    "title": "제1권 제24장–제2권 제15장",
     "ready": true
    },
    {
-    "n": "제16장",
-    "title": "제16장",
+    "n": "제2권 제16장–제30장",
+    "title": "제2권 제16장–제30장",
     "ready": true
    },
    {
-    "n": "제31장",
-    "title": "제31장",
+    "n": "제2권 제31장–제4권 제7장",
+    "title": "제2권 제31장–제4권 제7장",
     "ready": true
    },
    {
-    "n": "제8장",
-    "title": "제8장",
+    "n": "제4권 제8장–제20장",
+    "title": "제4권 제8장–제20장",
     "ready": true
    },
    {
@@ -21123,8 +21123,8 @@
     "ready": true
    },
    {
-    "n": "제22장",
-    "title": "제22장",
+    "n": "제4권 제22장–제31장",
+    "title": "제4권 제22장–제31장",
     "ready": true
    }
   ],
@@ -21141,7 +21141,7 @@
  {
   "slug": "augustine-npnf1-01-the-confessions-and-letters-of-st-augustine",
   "title": "NPNF1-01. The Confessions and Letters of St. Augustine",
-  "titleKo": "니케아·후기 니케아 교부집 제1권: 고백록과 서신집",
+  "titleKo": "교부집 제1권: 고백록과 서신집",
   "authorId": "augustine",
   "year": "1819",
   "yearNote": "원문 머리말 표기 기준 1819년",
@@ -21279,8 +21279,8 @@
     "ready": true
    },
    {
-    "n": "제2장",
-    "title": "제2장",
+    "n": "제2장–제3장",
+    "title": "제2장–제3장",
     "ready": true
    },
    {
@@ -21289,28 +21289,28 @@
     "ready": true
    },
    {
-    "n": "제2부",
-    "title": "제2부",
+    "n": "제1장–제13장",
+    "title": "제1장–제13장",
     "ready": true
    },
    {
-    "n": "제14장",
-    "title": "제14장",
+    "n": "제14장–다음 작품 제2장",
+    "title": "제14장–다음 작품 제2장",
     "ready": true
    },
    {
-    "n": "제3장",
-    "title": "제3장",
+    "n": "제3장–제5장",
+    "title": "제3장–제5장",
     "ready": true
    },
    {
-    "n": "제6장",
-    "title": "제6장",
+    "n": "제6장–제13장",
+    "title": "제6장–제13장",
     "ready": true
    },
    {
-    "n": "제14장",
-    "title": "제14장",
+    "n": "제14장–제20장",
+    "title": "제14장–제20장",
     "ready": true
    },
    {
@@ -21324,8 +21324,8 @@
     "ready": true
    },
    {
-    "n": "제3장",
-    "title": "제3장",
+    "n": "제3장–다음 작품 제2장",
+    "title": "제3장–다음 작품 제2장",
     "ready": true
    },
    {
@@ -21334,8 +21334,8 @@
     "ready": true
    },
    {
-    "n": "제4장",
-    "title": "제4장",
+    "n": "제4장–제6장",
+    "title": "제4장–제6장",
     "ready": true
    },
    {
@@ -21354,8 +21354,8 @@
     "ready": true
    },
    {
-    "n": "제5장",
-    "title": "제5장",
+    "n": "제5장–제8장",
+    "title": "제5장–제8장",
     "ready": true
    },
    {
@@ -21374,8 +21374,8 @@
     "ready": true
    },
    {
-    "n": "제13장",
-    "title": "제13장",
+    "n": "제13장–다음 작품 제3장",
+    "title": "제13장–다음 작품 제3장",
     "ready": true
    },
    {
@@ -21409,8 +21409,8 @@
     "ready": true
    },
    {
-    "n": "제3부",
-    "title": "제3부",
+    "n": "제1장–제15장",
+    "title": "제1장–제15장",
     "ready": true
    },
    {
@@ -21444,18 +21444,18 @@
     "ready": true
    },
    {
-    "n": "제5장",
-    "title": "제5장",
+    "n": "제5장–제6장",
+    "title": "제5장–제6장",
     "ready": true
    },
    {
-    "n": "제7장",
-    "title": "제7장",
+    "n": "제7장–다음 작품 제4장",
+    "title": "제7장–다음 작품 제4장",
     "ready": true
    },
    {
-    "n": "제5장",
-    "title": "제5장",
+    "n": "제5장–다음 작품 제3장",
+    "title": "제5장–다음 작품 제3장",
     "ready": true
    },
    {
@@ -21497,7 +21497,7 @@
  {
   "slug": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine",
   "title": "NPNF1-02. St. Augustine's City of God and Christian Doctrine",
-  "titleKo": "신국론과 기독교 교리",
+  "titleKo": "교부집 제2권: 신국론과 기독교 교리",
   "authorId": "augustine",
   "year": "연도 미상",
   "yearNote": "원문 머리말에 연도 표기 없음",
@@ -22154,7 +22154,7 @@
  {
   "slug": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral",
   "title": "NPNF1-03. On the Holy Trinity; Doctrinal Treatises; Moral Treatises",
-  "titleKo": "삼위일체론, 교리 논고, 도덕 논고",
+  "titleKo": "교부집 제3권: 삼위일체론, 교리 논고, 도덕 논고",
   "authorId": "augustine",
   "year": "연도 미상",
   "yearNote": "원문 머리말에 연도 표기 없음",
@@ -22435,7 +22435,7 @@
  {
   "slug": "augustine-npnf1-04-the-writings-against-the-manichaeans-and",
   "title": "NPNF1-04, The Writings Against the Manichaeans and Against the Donatists",
-  "titleKo": "교부집4권 마니교반박과 도나투스파반박",
+  "titleKo": "교부집 제4권: 마니교 반박과 도나투스파 반박",
   "authorId": "augustine",
   "year": "연도 미상",
   "yearNote": "원문 머리말에 연도 표기 없음",
@@ -22558,88 +22558,123 @@
     "ready": true
    },
    {
-    "n": "제2장.",
-    "title": "제2장.",
+    "n": "제2장–제10장",
+    "title": "제2장–제10장",
     "ready": true
    },
    {
-    "n": "제11장.",
-    "title": "제11장.",
+    "n": "제11장–다음 작품 제2장",
+    "title": "제11장–다음 작품 제2장",
     "ready": true
    },
    {
-    "n": "제3장.",
-    "title": "제3장.",
+    "n": "제3장–제7장",
+    "title": "제3장–제7장",
     "ready": true
    },
    {
-    "n": "제8장.",
-    "title": "제8장.",
+    "n": "제8장–제22장",
+    "title": "제8장–제22장",
     "ready": true
    },
    {
-    "n": "제23장.",
-    "title": "제23장.",
+    "n": "제23장–제47장",
+    "title": "제23장–제47장",
     "ready": true
    },
    {
-    "n": "제48장.",
-    "title": "제48장.",
+    "n": "제48장–다음 작품 제17장",
+    "title": "제48장–다음 작품 제17장",
     "ready": true
    },
    {
-    "n": "제18장.",
-    "title": "제18장.",
+    "n": "제18장–다음 작품 제12장",
+    "title": "제18장–다음 작품 제12장",
     "ready": true
    },
    {
-    "n": "제13장.",
-    "title": "제13장.",
+    "n": "제13장–다음 작품 제10장",
+    "title": "제13장–다음 작품 제10장",
     "ready": true
    },
    {
-    "n": "제11장.",
-    "title": "제11장.",
+    "n": "제11장–제32장",
+    "title": "제11장–제32장",
     "ready": true
    },
    {
-    "n": "제33장.",
-    "title": "제33장.",
+    "n": "제33장–다음 작품 제5장",
+    "title": "제33장–다음 작품 제5장",
     "ready": true
    },
    {
-    "n": "제6장.",
-    "title": "제6장.",
+    "n": "제6장",
+    "title": "제6장",
     "ready": true
    },
    {
-    "n": "제7장.",
-    "title": "제7장.",
+    "n": "제7장",
+    "title": "제7장",
     "ready": true
    },
    {
-    "n": "제8장.",
-    "title": "제8장.",
+    "n": "제8장–제16장",
+    "title": "제8장–제16장",
     "ready": true
    },
    {
-    "n": "제17장.",
-    "title": "제17장.",
+    "n": "제17장–제23장",
+    "title": "제17장–제23장",
     "ready": true
    },
    {
-    "n": "제24장.",
-    "title": "제24장.",
+    "n": "제24장–제30장",
+    "title": "제24장–제30장",
     "ready": true
    },
    {
-    "n": "제31장.",
-    "title": "제31장.",
+    "n": "제31장–다음 작품 제5장",
+    "title": "제31장–다음 작품 제5장",
     "ready": true
    },
    {
-    "n": "제6장.",
-    "title": "제6장.",
+    "n": "제6장–제9장",
+    "title": "제6장–제9장",
+    "ready": true
+   },
+   {
+    "n": "제10장–제17장",
+    "title": "제10장–제17장",
+    "ready": true
+   },
+   {
+    "n": "제18장–제22장",
+    "title": "제18장–제22장",
+    "ready": true
+   },
+   {
+    "n": "제23장–다음 작품 제7장",
+    "title": "제23장–다음 작품 제7장",
+    "ready": true
+   },
+   {
+    "n": "제8장–제15장",
+    "title": "제8장–제15장",
+    "ready": true
+   },
+   {
+    "n": "제16장–제77장",
+    "title": "제16장–제77장",
+    "ready": true
+   },
+   {
+    "n": "제78장–제97장",
+    "title": "제78장–제97장",
+    "ready": true
+   },
+   {
+    "n": "제98장–다음 작품 제9장",
+    "title": "제98장–다음 작품 제9장",
     "ready": true
    },
    {
@@ -22648,68 +22683,33 @@
     "ready": true
    },
    {
-    "n": "제18장.",
-    "title": "제18장.",
-    "ready": true
-   },
-   {
-    "n": "제23장.",
-    "title": "제23장.",
-    "ready": true
-   },
-   {
-    "n": "제8장.",
-    "title": "제8장.",
-    "ready": true
-   },
-   {
-    "n": "제16장.",
-    "title": "제16장.",
-    "ready": true
-   },
-   {
-    "n": "제78장.",
-    "title": "제78장.",
-    "ready": true
-   },
-   {
-    "n": "제98장.",
-    "title": "제98장.",
-    "ready": true
-   },
-   {
-    "n": "제10장.",
-    "title": "제10장.",
-    "ready": true
-   },
-   {
     "n": "제2장.",
     "title": "제2장.",
     "ready": true
    },
    {
-    "n": "제2장.",
-    "title": "제2장.",
+    "n": "제2장–제7장",
+    "title": "제2장–제7장",
     "ready": true
    },
    {
-    "n": "제8장.",
-    "title": "제8장.",
+    "n": "제8장–다음 작품 제3장",
+    "title": "제8장–다음 작품 제3장",
     "ready": true
    },
    {
-    "n": "제4장.",
-    "title": "제4장.",
+    "n": "제4장–다음 작품 제3장",
+    "title": "제4장–다음 작품 제3장",
     "ready": true
    },
    {
-    "n": "제4장.",
-    "title": "제4장.",
+    "n": "제4장–제21장",
+    "title": "제4장–제21장",
     "ready": true
    },
    {
-    "n": "제22장.",
-    "title": "제22장.",
+    "n": "제22장–다음 작품 제8장",
+    "title": "제22장–다음 작품 제8장",
     "ready": true
    },
    {
@@ -22811,7 +22811,7 @@
  {
   "slug": "augustine-npnf1-05-st-augustine-anti-pelagian-writings",
   "title": "NPNF1-05, St. Augustine: Anti-Pelagian Writings",
-  "titleKo": "교부집5권 반펠라기우스저작",
+  "titleKo": "교부집 제5권: 반펠라기우스 저작",
   "authorId": "augustine",
   "year": "연도 미상",
   "yearNote": "원문 머리말에 연도 표기 없음",
@@ -23222,7 +23222,7 @@
  {
   "slug": "augustine-npnf1-06-st-augustine-sermon-on-the-mount-harmony-of",
   "title": "NPNF1-06, St. Augustine: Sermon on the Mount; Harmony of the Gospels; Homilies on the Gospels",
-  "titleKo": "교부집6권 산상수훈과 복음서조화와 설교집",
+  "titleKo": "교부집 제6권: 산상수훈과 복음서 조화와 설교집",
   "authorId": "augustine",
   "year": "연도 미상",
   "yearNote": "원문 머리말에 연도 표기 없음",
@@ -23240,13 +23240,13 @@
     "ready": true
    },
    {
-    "n": "제1장.",
-    "title": "제1장.",
+    "n": "제1장–제15장",
+    "title": "제1장–제15장",
     "ready": true
    },
    {
-    "n": "제16장.",
-    "title": "제16장.",
+    "n": "제16장–제18장",
+    "title": "제16장–제18장",
     "ready": true
    },
    {
@@ -23270,13 +23270,13 @@
     "ready": true
    },
    {
-    "n": "제2장.",
-    "title": "제2장.",
+    "n": "제2장–제8장",
+    "title": "제2장–제8장",
     "ready": true
    },
    {
-    "n": "제9장.",
-    "title": "제9장.",
+    "n": "제9장–제24장",
+    "title": "제9장–제24장",
     "ready": true
    },
    {
@@ -23788,7 +23788,7 @@
  {
   "slug": "augustine-npnf1-07-st-augustine-homilies-on-the-gospel-of-john",
   "title": "NPNF1-07, St. Augustine: Homilies on the Gospel of John; Homilies on the First Epistle of John; Soliloquies",
-  "titleKo": "교부집7권 요한복음강해와 요한일서강해와 독백록",
+  "titleKo": "교부집 제7권: 요한복음 강해와 요한일서 강해와 독백록",
   "authorId": "augustine",
   "year": "연도 미상",
   "yearNote": "원문 머리말에 연도 표기 없음",
@@ -24359,7 +24359,7 @@
  {
   "slug": "augustine-npnf1-08-st-augustine-exposition-on-the-book-of-psalms",
   "title": "NPNF1-08, St. Augustine: Exposition on the Book of Psalms",
-  "titleKo": "교부집8권 시편강해",
+  "titleKo": "교부집 제8권: 시편 강해",
   "authorId": "augustine",
   "year": "연도 미상",
   "yearNote": "원문 머리말에 연도 표기 없음",
@@ -27065,8 +27065,8 @@
     "ready": true
    },
    {
-    "n": "제4장.",
-    "title": "제4장.",
+    "n": "제4장–제6장",
+    "title": "제4장–제6장",
     "ready": true
    },
    {
@@ -27934,8 +27934,8 @@
     "ready": true
    },
    {
-    "n": "제15장",
-    "title": "제15장",
+    "n": "제15장–제17장",
+    "title": "제15장–제17장",
     "ready": true
    },
    {
@@ -30466,8 +30466,8 @@
     "ready": true
    },
    {
-    "n": "제4장",
-    "title": "제4장",
+    "n": "제4장–제9장",
+    "title": "제4장–제9장",
     "ready": true
    },
    {
@@ -44649,7 +44649,7 @@
     "ready": true
    },
    {
-    "n": "제17장",
+    "n": "제1장–제5장",
     "title": "셋째 날에 그는 죽은 자 가운데서 다시 살아나셨다. 그는 하늘로 승천하셨다'",
     "ready": true
    },
@@ -46117,8 +46117,8 @@
     "ready": true
    },
    {
-    "n": "제45장",
-    "title": "제45장",
+    "n": "제45장–제49장",
+    "title": "제45장–제49장",
     "ready": true
    },
    {
@@ -46137,8 +46137,8 @@
     "ready": true
    },
    {
-    "n": "제12장",
-    "title": "제12장",
+    "n": "제12장–다음 작품 제3장",
+    "title": "제12장–다음 작품 제3장",
     "ready": true
    }
   ],
@@ -46284,8 +46284,8 @@
     "ready": true
    },
    {
-    "n": "제11장",
-    "title": "제11장",
+    "n": "제11장–제16장",
+    "title": "제11장–제16장",
     "ready": true
    },
    {
@@ -46294,13 +46294,13 @@
     "ready": true
    },
    {
-    "n": "제18장",
-    "title": "제18장",
+    "n": "제18장–제20장",
+    "title": "제18장–제20장",
     "ready": true
    },
    {
-    "n": "제21장.",
-    "title": "제21장.",
+    "n": "제21장–제29장",
+    "title": "제21장–제29장",
     "ready": true
    },
    {
@@ -46349,7 +46349,7 @@
     "ready": true
    },
    {
-    "n": "제23장",
+    "n": "제1장–제20장",
     "title": "시민 위정자에 관하여.",
     "ready": true
    },
@@ -47654,7 +47654,7 @@
     "ready": true
    },
    {
-    "n": "제8장",
+    "n": "제1장–제7장",
     "title": "다른 교회들도 안디옥에 보내게 하라.",
     "ready": true
    },
@@ -47925,22 +47925,22 @@
     "ready": true
    },
    {
-    "n": "제4장.",
-    "title": "제4장.",
+    "n": "제4장–다음 작품 제3장",
+    "title": "제4장–다음 작품 제3장",
     "ready": true
    },
    {
-    "n": "제4장.",
-    "title": "제4장.",
+    "n": "제4장–제12장",
+    "title": "제4장–제12장",
     "ready": true
    },
    {
-    "n": "제13장.",
-    "title": "제13장.",
+    "n": "제13장–다음 작품 제3장",
+    "title": "제13장–다음 작품 제3장",
     "ready": true
    },
    {
-    "n": "제2권",
+    "n": "제1장",
     "title": "계명들.",
     "ready": true
    },
@@ -47950,38 +47950,38 @@
     "ready": true
    },
    {
-    "n": "제2장.",
-    "title": "제2장.",
+    "n": "제2장–제6장",
+    "title": "제2장–제6장",
     "ready": true
    },
    {
-    "n": "제3권",
+    "n": "제1장–제6장",
     "title": "비유.",
     "ready": true
    },
    {
-    "n": "제7장.",
-    "title": "제7장.",
+    "n": "제7장–다음 작품 제4장",
+    "title": "제7장–다음 작품 제4장",
     "ready": true
    },
    {
-    "n": "제5장.",
-    "title": "제5장.",
+    "n": "제5장–제10장",
+    "title": "제5장–제10장",
     "ready": true
    },
    {
-    "n": "제11장.",
-    "title": "제11장.",
+    "n": "제11장–제17장",
+    "title": "제11장–제17장",
     "ready": true
    },
    {
-    "n": "제18장.",
-    "title": "제18장.",
+    "n": "제18장–제32장",
+    "title": "제18장–제32장",
     "ready": true
    },
    {
-    "n": "제33장.",
-    "title": "제33장.",
+    "n": "제33장–다음 작품 제3장",
+    "title": "제33장–다음 작품 제3장",
     "ready": true
    },
    {
@@ -48361,38 +48361,38 @@
     "ready": true
    },
    {
-    "n": "제2장.",
-    "title": "제2장.",
+    "n": "제2장–제5장",
+    "title": "제2장–제5장",
     "ready": true
    },
    {
-    "n": "제6장",
-    "title": "제6장",
+    "n": "제6장–제8장",
+    "title": "제6장–제8장",
     "ready": true
    },
    {
-    "n": "제9장",
-    "title": "제9장",
+    "n": "제9장–제20장",
+    "title": "제9장–제20장",
     "ready": true
    },
    {
-    "n": "제21장.",
-    "title": "제21장.",
+    "n": "제21장–제24장",
+    "title": "제21장–제24장",
     "ready": true
    },
    {
-    "n": "제25장.",
-    "title": "제25장.",
+    "n": "제25장–제49장",
+    "title": "제25장–제49장",
     "ready": true
    },
    {
-    "n": "제50장.",
-    "title": "제50장.",
+    "n": "제50장–다음 작품 제7장",
+    "title": "제50장–다음 작품 제7장",
     "ready": true
    },
    {
-    "n": "제8장.",
-    "title": "제8장.",
+    "n": "제8장–다음 작품 제5장",
+    "title": "제8장–다음 작품 제5장",
     "ready": true
    },
    {
@@ -48446,7 +48446,7 @@
     "ready": true
    },
    {
-    "n": "제14장",
+    "n": "제1장–제6장",
     "title": "결론. 유대인들의 오류에 대한 단서.",
     "ready": true
    },
@@ -48651,7 +48651,7 @@
     "ready": true
    },
    {
-    "n": "제31장",
+    "n": "제1장–제15장",
     "title": "프락세아스의 이단의 퇴행적 성격. 복된 삼위일체의 교리가 유대교와 기독교 사이의 큰 차이를 이룬다.",
     "ready": true
    },
@@ -48927,33 +48927,33 @@
     "ready": true
    },
    {
-    "n": "제21장.",
-    "title": "제21장.",
+    "n": "제21장–제53장",
+    "title": "제21장–제53장",
     "ready": true
    },
    {
-    "n": "제54장.",
-    "title": "제54장.",
+    "n": "제54장–제73장",
+    "title": "제54장–제73장",
     "ready": true
    },
    {
-    "n": "제74장.",
-    "title": "제74장.",
+    "n": "제74장–다음 작품 제8장",
+    "title": "제74장–다음 작품 제8장",
     "ready": true
    },
    {
-    "n": "제9장.",
-    "title": "제9장.",
+    "n": "제9장–제27장",
+    "title": "제9장–제27장",
     "ready": true
    },
    {
-    "n": "제28장.",
-    "title": "제28장.",
+    "n": "제28장–제71장",
+    "title": "제28장–제71장",
     "ready": true
    },
    {
-    "n": "제72장.",
-    "title": "제72장.",
+    "n": "제72장–제76장",
+    "title": "제72장–제76장",
     "ready": true
    }
   ],
@@ -49211,7 +49211,7 @@
  {
   "slug": "schaff-anf06-fathers-of-the-third-century-gregory-thaumaturgus",
   "title": "ANF06. Fathers of the Third Century: Gregory Thaumaturgus, Dionysius the Great, Julius Africanus, Anatolius, and Minor Writers, Methodius, Arnobius",
-  "titleKo": "니케아이전교부들 제6권",
+  "titleKo": "니케아 이전 교부들 제6권: 3세기 교부들 — 기적자 그레고리오스, 대 디오니시우스, 율리우스 아프리카누스, 아나톨리우스와 소저작가들, 메소디우스, 아르노비우스",
   "authorId": "schaff",
   "year": "1819",
   "yearNote": "원문 머리말 표기 기준 1819년",
@@ -49229,7 +49229,7 @@
     "ready": true
    },
    {
-    "n": "제1부",
+    "n": "제2장–제11장",
     "title": "정통 저작들.",
     "ready": true
    },
@@ -49377,7 +49377,7 @@
  {
   "slug": "schaff-anf07-fathers-of-the-third-and-fourth-centuries",
   "title": "ANF07. Fathers of the Third and Fourth Centuries: Lactantius, Venantius, Asterius, Victorinus, Dionysius, Apostolic Teaching and Constitutions, Homily, and Liturgies",
-  "titleKo": "니케아이전교부들 제7권",
+  "titleKo": "니케아 이전 교부들 제7권: 3·4세기 교부들 — 락탄티우스, 베난티우스, 아스테리우스, 빅토리누스, 디오니시우스, 사도적 가르침과 규범, 강론과 전례",
   "authorId": "schaff",
   "year": "1819",
   "yearNote": "원문 머리말 표기 기준 1819년",
@@ -49545,13 +49545,13 @@
     "ready": true
    },
    {
-    "n": "제23장",
+    "n": "제1장–제17장",
     "title": "하나님의 분노와 죄에 대한 처벌, 그리고 그것에 관한 시빌들의 시구 낭송에 관하여; 그리고 또한 책망과 권면.",
     "ready": true
    },
    {
-    "n": "제18장",
-    "title": "제18장",
+    "n": "제18장–제51장",
+    "title": "제18장–제51장",
     "ready": true
    },
    {
@@ -49736,7 +49736,7 @@
     "ready": true
    },
    {
-    "n": "제1부",
+    "n": "제2장–제9장",
     "title": "외경 복음서.",
     "ready": true
    },
@@ -49746,17 +49746,17 @@
     "ready": true
    },
    {
-    "n": "제15장",
+    "n": "제1장–제15장",
     "title": "예수님이 소년을 살리신 경위.",
     "ready": true
    },
    {
-    "n": "제16장.",
-    "title": "제16장.",
+    "n": "제16장",
+    "title": "제16장",
     "ready": true
    },
    {
-    "n": "제11장",
+    "n": "제1장–제4장",
     "title": "(27).",
     "ready": true
    },
@@ -49809,7 +49809,7 @@
  {
   "slug": "schaff-anf09-the-gospel-of-peter-the-diatessaron-of-tatian-the",
   "title": "ANF09. The Gospel of Peter, The Diatessaron of Tatian, The Apocalypse of Peter, the Vision of Paul, The Apocalypse of the Virgin and Sedrach, The Testament of Abraham, The Acts of Xanthippe and Polyxena",
-  "titleKo": "니케아이전교부들 제9권",
+  "titleKo": "니케아 이전 교부들 제9권: 베드로 복음서, 타티아누스의 디아테사론, 베드로 묵시록, 바울의 환상, 성모 묵시록과 세드락, 아브라함의 유언, 크산티페와 폴릭세나 행전",
   "authorId": "schaff",
   "year": "1819",
   "yearNote": "원문 머리말 표기 기준 1819년",
@@ -49827,8 +49827,8 @@
     "ready": true
    },
    {
-    "n": "제28장.",
-    "title": "제28장.",
+    "n": "제28장–다음 작품 제20장",
+    "title": "제28장–다음 작품 제20장",
     "ready": true
    },
    {
@@ -50943,7 +50943,7 @@
  {
   "slug": "schaff-npnf1-13-saint-chrysostom-homilies-on-galatians",
   "title": "NPNF1-13. Saint Chrysostom: Homilies on Galatians, Ephesians, Philippians, Colossians, Thessalonians, Timothy, Titus, and Philemon",
-  "titleKo": "NPNF1 제13권",
+  "titleKo": "니케아와 니케아 이후 교부들 제1시리즈 제13권: 성 크리소스톰 — 갈라디아서·에베소서·빌립보서·골로새서·데살로니가서·디모데서·디도서·빌레몬서 강해",
   "authorId": "schaff",
   "year": "1819",
   "yearNote": "원문 머리말 표기 기준 1819년",
@@ -51758,13 +51758,13 @@
     "ready": true
    },
    {
-    "n": "제17장",
+    "n": "제1장–제10장",
     "title": "통치자들의 철회.",
     "ready": true
    },
    {
-    "n": "제11장.",
-    "title": "제11장.",
+    "n": "제11장–제13장",
+    "title": "제11장–제13장",
     "ready": true
    },
    {
@@ -51863,13 +51863,13 @@
     "ready": true
    },
    {
-    "n": "제25장",
+    "n": "제2장–제5장",
     "title": "비천하게 제국의 왕좌를 물러나고 [3488] 교회에 대한 박해로 번개에 대한 두려움에 겁먹은 디오클레티아누스에 관하여.",
     "ready": true
    },
    {
-    "n": "제6장.",
-    "title": "제6장.",
+    "n": "제6장–제8장",
+    "title": "제6장–제8장",
     "ready": true
    },
    {
@@ -51888,8 +51888,8 @@
     "ready": true
    },
    {
-    "n": "제13장.",
-    "title": "제13장.",
+    "n": "제13장–제16장",
+    "title": "제13장–제16장",
     "ready": true
    },
    {
@@ -52707,8 +52707,8 @@
     "ready": true
    },
    {
-    "n": "제4장.",
-    "title": "제4장.",
+    "n": "제4장–제10장",
+    "title": "제4장–제10장",
     "ready": true
    },
    {
@@ -52717,8 +52717,8 @@
     "ready": true
    },
    {
-    "n": "제12장.",
-    "title": "제12장.",
+    "n": "제12장–제23장",
+    "title": "제12장–제23장",
     "ready": true
    },
    {
@@ -52747,13 +52747,13 @@
     "ready": true
    },
    {
-    "n": "제1장.",
-    "title": "제1장.",
+    "n": "제1장–제7장",
+    "title": "제1장–제7장",
     "ready": true
    },
    {
-    "n": "제8장.",
-    "title": "제8장.",
+    "n": "제8장–제34장",
+    "title": "제8장–제34장",
     "ready": true
    },
    {
@@ -52762,8 +52762,8 @@
     "ready": true
    },
    {
-    "n": "제37장.",
-    "title": "제37장.",
+    "n": "제37장–제39장",
+    "title": "제37장–제39장",
     "ready": true
    },
    {
@@ -53140,8 +53140,8 @@
     "ready": true
    },
    {
-    "n": "제1장.",
-    "title": "제1장.",
+    "n": "제1장–제4장",
+    "title": "제1장–제4장",
     "ready": true
    },
    {
@@ -53155,8 +53155,8 @@
     "ready": true
    },
    {
-    "n": "제8장.",
-    "title": "제8장.",
+    "n": "제8장–제14장",
+    "title": "제8장–제14장",
     "ready": true
    },
    {
@@ -53175,8 +53175,8 @@
     "ready": true
    },
    {
-    "n": "제19장.",
-    "title": "제19장.",
+    "n": "제19장–제25장",
+    "title": "제19장–제25장",
     "ready": true
    },
    {
@@ -53462,18 +53462,18 @@
     "ready": true
    },
    {
-    "n": "제18장.",
-    "title": "제18장.",
+    "n": "제18장–제29장",
+    "title": "제18장–제29장",
     "ready": true
    },
    {
-    "n": "제30장.",
-    "title": "제30장.",
+    "n": "제30장–제49장",
+    "title": "제30장–제49장",
     "ready": true
    },
    {
-    "n": "제50장.",
-    "title": "제50장.",
+    "n": "제50장–다음 작품 제21장",
+    "title": "제50장–다음 작품 제21장",
     "ready": true
    },
    {
@@ -53492,8 +53492,8 @@
     "ready": true
    },
    {
-    "n": "제5장.",
-    "title": "제5장.",
+    "n": "제5장",
+    "title": "제5장",
     "ready": true
    },
    {
@@ -53502,8 +53502,8 @@
     "ready": true
    },
    {
-    "n": "제8장",
-    "title": "제8장",
+    "n": "제8장–제10장",
+    "title": "제8장–제10장",
     "ready": true
    },
    {
@@ -53517,18 +53517,18 @@
     "ready": true
    },
    {
-    "n": "제13장.",
-    "title": "제13장.",
+    "n": "제13장–다음 작품 제10장",
+    "title": "제13장–다음 작품 제10장",
     "ready": true
    },
    {
-    "n": "제11장.",
-    "title": "제11장.",
+    "n": "제11장–제16장",
+    "title": "제11장–제16장",
     "ready": true
    },
    {
-    "n": "제17장.",
-    "title": "제17장.",
+    "n": "제17장–제22장",
+    "title": "제17장–제22장",
     "ready": true
    },
    {
@@ -53537,13 +53537,13 @@
     "ready": true
    },
    {
-    "n": "제2권.",
-    "title": "제2권.",
+    "n": "제1장–제7장",
+    "title": "제1장–제7장",
     "ready": true
    },
    {
-    "n": "제8장.",
-    "title": "제8장.",
+    "n": "제8장–제20장",
+    "title": "제8장–제20장",
     "ready": true
    },
    {
@@ -53552,13 +53552,13 @@
     "ready": true
    },
    {
-    "n": "제8장.",
-    "title": "제8장.",
+    "n": "제8장–다음 작품 제2장",
+    "title": "제8장–다음 작품 제2장",
     "ready": true
    },
    {
-    "n": "제3장.",
-    "title": "제3장.",
+    "n": "제3장–제9장",
+    "title": "제3장–제9장",
     "ready": true
    },
    {
@@ -53567,13 +53567,13 @@
     "ready": true
    },
    {
-    "n": "제11장.",
-    "title": "제11장.",
+    "n": "제11장–다음 작품 제4장",
+    "title": "제11장–다음 작품 제4장",
     "ready": true
    },
    {
-    "n": "제5장.",
-    "title": "제5장.",
+    "n": "제5장–제7장",
+    "title": "제5장–제7장",
     "ready": true
    },
    {
@@ -53592,8 +53592,8 @@
     "ready": true
    },
    {
-    "n": "제11장.",
-    "title": "제11장.",
+    "n": "제11장–다음 작품 제5장",
+    "title": "제11장–다음 작품 제5장",
     "ready": true
    },
    {
@@ -53602,8 +53602,8 @@
     "ready": true
    },
    {
-    "n": "제8장.",
-    "title": "제8장.",
+    "n": "제8장–제12장",
+    "title": "제8장–제12장",
     "ready": true
    },
    {
@@ -53617,8 +53617,8 @@
     "ready": true
    },
    {
-    "n": "제16장.",
-    "title": "제16장.",
+    "n": "제16장–다음 작품 제11장",
+    "title": "제16장–다음 작품 제11장",
     "ready": true
    },
    {
@@ -53627,8 +53627,8 @@
     "ready": true
    },
    {
-    "n": "제4장.",
-    "title": "제4장.",
+    "n": "제4장–제14장",
+    "title": "제4장–제14장",
     "ready": true
    },
    {
@@ -53678,28 +53678,28 @@
     "ready": true
    },
    {
-    "n": "제1장.",
-    "title": "제1장.",
+    "n": "제1장–제26장",
+    "title": "제1장–제26장",
     "ready": true
    },
    {
-    "n": "제27장.",
-    "title": "제27장.",
+    "n": "제27장–다음 작품 제13장",
+    "title": "제27장–다음 작품 제13장",
     "ready": true
    },
    {
-    "n": "제14장.",
-    "title": "제14장.",
+    "n": "제14장–제18장",
+    "title": "제14장–제18장",
     "ready": true
    },
    {
-    "n": "제19장.",
-    "title": "제19장.",
+    "n": "제19장–다음 작품 제13장",
+    "title": "제19장–다음 작품 제13장",
     "ready": true
    },
    {
-    "n": "제14장.",
-    "title": "제14장.",
+    "n": "제14장–제51장",
+    "title": "제14장–제51장",
     "ready": true
    },
    {
@@ -53723,63 +53723,63 @@
     "ready": true
    },
    {
-    "n": "제3장.",
-    "title": "제3장.",
+    "n": "제3장–제17장",
+    "title": "제3장–제17장",
     "ready": true
    },
    {
-    "n": "제18장.",
-    "title": "제18장.",
+    "n": "제18장–다음 작품 제10장",
+    "title": "제18장–다음 작품 제10장",
     "ready": true
    },
    {
-    "n": "제11장.",
-    "title": "제11장.",
+    "n": "제11장–다음 작품 제10장",
+    "title": "제11장–다음 작품 제10장",
     "ready": true
    },
    {
-    "n": "제11장.",
-    "title": "제11장.",
+    "n": "제11장–다음 작품 제9장",
+    "title": "제11장–다음 작품 제9장",
     "ready": true
    },
    {
-    "n": "제10장.",
-    "title": "제10장.",
+    "n": "제10장–제22장",
+    "title": "제10장–제22장",
     "ready": true
    },
    {
-    "n": "제23장.",
-    "title": "제23장.",
+    "n": "제23장–제24장",
+    "title": "제23장–제24장",
     "ready": true
    },
    {
-    "n": "제25장.",
-    "title": "제25장.",
+    "n": "제25장–다음 작품 제15장",
+    "title": "제25장–다음 작품 제15장",
     "ready": true
    },
    {
-    "n": "제16장.",
-    "title": "제16장.",
+    "n": "제16장–다음 작품 제11장",
+    "title": "제16장–다음 작품 제11장",
     "ready": true
    },
    {
-    "n": "제12장",
-    "title": "제12장",
+    "n": "제12장–제25장",
+    "title": "제12장–제25장",
     "ready": true
    },
    {
-    "n": "제26장.",
-    "title": "제26장.",
+    "n": "제26장–다음 작품 제2장",
+    "title": "제26장–다음 작품 제2장",
     "ready": true
    },
    {
-    "n": "제3장.",
-    "title": "제3장.",
+    "n": "제3장–제16장",
+    "title": "제3장–제16장",
     "ready": true
    },
    {
-    "n": "제17장.",
-    "title": "제17장.",
+    "n": "제17장–제31장",
+    "title": "제17장–제31장",
     "ready": true
    }
   ],
@@ -53869,7 +53869,7 @@
     "ready": true
    },
    {
-    "n": "제2권",
+    "n": "제1장–제5장",
     "title": "인딕션 X. (서기 591-2년.)",
     "ready": true
    },
@@ -53879,38 +53879,38 @@
     "ready": true
    },
    {
-    "n": "제7장.",
-    "title": "제7장.",
+    "n": "제7장–제9장",
+    "title": "제7장–제9장",
     "ready": true
    },
    {
-    "n": "제10장.",
-    "title": "제10장.",
+    "n": "제10장–다음 작품 제8장",
+    "title": "제10장–다음 작품 제8장",
     "ready": true
    },
    {
-    "n": "제9장.",
-    "title": "제9장.",
+    "n": "제9장–제11장",
+    "title": "제9장–제11장",
     "ready": true
    },
    {
-    "n": "제12장.",
-    "title": "제12장.",
+    "n": "제12장–제19장",
+    "title": "제12장–제19장",
     "ready": true
    },
    {
-    "n": "제20장.",
-    "title": "제20장.",
+    "n": "제20장–제24장",
+    "title": "제20장–제24장",
     "ready": true
    },
    {
-    "n": "제25장.",
-    "title": "제25장.",
+    "n": "제25장–제27장",
+    "title": "제25장–제27장",
     "ready": true
    },
    {
-    "n": "제28장.",
-    "title": "제28장.",
+    "n": "제28장–제40장",
+    "title": "제28장–제40장",
     "ready": true
    },
    {
@@ -84747,7 +84747,7 @@
     "ready": true
    },
    {
-    "n": "제476장",
+    "n": "제1장–제2장",
     "title": "그리스도인 지침서.",
     "ready": true
    },
@@ -84772,7 +84772,7 @@
     "ready": true
    },
    {
-    "n": "제481장",
+    "n": "제3장",
     "title": "제3장.",
     "ready": true
    },
@@ -85212,7 +85212,7 @@
     "ready": true
    },
    {
-    "n": "제569장",
+    "n": "제30장",
     "title": "그리스도인의 지침서.",
     "ready": true
    },
@@ -94558,7 +94558,7 @@
     "ready": true
    },
    {
-    "n": "제13장",
+    "n": "제1장–제7장",
     "title": "제2부.",
     "ready": true
    },
@@ -94578,7 +94578,7 @@
     "ready": true
    },
    {
-    "n": "제17장",
+    "n": "제2장–제25장",
     "title": "자기 부인에 관한 논문.",
     "ready": true
    },
@@ -102626,7 +102626,7 @@
     "ready": true
    },
    {
-    "n": "제26장",
+    "n": "제14장–제16장",
     "title": "참된 구원하는 지식.",
     "ready": true
    },

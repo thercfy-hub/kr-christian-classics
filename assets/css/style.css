@@ -375,3 +375,13 @@ body.dark-reader .site-banner{background:#4a3d1a;color:#f3ead8}
 .book-list a:hover{color:var(--gold)}
 .prep-mark{color:var(--gold);font-style:normal;font-size:.85rem}
 .simple-detail{grid-template-columns:1fr}
+
+/* 성경 구절 단계형 선택 */
+.step-crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 14px}
+.step-crumb{font:inherit;font-size:.95rem;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface,#fff);color:inherit;cursor:pointer;min-height:40px}
+.step-crumb.current{font-weight:700;border-color:var(--accent,#9a7b2d)}
+.step-sep{color:var(--ink-faint)}
+.step-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px;margin:0 0 18px}
+.step-grid.nums{grid-template-columns:repeat(auto-fill,minmax(52px,1fr))}
+.step-btn{font:inherit;padding:12px 8px;min-height:48px;border:1px solid var(--line);border-radius:10px;background:var(--surface,#fff);color:inherit;cursor:pointer}
+.step-btn:hover,.step-crumb:hover{border-color:var(--accent,#9a7b2d)}
