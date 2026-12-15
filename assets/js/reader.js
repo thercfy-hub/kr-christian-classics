@@ -6,6 +6,10 @@
   var params = new URLSearchParams(location.search);
   var bookSlug = params.get("book") || "city-of-god";
   var chKey = params.get("ch") || "preface";
+  /* 도서 상세 목차는 장 key를 모르므로 순서 번호(chi)로 들어온다.
+     본문을 불러온 뒤 chapters[chi].key로 바꿔 준다. */
+  var chIndexParam = params.get("chi");
+  var wantChapterScroll = !!(params.get("ch") || chIndexParam);
   var store = window.localStorage;
 
   var fs = parseFloat(store.getItem("krcc-fs") || "1.06");
@@ -82,6 +86,13 @@
     return '<p class="body" id="' + p.id + '">' + body + '</p>';
   }
 
+  /* 목차 표시: n과 제목이 같거나 제목이 n으로 시작하면 한 번만 보여준다 */
+  function tocLabel(n, title) {
+    n = (n || "").trim(); title = (title || "").trim();
+    if (!title || title === n) return n;
+    if (!n || title.indexOf(n) === 0) return title;
+    return n + ". " + title;
+  }
   function renderChapter() {
     if (!data) return;
     var chs = data.chapters;
@@ -91,23 +102,30 @@
     document.title = data.bookTitle + " " + current.n + " — KR Christian Classics";
     var md = document.querySelector('meta[name="description"]');
     if (md) md.setAttribute("content", (data.bookTitleKo || data.bookTitle) + " " + (data.volumeLabel || "") + " " + current.n + " " + current.title + " — 영어 원문 발췌 읽기. 한국 기독교 고전 도서관.");
-    $("#chapterTitle").textContent = current.n + ". " + current.title;
+    $("#chapterTitle").textContent = tocLabel(current.n, current.title);
     $("#chapterTitleKo").textContent = current.titleKo;
     $("#positionLabel").textContent = (data.volumeLabel ? data.volumeLabel + " · " : "") + (idx + 1) + " / " + chs.length + (data.excerptNote ? " (" + data.excerptNote + ")" : "");
     var body = $("#chapterBody");
     body.innerHTML = current.paragraphs.map(paraHTML).join("");
-    /* TOC */
+    /* TOC — 클릭하면 새로고침 없이 해당 장으로 이동한다(data-ch). */
     var toc = $("#tocList");
     toc.innerHTML = chs.map(function (c) {
       var cur = c.key === current.key;
-      return '<li><a href="reader.html?book=' + bookSlug + '&ch=' + c.key + '"' + (cur ? ' aria-current="true"' : '') + '>' + c.n + '. ' + esc(c.title) + '</a></li>';
+      return '<li><a href="reader.html?book=' + bookSlug + '&ch=' + c.key + '" data-ch="' + c.key + '"' + (cur ? ' aria-current="true"' : '') + '>' + esc(tocLabel(c.n, c.title)) + '</a></li>';
     }).join("") + (data.nextNote ? '<li><a class="disabled" href="#" onclick="return false" aria-disabled="true">' + esc(data.nextNote) + '</a></li>' : "");
+    /* 현재 장이 목차 안에서 보이도록 목차 상자만 스크롤(페이지 스크롤 금지) */
+    var curLink = toc.querySelector('a[aria-current="true"]');
+    var sidebar = $("#tocSidebar");
+    if (curLink && sidebar && sidebar.scrollHeight > sidebar.clientHeight) {
+      var top = curLink.offsetTop - sidebar.clientHeight / 2;
+      sidebar.scrollTop = Math.max(0, top);
+    }
     /* Prev / next */
     var prev = $("#prevCh"), next = $("#nextCh");
-    if (idx > 0) { prev.href = "reader.html?book=" + bookSlug + "&ch=" + chs[idx - 1].key; prev.classList.remove("disabled"); prev.removeAttribute("aria-disabled"); prev.textContent = "← 이전: " + chs[idx - 1].n; }
-    else { prev.removeAttribute("href"); prev.classList.add("disabled"); prev.setAttribute("aria-disabled", "true"); prev.textContent = "← 이전 장 없음"; }
-    if (idx < chs.length - 1) { next.href = "reader.html?book=" + bookSlug + "&ch=" + chs[idx + 1].key; next.classList.remove("disabled"); next.removeAttribute("aria-disabled"); next.textContent = "다음: " + chs[idx + 1].n + " →"; }
-    else { next.removeAttribute("href"); next.classList.add("disabled"); next.setAttribute("aria-disabled", "true"); next.textContent = data.nextNote ? "다음 장 없음 (" + data.nextNote + ") →" : "다음 장 없음 →"; }
+    if (idx > 0) { prev.href = "reader.html?book=" + bookSlug + "&ch=" + chs[idx - 1].key; prev.dataset.ch = chs[idx - 1].key; prev.classList.remove("disabled"); prev.removeAttribute("aria-disabled"); prev.textContent = "← 이전: " + chs[idx - 1].n; }
+    else { prev.removeAttribute("href"); delete prev.dataset.ch; prev.classList.add("disabled"); prev.setAttribute("aria-disabled", "true"); prev.textContent = "← 이전 장 없음"; }
+    if (idx < chs.length - 1) { next.href = "reader.html?book=" + bookSlug + "&ch=" + chs[idx + 1].key; next.dataset.ch = chs[idx + 1].key; next.classList.remove("disabled"); next.removeAttribute("aria-disabled"); next.textContent = "다음: " + chs[idx + 1].n + " →"; }
+    else { next.removeAttribute("href"); delete next.dataset.ch; next.classList.add("disabled"); next.setAttribute("aria-disabled", "true"); next.textContent = data.nextNote ? "다음 장 없음 (" + data.nextNote + ") →" : "다음 장 없음 →"; }
     /* Footnotes list at chapter end (no-JS anchor fallback target) */
     var fl = $("#footnotesList");
     if (current.footnotes.length) {
@@ -124,6 +142,41 @@
     if (location.hash) { var t = $(location.hash); if (t) t.scrollIntoView(); }
     bindFootnoteRefs();
   }
+  /* 목차·이전/다음 클릭: 새로고침 없이 장을 바꾸고 장 제목으로 스크롤.
+     분할 파일의 장도 loadExtra가 전부 불러온 뒤라 이미 메모리에 있다. */
+  function scrollToChapterTitle() {
+    var t = $("#chapterTitle");
+    /* html의 smooth 스크롤과 겹치면 중간에 멈추므로 즉시 이동 */
+    if (t) t.scrollIntoView({ block: "start", behavior: "instant" });
+  }
+  function gotoChapter(key, push) {
+    if (!data || !key) return;
+    chKey = key;
+    renderChapter();
+    if (push !== false && window.history && history.pushState) {
+      history.pushState({ ch: key }, "", "reader.html?book=" + bookSlug + "&ch=" + key);
+    }
+    /* 모바일에서는 목차를 닫아 본문이 바로 보이게 */
+    if (window.innerWidth <= 900) {
+      var s = $("#tocSidebar"), t = $("#tocToggle");
+      if (s) s.style.display = "none";
+      if (t) t.setAttribute("aria-expanded", "false");
+    }
+    scrollToChapterTitle();
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a[data-ch]") : null;
+    if (!a || !data) return;
+    e.preventDefault();
+    gotoChapter(a.dataset.ch, true);
+  });
+  window.addEventListener("popstate", function () {
+    var p = new URLSearchParams(location.search);
+    var k = p.get("ch");
+    if (!data) return;
+    if (k) gotoChapter(k, false);
+    else if (data.chapters.length) gotoChapter(data.chapters[0].key, false);
+  });
   function lastRefPara(n) {
     var p = null;
     current.paragraphs.forEach(function (para) { if ((para.en || "").indexOf("{{fn:" + n + "}}") !== -1 || (para.ko && para.ko.indexOf("{{fn:" + n + "}}") !== -1)) p = para.id; });
@@ -260,13 +313,23 @@
           if (byId[id] && !byId[id].en) { byId[id].en = res.paragraphs[id]; merged++; }
         });
       });
-      if (merged > 0) renderChapter();
+      if (merged > 0) {
+        /* 영어 병합으로 다시 그려도 읽던 위치가 어긋나지 않게 복원 */
+        var y = window.scrollY;
+        renderChapter();
+        window.scrollTo(0, y);
+      }
     }).catch(function () { /* 영어 불러오기 실패 시 한국어만 표시 */ });
   }
   window.KRCC.getJSON(chapterFile).then(function (d) {
     data = d;
     loadExtra(d, function () {
+      if (chIndexParam !== null) {
+        var ci = parseInt(chIndexParam, 10);
+        if (!isNaN(ci) && d.chapters[ci]) chKey = d.chapters[ci].key;
+      }
       renderChapter();
+      if (wantChapterScroll && !location.hash) scrollToChapterTitle();
       if (bookSlug !== "city-of-god") {
         Promise.all([window.KRCC.getJSON("data/books.json"), window.KRCC.getJSON("data/authors.json")]).then(function (res) {
           var book = null, author = null;
@@ -279,6 +342,8 @@
             renderChapter();
           }
           fillHeader(book, author);
+          /* 머리말이 바뀌며 높이가 달라질 수 있어, 목차에서 들어온 경우 다시 맞춤 */
+          if (wantChapterScroll && !location.hash) scrollToChapterTitle();
           loadExternalEnglish(book);
         }).catch(function () {});
       }
