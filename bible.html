@@ -96,13 +96,26 @@ try{var c=JSON.parse(localStorage.getItem("krcc-settings-cache-v1")||"null");if(
    state.verse=null;renderVerses();
   });});
  }
- function verseMax(){
+ function loadCitations(cb){
+  var fn=fileName(state.book.bookEn);
+  if(citCache[fn]){cb(citCache[fn][String(state.chapter.n)]||[]);return;}
+  KRCC.getJSON("data/citations/"+fn).then(function(data){
+   citCache[fn]=data||{};cb(citCache[fn][String(state.chapter.n)]||[]);
+  }).catch(function(){citCache[fn]={};cb([]);});
+ }
+ function verseMax(citations){
   var mx=0;
-  (state.chapter.items||[]).forEach(function(it){(it.verses||[]).forEach(function(v){if(v[1]>mx&&v[1]<999)mx=v[1];});});
+  (state.chapter.items||[]).concat(citations||[]).forEach(function(it){
+   (it.verses||[]).forEach(function(v){if(v[1]>mx&&v[1]<999)mx=v[1];});
+  });
   return mx;
  }
  function renderVerses(){
-  var mx=verseMax();
+  el.innerHTML=crumb()+'<p class="muted">불러오는 중…</p>';bindCrumbs();
+  loadCitations(function(citations){renderVerseButtons(citations);});
+ }
+ function renderVerseButtons(citations){
+  var mx=verseMax(citations);
   var btns='';
   for(var v=1;v<=mx;v++) btns+='<button type="button" class="step-btn" data-v="'+v+'">'+v+'</button>';
   el.innerHTML=crumb()+'<h3>'+esc(state.book.bookKo)+' '+state.chapter.n+'장 절 선택</h3>'
@@ -153,11 +166,7 @@ try{var c=JSON.parse(localStorage.getItem("krcc-settings-cache-v1")||"null");if(
    el.innerHTML=html;bindCrumbs();
   }
   if(!v){show([]);return;}
-  var fn=fileName(state.book.bookEn);
-  if(citCache[fn]){show(citCache[fn][String(state.chapter.n)]||[]);return;}
-  KRCC.getJSON("data/citations/"+fn).then(function(data){
-   citCache[fn]=data||{};show(citCache[fn][String(state.chapter.n)]||[]);
-  }).catch(function(){show([]);});
+  loadCitations(show);
  }
  KRCC.getJSON("data/bible-index.json").then(function(data){
   if(!data||!data.books){el.innerHTML='<div class="empty">색인을 불러올 수 없습니다.</div>';return;}
