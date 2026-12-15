@@ -113,9 +113,10 @@
     body.innerHTML = current.paragraphs.map(paraHTML).join("");
     /* TOC — 클릭하면 새로고침 없이 해당 장으로 이동한다(data-ch). */
     var toc = $("#tocList");
-    toc.innerHTML = chs.map(function (c) {
+    toc.innerHTML = chs.map(function (c, i) {
       var cur = c.key === current.key;
-      return '<li><a href="reader.html?book=' + bookSlug + '&ch=' + c.key + '" data-ch="' + c.key + '"' + (cur ? ' aria-current="true"' : '') + '>' + esc(tocLabel(c.n, c.title, true)) + '</a></li>';
+      /* 목차 순번은 표시 단계에서 붙인다(데이터 라벨에는 넣지 않음). */
+      return '<li><a href="reader.html?book=' + bookSlug + '&ch=' + c.key + '" data-ch="' + c.key + '"' + (cur ? ' aria-current="true"' : '') + '>' + (i + 1) + '. ' + esc(tocLabel(c.n, c.title, true)) + '</a></li>';
     }).join("") + (data.nextNote ? '<li><a class="disabled" href="#" onclick="return false" aria-disabled="true">' + esc(data.nextNote) + '</a></li>' : "");
     /* 현재 장이 목차 안에서 보이도록 목차 상자만 스크롤(페이지 스크롤 금지) */
     var curLink = toc.querySelector('a[aria-current="true"]');

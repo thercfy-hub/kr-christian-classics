@@ -37,8 +37,7 @@ try{var c=JSON.parse(localStorage.getItem("krcc-settings-cache-v1")||"null");if(
 <div><h3 id="footerTitle">KR Christian Classics</h3><p id="footerText">한국 기독교 고전 도서관 — 시대를 넘어 이어지는 신앙의 지혜.<br>
 기독교 고전 문헌의 보존, 번역, 검색, 열람 및 연구를 지원합니다.</p></div>
 <div><h3>도서관</h3><ul><li><a href="books.html">저자별 도서</a></li><li><a href="bible.html">성경 구절</a></li><li><a href="search.html">검색</a></li></ul></div>
-<div><h3>안내</h3><ul><li><a href="privacy.html">개인정보처리방침</a></li>
-<li><a href="copyright.html">저작권 및 이용 안내</a></li><li><a href="contact.html">문의</a></li></ul></div>
+<div><h3>안내</h3><ul><li><a href="copyright.html">저작권 및 이용 안내</a></li><li>문의: <a href="mailto:thercfy@gmail.com">thercfy@gmail.com</a></li></ul></div>
 </div><p class="copy"><span id="footerCopyText">© 2026 KR Christian Classics. 본 사이트의 원문은 퍼블릭 도메인 자료를 사용합니다.</span> 자세한 내용은 <a href="copyright.html">저작권 및 이용 안내</a>를 참조하세요.</p></div></footer>
 <script src="assets/js/site-settings.js"></script>
 <script src="assets/js/app.js"></script>
@@ -60,9 +59,10 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
  var tocLabel=function(n,title){n=(n||"").trim();title=(title||"").trim();
    var s; if(!title||title===n)s=n; else if(!n||title.indexOf(n)===0)s=title; else s=n+' — '+title;
    return s.length>60?s.slice(0,59).trim()+'…':s;};
- var toc=b.toc.map(function(t,i){return t.ready&&b.status==="reading"
-   ? '<li><a href="reader.html?book='+b.slug+'&chi='+i+'">'+tocLabel(t.n,t.title)+'</a></li>'
-   : '<li>'+tocLabel(t.n,t.title)+(t.ready?'':' <em class="prep-mark">준비 중</em>')+'</li>';}).join("");
+ /* 목차 순번은 표시 단계에서 붙인다(데이터 라벨에는 넣지 않음). */
+ var toc=b.toc.map(function(t,i){var num=(i+1)+'. ';return t.ready&&b.status==="reading"
+   ? '<li><a href="reader.html?book='+b.slug+'&chi='+i+'">'+num+tocLabel(t.n,t.title)+'</a></li>'
+   : '<li>'+num+tocLabel(t.n,t.title)+(t.ready?'':' <em class="prep-mark">준비 중</em>')+'</li>';}).join("");
  var tags='';
  var refs=b.refs.length?b.refs.map(function(x){return '<a class="tag" href="bible.html?ref='+encodeURIComponent(x)+'">'+x+'</a>';}).join(""):'<span class="muted">등록된 본문에 성경 구절 참조가 아직 없습니다.</span>';
  el.innerHTML='<div class="book-detail simple-detail"><div>'+
