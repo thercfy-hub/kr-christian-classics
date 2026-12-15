@@ -58,7 +58,8 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
  var readBtn=b.status==="reading"?'<p><a class="btn" href="reader.html?book='+b.slug+'&ch=preface">서문부터 읽기 →</a></p>':'<div class="notice"><strong>원문 열람 준비 중 / 번역 준비 중</strong><br>이 도서는 원문과 한국어 번역이 모두 준비 중입니다. 본문이 등록되는 대로 이곳에서 읽을 수 있습니다.</div>';
  var statusText=KRCC.statusLabel(b)+(KRCC.readRange(b)?" · "+KRCC.readRange(b):"");
  var tocLabel=function(n,title){n=(n||"").trim();title=(title||"").trim();
-   if(!title||title===n)return n; if(!n||title.indexOf(n)===0)return title; return n+' — '+title;};
+   var s; if(!title||title===n)s=n; else if(!n||title.indexOf(n)===0)s=title; else s=n+' — '+title;
+   return s.length>60?s.slice(0,59).trim()+'…':s;};
  var toc=b.toc.map(function(t,i){return t.ready&&b.status==="reading"
    ? '<li><a href="reader.html?book='+b.slug+'&chi='+i+'">'+tocLabel(t.n,t.title)+'</a></li>'
    : '<li>'+tocLabel(t.n,t.title)+(t.ready?'':' <em class="prep-mark">준비 중</em>')+'</li>';}).join("");

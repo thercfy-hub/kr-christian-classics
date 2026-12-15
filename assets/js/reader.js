@@ -86,12 +86,16 @@
     return '<p class="body" id="' + p.id + '">' + body + '</p>';
   }
 
-  /* 목차 표시: n과 제목이 같거나 제목이 n으로 시작하면 한 번만 보여준다 */
-  function tocLabel(n, title) {
+  /* 목차 표시: n과 제목이 같거나 제목이 n으로 시작하면 한 번만 보여준다.
+     목차 목록에서는 60자로 줄이고, 장 제목(heading)에서는 전체를 보여준다. */
+  function tocLabel(n, title, cap) {
     n = (n || "").trim(); title = (title || "").trim();
-    if (!title || title === n) return n;
-    if (!n || title.indexOf(n) === 0) return title;
-    return n + ". " + title;
+    var s;
+    if (!title || title === n) s = n;
+    else if (!n || title.indexOf(n) === 0) s = title;
+    else s = n + " — " + title;
+    if (cap && s.length > 60) s = s.slice(0, 59).trim() + "…";
+    return s;
   }
   function renderChapter() {
     if (!data) return;
@@ -111,7 +115,7 @@
     var toc = $("#tocList");
     toc.innerHTML = chs.map(function (c) {
       var cur = c.key === current.key;
-      return '<li><a href="reader.html?book=' + bookSlug + '&ch=' + c.key + '" data-ch="' + c.key + '"' + (cur ? ' aria-current="true"' : '') + '>' + esc(tocLabel(c.n, c.title)) + '</a></li>';
+      return '<li><a href="reader.html?book=' + bookSlug + '&ch=' + c.key + '" data-ch="' + c.key + '"' + (cur ? ' aria-current="true"' : '') + '>' + esc(tocLabel(c.n, c.title, true)) + '</a></li>';
     }).join("") + (data.nextNote ? '<li><a class="disabled" href="#" onclick="return false" aria-disabled="true">' + esc(data.nextNote) + '</a></li>' : "");
     /* 현재 장이 목차 안에서 보이도록 목차 상자만 스크롤(페이지 스크롤 금지) */
     var curLink = toc.querySelector('a[aria-current="true"]');

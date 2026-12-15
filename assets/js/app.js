@@ -50,22 +50,14 @@
     if (s === "partial") return '<span class="badge ready">일부 열람 가능</span>';
     return '<span class="badge prep">준비 중</span>';
   }
-  /* 읽을 수 있는 범위: 전권이면 "전권 · N장", 발췌면 "서문–제3장 발췌" */
+  /* 읽을 수 있는 범위: 목차 라벨을 이어붙이지 않고 간단히만 표시한다.
+     (예전에는 첫/마지막 목차 라벨을 이어붙여 복합 라벨이 그대로 노출됐다) */
   function readRange(b) {
     if (!b || b.status !== "reading") return "";
     var toc = b.toc || [];
     if (!toc.length) return "";
-    /* n은 이미 한글 표지(서문·제1장·표제·색인). 본문 장만 골라 범위를 만든다. */
-    function contentChapters(list) {
-      return list.filter(function (c) { return c.n === "서문" || String(c.n).indexOf("제") === 0; });
-    }
     var ready = toc.filter(function (t) { return t.ready; });
-    var full = ready.length === toc.length;
-    var content = contentChapters(full ? toc : ready);
-    if (!content.length) return full ? "전권" : "발췌";
-    var first = content[0].n, last = content[content.length - 1].n;
-    if (full) return first === last ? first + " 전권" : first + "–" + last + " 전권";
-    return first === last ? first + " 발췌" : first + "–" + last + " 발췌";
+    return ready.length === toc.length ? "전권" : "발췌";
   }
   window.KRCC = { $, $$, getJSON, statusOf: statusOf, statusLabel: statusLabel, statusBadge: statusBadge, readRange: readRange };
 
