@@ -242,7 +242,7 @@
       });
     }
     var heading = tocEntry
-      ? ((tocEntry.g ? tocEntry.g + " " : "") + tocLabel(tocEntry.n, tocEntry.title))
+      ? (((tocEntry.g || tocEntry.g2) ? (tocEntry.g || tocEntry.g2) + " " : "") + tocLabel(tocEntry.n, tocEntry.title))
       : chapterLabel(current);
     document.title = data.bookTitle + " " + shortLabel(heading) + " — KR Christian Classics";
     var md = document.querySelector('meta[name="description"]');
@@ -296,20 +296,26 @@
       if (num) return { num: num, label: num + "." + (t.title ? " " + shortTitle(t.title) : "") };
       return { num: null, label: tocLabel(stripGroup(t), t.title, true) };
     }
+    /* 그룹 정규화: g 없이 g2(권)만 있는 책은 g2를 그룹으로 올리고,
+       g와 g2가 같은 이름이면 하위 헤더를 만들지 않는다(이중 헤더 방지). */
+    function effGroup(t) {
+      return { g: t.g || t.g2 || null,
+               g2: (t.g && t.g2 && t.g !== t.g2) ? t.g2 : null };
+    }
     var tocItems = null;
     if (bookToc && bookToc.length) {
       tocItems = bookToc.map(function (t) {
         var target = chs[t.chi];
         if (!target) return null;
-        var il = itemLabel(t);
-        return { g: t.g || null, g2: t.g2 || null, key: target.key, pid: t.pid || null,
+        var il = itemLabel(t), eg = effGroup(t);
+        return { g: eg.g, g2: eg.g2, key: target.key, pid: t.pid || null,
                  cur: t === tocEntry, num: il.num, label: il.label };
       }).filter(Boolean);
     } else if (bookTocAll && bookTocAll.length === chs.length) {
       tocItems = bookTocAll.map(function (t, i) {
         if (t.empty) return null;
-        var il = itemLabel(t);
-        return { g: t.g || null, g2: t.g2 || null, key: chs[i].key, pid: t.pid || null,
+        var il = itemLabel(t), eg = effGroup(t);
+        return { g: eg.g, g2: eg.g2, key: chs[i].key, pid: t.pid || null,
                  cur: i === idx, num: il.num, label: il.label };
       }).filter(Boolean);
     } else {

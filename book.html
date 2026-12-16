@@ -91,7 +91,11 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
    return null;};
  var tocRaw=b.toc.map(function(t,i){if(t.empty)return null;
    return {t:t,i:i,num:itemNum(t)};}).filter(Boolean);
- var hasGroups=tocRaw.some(function(x){return x.t.g;});
+ /* 그룹 정규화: g 없이 g2(권)만 있는 책은 g2를 그룹으로 올리고,
+    g와 g2가 같은 이름이면 하위 헤더를 만들지 않는다(이중 헤더 방지). */
+ var effGroup=function(t){return {g:t.g||t.g2||null,
+   g2:(t.g&&t.g2&&t.g!==t.g2)?t.g2:null};};
+ var hasGroups=tocRaw.some(function(x){return x.t.g||x.t.g2;});
  /* 항목마다 숫자 뒤에 점을 찍는다. 장 번호가 있는 항목은 "5. 제목",
     번호 없는 항목(머리말·번역자 서문 등)은 전체 순번으로 "1. 머리말".
     그룹 헤더 자체에는 번호를 붙이지 않는다. */
@@ -104,7 +108,8 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
    var html=t.ready&&b.status==="reading"
    ? '<li><a href="reader.html?book='+b.slug+'&chi='+chi+hash+'">'+label+'</a></li>'
    : '<li>'+label+(t.ready?'':' <em class="prep-mark">준비 중</em>')+'</li>';
-   return {g:t.g||null,g2:t.g2||null,html:html};});
+   var eg=effGroup(t);
+   return {g:eg.g,g2:eg.g2,html:html};});
  var toc="";
  if(!hasGroups){
    toc=tocItems.map(function(x){return x.html;}).join("");

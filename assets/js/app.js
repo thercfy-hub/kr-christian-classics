@@ -71,6 +71,11 @@
     "기도의 학교": ["school of prayer"], "school of prayer": ["기도의 학교"]
   };
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+  /* 저자별 도서 페이지에서 제이미슨·포셋·브라운은 한 그룹으로 묶여 있어
+     개별 id 앵커가 없다. 검색 결과 링크도 합본 그룹 앵커로 보낸다. */
+  function authorAnchor(id) {
+    return ["jamieson", "fausset", "brown"].indexOf(id) !== -1 ? "jamieson-fausset-brown" : id;
+  }
   function norm(s) { return String(s || "").toLowerCase(); }
   function stripBookQuotes(s) {
     /* 저자 소개문의 『...』 책 제목을 검색 색인에서 뺀다. 소개문에만 언급된
@@ -138,7 +143,7 @@
         });
         authors.forEach(function (a) {
           if (matchVariant(a.name + " " + a.nameKo, vars)) {
-            items.push({ label: a.name + " (" + a.nameKo + ")", link: "books.html#" + a.id, score: 1 });
+            items.push({ label: a.name + " (" + a.nameKo + ")", link: "books.html#" + authorAnchor(a.id), score: 1 });
           }
         });
         items.sort(function (x, y) { return y.score - x.score || x.label.localeCompare(y.label, "ko"); });
@@ -327,7 +332,9 @@
         shard.w.forEach(function (w, i) {
           if (w.indexOf(token) === 0) {
             total += shard.c[i];
-            ordinals = ordinals.concat(decodePostings(shard.p[i]));
+            /* concat 반복은 배열 복사가 누적돼 1음절 흔한 단어에서 수십 초 멈춘다 */
+            var postings = decodePostings(shard.p[i]);
+            for (var j = 0; j < postings.length; j++) ordinals.push(postings[j]);
           }
         });
         ordinals = Array.from(new Set(ordinals)).sort(function (a, b) { return a - b; });
@@ -377,7 +384,7 @@
           if (!matchVariant(hay, vars)) return;
           var reason = matchVariant(a.name + " " + a.nameKo, vars) ? "저자 일치" : "소개글 일치";
           results.push({ kind: "저자", title: a.name + " (" + a.nameKo + ", " + a.years + ")", sortKey: a.nameKo || a.name,
-            sub: a.desc, text: "", link: "books.html#" + a.id,
+            sub: a.desc, text: "", link: "books.html#" + authorAnchor(a.id),
             score: reason === "저자 일치" ? 80 : 40, reason: reason, terms: vars });
         });
         allResults = results;
