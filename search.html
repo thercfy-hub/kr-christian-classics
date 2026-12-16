@@ -28,22 +28,22 @@ try{var c=JSON.parse(localStorage.getItem("krcc-settings-cache-v1")||"null");if(
 <a class="brand" href="index.html"><strong id="brandTitle">KR Christian Classics</strong><span id="brandSubtitle">한국 기독교 고전 도서관</span></a>
 <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="메뉴 열기">☰</button>
 <nav class="main-nav" id="mainNav" aria-label="주요 메뉴">
-<a href="index.html">홈</a><a href="books.html">저자별 도서</a><a href="bible.html">성경 구절</a><a href="search.html">검색</a>
+<a href="index.html">홈</a><a href="books.html">저자별 도서</a><a href="topics.html">분류</a><a href="bible.html">성경 구절</a><a href="search.html">검색</a>
 </nav>
 </div></header>
 <div id="siteBanner" class="site-banner" hidden></div>
 <main id="main"><div class="wrap"><section class="block"><div class="section-head"><h2>검색</h2></div>
-<p class="notice info">책 제목, 저자 이름, 본문 단어로 검색할 수 있습니다.</p>
+<p class="notice info">책 제목, 저자 이름, 본문 단어로 검색하고, 저자·주제·성경책·종류·시대로 좁힐 수 있습니다.</p>
 <form class="search-box" data-search role="search"><input id="searchInput" type="search" name="q" placeholder="책 제목, 저자 이름, 본문 단어를 입력하세요" aria-label="검색어"><button class="btn secondary" type="submit">검색</button></form>
 <p class="small">인기 검색어: <span class="chips" id="popularSearches"><a class="chip" href="search.html?q=%EC%98%A4%EC%9B%AC">오웬</a><a class="chip" href="search.html?q=%EA%B8%B0%EB%8F%84">기도</a><a class="chip" href="search.html?q=%EC%8B%A0%EA%B5%AD%EB%A1%A0">신국론</a><a class="chip" href="search.html?q=%ED%95%98%EB%82%98%EB%8B%98%EC%9D%98%20%EC%A3%BC%EA%B6%8C">하나님의 주권</a><a class="chip" href="search.html?q=%EB%A7%A8%ED%84%B4">맨턴</a></span></p>
 <p class="small muted">검색 예시: “기도” “오웬” “신국론”처럼 책 제목·저자·본문 단어로 검색해 보세요.</p>
-<div class="filters"><label>정렬 <select id="searchSort"><option value="rel">관련성순</option><option value="title">제목순</option></select></label></div>
+<div class="filters"><label>저자 <select id="filterAuthor"><option value="">저자 전체</option></select></label><label>주제 <select id="filterTopic"><option value="">주제 전체</option></select></label><label>성경책 <select id="filterBible"><option value="">성경책 전체</option></select></label><label>종류 <select id="filterGenre"><option value="">종류 전체</option></select></label><label>시대 <select id="filterEra"><option value="">시대 전체</option></select></label><label>정렬 <select id="searchSort"><option value="rel">관련성순</option><option value="title">제목순</option></select></label></div><p class="small muted">검색어 없이 필터만 골라도 책 목록을 볼 수 있습니다. <a href="topics.html">분류</a> 페이지에서 주제·성경책·시대별로도 들어갈 수 있습니다.</p>
 <p class="muted" id="searchMeta"></p><div id="searchResults"></div>
 <noscript><div class="empty"><p>검색은 자바스크립트가 켜져 있을 때 동작합니다.</p><p class="small">자바스크립트 없이 둘러보려면 <a href="books.html">저자별 도서</a> 페이지를 이용하세요.</p></div></noscript></section></div></main>
 <footer class="site-footer"><div class="wrap"><div class="cols">
 <div><h3 id="footerTitle">KR Christian Classics</h3><p id="footerText">한국 기독교 고전 도서관 — 시대를 넘어 이어지는 신앙의 지혜.<br>
 기독교 고전 문헌의 보존, 번역, 검색, 열람 및 연구를 지원합니다.</p></div>
-<div><h3>도서관</h3><ul><li><a href="books.html">저자별 도서</a></li><li><a href="bible.html">성경 구절</a></li><li><a href="search.html">검색</a></li></ul></div>
+<div><h3>도서관</h3><ul><li><a href="books.html">저자별 도서</a></li><li><a href="topics.html">분류</a></li><li><a href="bible.html">성경 구절</a></li><li><a href="search.html">검색</a></li></ul></div>
 <div><h3>안내</h3><ul><li><a href="copyright.html">저작권 및 이용 안내</a></li><li>문의: <a href="mailto:thercfy@gmail.com">thercfy@gmail.com</a></li></ul></div>
 </div><p class="copy"><span id="footerCopyText">© 2026 KR Christian Classics. 본 사이트의 원문은 퍼블릭 도메인 자료를 사용합니다.</span> 자세한 내용은 <a href="copyright.html">저작권 및 이용 안내</a>를 참조하세요.</p></div></footer>
 <script src="assets/js/site-settings.js"></script>

@@ -54,6 +54,11 @@
    "visible": true
   },
   {
+   "label": "분류",
+   "url": "topics.html",
+   "visible": true
+  },
+  {
    "label": "성경 구절",
    "url": "bible.html",
    "visible": true
