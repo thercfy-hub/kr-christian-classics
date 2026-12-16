@@ -15,7 +15,11 @@
   (크리소스톰 강해처럼 성경책 강해인 책은 kind가 commentary라 주석으로 남는다.)
 - topics: 기존 16개에 교회역사·교부신학·조직신학을 더하고, 기본값으로 붙은
   신론/기도와 경건 중 명백히 어긋나는 것만 아래 표로 고친다.
-  성경책 강해(bibleBooks가 있는 책)는 주제에 성경론을 포함시킨다.
+  성경론은 성경 자체·해석을 다룬 책에만 남긴다(아래 KEEP_BIBLE_DOCTRINE).
+  주석·강해에 기본값으로 붙어 있던 성경론은 제거한다 — 그대로 두면 주제별
+  성경론이 379권(전체의 59%)이 되어 분류 구실을 못 한다(2026-12-16 감사).
+  그 결과 주석 중 332권은 주제가 비지만, 성경책·종류 분류로 찾을 수 있고
+  도서 상세에서는 관련 주제 대신 대상 성경책이 표시된다.
 """
 import json
 import re
@@ -90,6 +94,24 @@ TOPIC_ADD = {
     "flavel-life-of-john-flavel": ["교회역사"],
     "life-of-john-flavel": ["교회역사"],
 }
+# 성경론 주제를 유지할 책: 성경 자체·번역·해석·주석사를 다룬 책만
+KEEP_BIBLE_DOCTRINE = {
+    "divine-inspiration-of-the-bible", "why-four-gospels",
+    "augustine-on-christian-doctrine-in-four-books-de-doctrina",
+    "luther-open-letter-on-translating",
+    "luther-preface-to-the-letter-of-st-paul-to-the-romans",
+    "berkhof-introduction-to-the-new-testament",
+    "schaff-a-dictionary-of-the-bible", "institutes",
+    "spurgeon-commenting-and-commentaries", "jfb-introduction",
+}
+# bible-index에 연결이 빠져 있어 제목·목차로 확인해 수동으로 더하는 대상 성경책
+# (크리소스톰 제13권은 제목에 빌립보·골로새·데살로니가·디도·빌레몬 강해가 명시됨.
+#  반스 신약 주석 목차의 "요한일서" 표기를 색인이 못 잡음)
+MANUAL_BIBLE_ADD = {
+    "schaff-npnf1-13-saint-chrysostom-homilies-on-galatians": [
+        "빌립보서", "골로새서", "데살로니가전서", "데살로니가후서", "디도서", "빌레몬서"],
+    "barnes-new-testament-notes": ["요한1서"],
+}
 SYSTEMATIC_PREFIX = (
     "hodge-systematic-theology", "berkhof-systematic-theology",
     "berkhof-summary-of-christian-doctrine", "boyce-abstract-of-systematic-theology",
@@ -121,7 +143,8 @@ def main():
 
     for b in books:
         slug = b["slug"]
-        b["bibleBooks"] = [x for x in order if x in slug_bible.get(slug, ())]
+        bible_set = set(slug_bible.get(slug, ())) | set(MANUAL_BIBLE_ADD.get(slug, ()))
+        b["bibleBooks"] = [x for x in order if x in bible_set]
         b["era"] = ("fathers" if slug.startswith(FATHERS_PREFIX)
                     else ERA_BY_AUTHOR[b["authorId"]])
         if b["kind"] == "commentary":
@@ -146,8 +169,8 @@ def main():
             t.append("교회역사")
         if slug.startswith(SYSTEMATIC_PREFIX) and "조직신학" not in t:
             t.append("조직신학")
-        if b["bibleBooks"] and "성경론" not in t:
-            t.append("성경론")
+        if slug not in KEEP_BIBLE_DOCTRINE:
+            t = [x for x in t if x != "성경론"]
         # 중복 제거(순서 유지), 빈 값 제거
         seen, dedup = set(), []
         for x in t:
@@ -159,7 +182,8 @@ def main():
     # 검증
     assert len(books) == 642, len(books)
     for b in books:
-        assert b["topics"], b["slug"]
+        # 주제가 비는 책(주석 332권)은 성경책·종류 분류로 찾는다
+        assert b["topics"] or b["bibleBooks"], b["slug"]
         assert all(x in valid_topics for x in b["topics"]), (b["slug"], b["topics"])
         assert b["era"] in {"fathers", "reformation", "puritan", "revival", "modern"}
         assert b["genre"] in {"commentary", "sermon", "theology"}

@@ -465,6 +465,7 @@ body.dark-reader .snippet-main mark,body.dark-reader .search-result mark{backgro
 .classify-list a:hover{color:var(--gold-text)}
 .filters label{display:flex;align-items:center;gap:6px}
 .filters select{max-width:100%}
+.filters .filter-reset{min-height:44px;align-self:center}
 @media (max-width:560px){
   .classify-list{grid-template-columns:repeat(auto-fill,minmax(128px,1fr))}
   .filters label{flex:1 1 44%}

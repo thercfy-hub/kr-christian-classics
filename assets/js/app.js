@@ -320,6 +320,17 @@
         if (q) { if (bodyState) renderBodyResults(); else searchBody(); }
       });
     });
+    var resetBtn = $("#filterReset");
+    if (resetBtn) resetBtn.addEventListener("click", function () {
+      Object.keys(filters).forEach(function (k) {
+        filters[k] = "";
+        if (filterSels[k]) filterSels[k].value = "";
+      });
+      syncUrl();
+      computeResults();
+      renderResults();
+      if (q) { if (bodyState) renderBodyResults(); else searchBody(); }
+    });
     /* 검색 페이지 안에서는 새로고침 없이 필터를 유지한 채 다시 검색한다.
        전역 제출 핸들러(검색 페이지로 이동)보다 먼저 잡기 위해 캡처 단계에서 처리. */
     document.addEventListener("submit", function (e) {
@@ -539,8 +550,10 @@
     .then(function (res) {
       booksData = res[0]; authorsData = res[1];
       authorsData.forEach(function (a) { authorById[a.id] = a; });
+      /* 표시 이름(한국어) 기준 가나다순 — 영어 이름순으로 정렬하면 한국어
+         라벨 순서가 뒤죽박죽으로 보인다 */
       var authorItems = authorsData.slice()
-        .sort(function (a, b) { return a.name.localeCompare(b.name, "en"); })
+        .sort(function (a, b) { return a.nameKo.localeCompare(b.nameKo, "ko"); })
         .map(function (a) { return [a.id, a.nameKo + " (" + a.name + ")"]; });
       fillOptions(filterSels.author, authorItems, "저자 전체", filters.author);
       fillOptions(filterSels.topic, res[2].map(function (t) { return [t.name, t.name]; }),
@@ -549,10 +562,11 @@
         "성경책 전체", filters.bible);
       fillOptions(filterSels.genre, GENRES, "종류 전체", filters.genre);
       fillOptions(filterSels.era, ERAS, "시대 전체", filters.era);
-      /* URL에 있던 잘못된 필터 값은 비운다 */
+      /* URL에 있던 잘못된 필터 값은 비우고 주소에서도 지운다 */
       Object.keys(filterSels).forEach(function (k) {
         if (filterSels[k]) filters[k] = filterSels[k].value;
       });
+      syncUrl();
       computeResults();
       renderResults();
       if (q) searchBody();

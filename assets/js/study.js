@@ -270,7 +270,12 @@
   }
   function bookTitle() {
     var h1 = document.getElementById("bookH1");
-    return h1 ? cleanText(h1.textContent, 80) : bookSlug;
+    if (!h1) return bookSlug;
+    /* H1은 "영어 제목 <span>한국어 제목</span>" 구조다. 기록에는 한국어 제목만
+       남긴다(홈 이어 읽기에 영어 제목까지 길게 나오지 않도록). */
+    var ko = h1.querySelector("span");
+    var koText = ko ? cleanText(ko.textContent, 80) : "";
+    return koText || cleanText(h1.textContent, 80);
   }
   function chLabel() {
     var t = document.getElementById("chapterTitle");
