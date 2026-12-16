@@ -103,6 +103,7 @@ dl.facts dd{margin:0;min-width:0;overflow-wrap:anywhere}
 
 /* ---------- Reader ---------- */
 .reader-layout{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+.reader-layout>*{min-width:0}
 .toc-sidebar{position:sticky;top:84px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:16px;max-height:calc(100vh - 110px);overflow:auto}
 .toc-sidebar h2{font-size:1.05rem}
 .toc-sidebar ol{list-style:none;padding:0;margin:0}
@@ -116,11 +117,11 @@ dl.facts dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .reader-toolbar .spacer{flex:1}
 .tool-btn{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:.4em .8em;font-size:.92rem}
 .tool-btn[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
-.reader{max-width:var(--read-w);margin:0 auto;padding:28px 0 60px}
+.reader{max-width:min(var(--read-w),100%);margin:0 auto;padding:28px 0 60px}
 .reader h1{font-size:1.7rem;text-align:center}
-.reader .byline{text-align:center;color:var(--ink-soft);margin-bottom:2em}
+.reader .byline{text-align:center;color:var(--ink-soft);margin-bottom:2em;overflow-wrap:anywhere}
 .reader .chapter-title{font-family:var(--serif);font-size:1.4rem;color:var(--navy);border-bottom:1px solid var(--line);padding-bottom:.4em;margin:1.5em 0 1.2em;scroll-margin-top:124px}
-.reader p.body{font-size:var(--fs);line-height:var(--lh);text-align:justify;font-family:var(--serif)}
+.reader p.body{font-size:var(--fs);line-height:var(--lh);text-align:justify;font-family:var(--serif);overflow-wrap:anywhere}
 .reader p.body:target{background:#fdf3d0}
 .para-ko{border-left:3px solid var(--gold);background:#fbf7ec;padding:12px 16px;border-radius:0 6px 6px 0}
 .parallel{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}

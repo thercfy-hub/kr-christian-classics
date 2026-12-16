@@ -9,8 +9,8 @@
   {
    "key": "1",
    "n": "표제",
-   "title": "Title Page",
-   "titleKo": "표제지",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0001",
@@ -26,7 +26,7 @@
    "key": "2",
    "n": "제1장",
    "title": "I. CARNAL CHRISTIANS.",
-   "titleKo": "I. 육신에 속한 그리스도인들",
+   "titleKo": "육신에 속한 그리스도인들",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0002",
@@ -203,7 +203,7 @@
    "key": "3",
    "n": "제2장",
    "title": "II. THE SELF LIFE.",
-   "titleKo": "II. 자아의 삶",
+   "titleKo": "자아의 삶",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0026",
@@ -324,7 +324,7 @@
    "key": "4",
    "n": "제3장",
    "title": "III. WAITING ON GOD",
-   "titleKo": "III. 하나님을 기다림",
+   "titleKo": "하나님을 기다림",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0042",
@@ -417,7 +417,7 @@
    "key": "5",
    "n": "제4장",
    "title": "IV. ENTRANCE INTO REST.",
-   "titleKo": "IV. 안식에 들어감",
+   "titleKo": "안식에 들어감",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0054",
@@ -524,7 +524,7 @@
    "key": "6",
    "n": "제5장",
    "title": "V. THE KINGDOM FIRST.",
-   "titleKo": "V. 먼저 하나님의 나라를",
+   "titleKo": "먼저 하나님의 나라를",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0068",
@@ -582,7 +582,7 @@
    "key": "7",
    "n": "제6장",
    "title": "VI. CHRIST OUR LIFE.",
-   "titleKo": "VI. 우리의 생명이신 그리스도",
+   "titleKo": "우리의 생명이신 그리스도",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0075",
@@ -675,7 +675,7 @@
    "key": "8",
    "n": "제7장",
    "title": "VII. CHRIST'S HUMILITY OUR SALVATION.",
-   "titleKo": "VII. 우리의 구원이신 그리스도의 겸손",
+   "titleKo": "우리의 구원이신 그리스도의 겸손",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0087",
@@ -761,7 +761,7 @@
    "key": "9",
    "n": "제8장",
    "title": "VIII. THE COMPLETE SURRENDER.",
-   "titleKo": "VIII. 완전한 헌신",
+   "titleKo": "완전한 헌신",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0098",
@@ -903,7 +903,7 @@
    "key": "10",
    "n": "제9장",
    "title": "IX. DEAD WITH CHRIST.",
-   "titleKo": "IX. 그리스도와 함께 죽음",
+   "titleKo": "그리스도와 함께 죽음",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0117",
@@ -1017,7 +1017,7 @@
    "key": "11",
    "n": "제10장",
    "title": "X. JOY IN THE HOLY GHOST.",
-   "titleKo": "X. 성령 안에서의 기쁨",
+   "titleKo": "성령 안에서의 기쁨",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0132",
@@ -1103,7 +1103,7 @@
    "key": "12",
    "n": "제11장",
    "title": "XI. TRIUMPH OF FAITH.",
-   "titleKo": "XI. 믿음의 승리",
+   "titleKo": "믿음의 승리",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0143",
@@ -1175,7 +1175,7 @@
    "key": "13",
    "n": "제12장",
    "title": "XII. THE SOURCE OF POWER IN PRAYER.",
-   "titleKo": "XII. 기도 능력의 근원",
+   "titleKo": "기도 능력의 근원",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0152",
@@ -1254,7 +1254,7 @@
    "key": "14",
    "n": "제13장",
    "title": "XIII. THAT GOD MAY BE ALL IN ALL.",
-   "titleKo": "XIII. 하나님이 모든 것 안에서 모든 것이 되시도록",
+   "titleKo": "하나님이 모든 것 안에서 모든 것이 되시도록",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0162",
@@ -1346,8 +1346,8 @@
   {
    "key": "15",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-indwelling-p0174",

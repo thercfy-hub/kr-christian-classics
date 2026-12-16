@@ -8,9 +8,9 @@
  "chapters": [
   {
    "key": "1",
-   "n": "제1장",
+   "n": "마태복음 1장",
    "title": "Matthew 1",
-   "titleKo": "마태복음 1장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-matthew-p0001",
@@ -185,9 +185,9 @@
   },
   {
    "key": "2",
-   "n": "제2장",
+   "n": "마태복음 2장",
    "title": "Matthew 2",
-   "titleKo": "마태복음 2장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-matthew-p0025",
@@ -348,9 +348,9 @@
   },
   {
    "key": "3",
-   "n": "제3장",
+   "n": "마태복음 3장",
    "title": "Matthew 3",
-   "titleKo": "마태복음 3장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-matthew-p0047",
@@ -511,9 +511,9 @@
   },
   {
    "key": "4",
-   "n": "제4장",
+   "n": "마태복음 4장",
    "title": "Matthew 4",
-   "titleKo": "마태복음 4장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-matthew-p0069",
@@ -688,9 +688,9 @@
   },
   {
    "key": "5",
-   "n": "제5장",
+   "n": "마태복음 5장",
    "title": "Matthew 5",
-   "titleKo": "마태복음 5장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-matthew-p0093",
@@ -1005,9 +1005,9 @@
   },
   {
    "key": "6",
-   "n": "제6장",
+   "n": "마태복음 6장",
    "title": "Matthew 6",
-   "titleKo": "마태복음 6장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-matthew-p0137",
@@ -1287,9 +1287,9 @@
   },
   {
    "key": "7",
-   "n": "제7장",
+   "n": "마태복음 7장",
    "title": "Matthew 7",
-   "titleKo": "마태복음 7장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-matthew-p0176",
@@ -1513,9 +1513,9 @@
   },
   {
    "key": "8",
-   "n": "제8장",
+   "n": "마태복음 8장",
    "title": "Matthew 8",
-   "titleKo": "마태복음 8장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-matthew-p0207",
@@ -1704,9 +1704,9 @@
   },
   {
    "key": "9",
-   "n": "제9장",
+   "n": "마태복음 9장",
    "title": "Matthew 9",
-   "titleKo": "마태복음 9장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-matthew-p0233",
@@ -2382,9 +2382,9 @@
   },
   {
    "key": "12",
-   "n": "제12장",
+   "n": "마태복음 12장",
    "title": "Matthew 12",
-   "titleKo": "마태복음 12장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-matthew-p0326",
@@ -2741,9 +2741,9 @@
   },
   {
    "key": "13",
-   "n": "제13장",
+   "n": "마태복음 13장",
    "title": "Matthew 13",
-   "titleKo": "마태복음 13장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-matthew-p0376",
@@ -7861,8 +7861,8 @@
   {
    "key": "28",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-matthew-p1088",

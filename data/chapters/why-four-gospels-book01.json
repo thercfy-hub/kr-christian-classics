@@ -9,8 +9,8 @@
   {
    "key": "1",
    "n": "머리말",
-   "title": "Front Matter",
-   "titleKo": "머리말",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "pink-gospels-p0001",
@@ -26,7 +26,7 @@
    "key": "2",
    "n": "표제",
    "title": "Title",
-   "titleKo": "표제",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "pink-gospels-p0002",
@@ -49,7 +49,7 @@
    "key": "3",
    "n": "서문",
    "title": "Foreword",
-   "titleKo": "서문",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "pink-gospels-p0004",
@@ -85,8 +85,8 @@
   {
    "key": "4",
    "n": "서론",
-   "title": "Introduction",
-   "titleKo": "서론",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "pink-gospels-p0008",
@@ -2073,8 +2073,8 @@
   {
    "key": "10",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "pink-gospels-p0283",

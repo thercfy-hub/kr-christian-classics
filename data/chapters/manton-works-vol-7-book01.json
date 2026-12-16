@@ -9,8 +9,8 @@
   {
    "key": "1",
    "n": "표제",
-   "title": "Title Page.",
-   "titleKo": "표제지.",
+   "title": "표제지",
+   "titleKo": "표제지",
    "paragraphs": [
     {
      "id": "manton-manton07-p0001",
@@ -82,7 +82,7 @@
    "key": "2",
    "n": "제1장",
    "title": "Prefatory Material.",
-   "titleKo": "예비 자료.",
+   "titleKo": "예비 자료",
    "paragraphs": [
     {
      "id": "manton-manton07-p0010",
@@ -98,7 +98,7 @@
    "key": "3",
    "n": "제2장",
    "title": "Several Sermons upon the CXIX. Psalm.",
-   "titleKo": "시편 119편에 대한 여러 편의 설교.",
+   "titleKo": "시편 119편에 대한 여러 편의 설교",
    "paragraphs": [
     {
      "id": "manton-manton07-p0011",
@@ -16373,8 +16373,8 @@
   {
    "key": "4",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "manton-manton07-p2329",

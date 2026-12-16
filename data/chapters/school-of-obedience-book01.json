@@ -9,8 +9,8 @@
   {
    "key": "1",
    "n": "표제",
-   "title": "Title Page",
-   "titleKo": "표제지",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-obedience-p0001",
@@ -109,8 +109,8 @@
   {
    "key": "2",
    "n": "서문",
-   "title": "Preface",
-   "titleKo": "서문",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-obedience-p0014",
@@ -189,7 +189,7 @@
    "key": "3",
    "n": "제1장",
    "title": "I. Obedience: Its place in Holy Scripture",
-   "titleKo": "I. 순종: 성경에서의 그 위치",
+   "titleKo": "순종: 성경에서의 그 위치",
    "paragraphs": [
     {
      "id": "murray-obedience-p0024",
@@ -590,7 +590,7 @@
    "key": "4",
    "n": "제2장",
    "title": "II. The obedience of Christ",
-   "titleKo": "II. 그리스도의 순종",
+   "titleKo": "그리스도의 순종",
    "paragraphs": [
     {
      "id": "murray-obedience-p0080",
@@ -928,7 +928,7 @@
    "key": "5",
    "n": "제3장",
    "title": "III. The secret of true obedience",
-   "titleKo": "III. 참된 순종의 비밀",
+   "titleKo": "참된 순종의 비밀",
    "paragraphs": [
     {
      "id": "murray-obedience-p0127",
@@ -1273,7 +1273,7 @@
    "key": "6",
    "n": "제4장",
    "title": "IV. The morning watch in the life of obedience",
-   "titleKo": "IV. 순종의 삶에서의 아침 경건 시간",
+   "titleKo": "순종의 삶에서의 아침 경건 시간",
    "paragraphs": [
     {
      "id": "murray-obedience-p0175",
@@ -1609,7 +1609,7 @@
    "key": "7",
    "n": "제5장",
    "title": "V. The entrance to the life of full obedience",
-   "titleKo": "V. 온전한 순종의 삶으로 들어감",
+   "titleKo": "온전한 순종의 삶으로 들어감",
    "paragraphs": [
     {
      "id": "murray-obedience-p0221",
@@ -2029,7 +2029,7 @@
    "key": "8",
    "n": "제6장",
    "title": "VI. The obedience of faith",
-   "titleKo": "VI. 믿음의 순종",
+   "titleKo": "믿음의 순종",
    "paragraphs": [
     {
      "id": "murray-obedience-p0279",
@@ -2358,7 +2358,7 @@
    "key": "9",
    "n": "제7장",
    "title": "VII. The school of obedience",
-   "titleKo": "VII. 순종의 학교",
+   "titleKo": "순종의 학교",
    "paragraphs": [
     {
      "id": "murray-obedience-p0324",
@@ -2673,7 +2673,7 @@
    "key": "10",
    "n": "제8장",
    "title": "VIII. Obedience to the last command",
-   "titleKo": "VIII. 마지막 명령에 대한 순종",
+   "titleKo": "마지막 명령에 대한 순종",
    "paragraphs": [
     {
      "id": "murray-obedience-p0367",
@@ -2991,8 +2991,8 @@
   {
    "key": "12",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-obedience-p0410",

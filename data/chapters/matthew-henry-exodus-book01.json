@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "서론",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-preface-p001",
@@ -24,9 +24,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
-      "title": "출애굽기 1장",
-      "titleKo": "출애굽기 1장",
+      "n": "출애굽기 1장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-01-p001",
@@ -130,9 +130,9 @@
     },
     {
       "key": "ch02",
-      "n": "제2장",
-      "title": "출애굽기 2장",
-      "titleKo": "출애굽기 2장",
+      "n": "출애굽기 2장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-02-p001",
@@ -331,9 +331,9 @@
     },
     {
       "key": "ch03",
-      "n": "제3장",
-      "title": "출애굽기 3장",
-      "titleKo": "출애굽기 3장",
+      "n": "출애굽기 3장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-03-p001",
@@ -544,9 +544,9 @@
     },
     {
       "key": "ch04",
-      "n": "제4장",
-      "title": "출애굽기 4장",
-      "titleKo": "출애굽기 4장",
+      "n": "출애굽기 4장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-04-p001",
@@ -778,9 +778,9 @@
     },
     {
       "key": "ch05",
-      "n": "제5장",
-      "title": "출애굽기 5장",
-      "titleKo": "출애굽기 5장",
+      "n": "출애굽기 5장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-05-p001",
@@ -914,9 +914,9 @@
     },
     {
       "key": "ch06",
-      "n": "제6장",
-      "title": "출애굽기 6장",
-      "titleKo": "출애굽기 6장",
+      "n": "출애굽기 6장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-06-p001",
@@ -1041,9 +1041,9 @@
     },
     {
       "key": "ch07",
-      "n": "제7장",
-      "title": "출애굽기 7장",
-      "titleKo": "출애굽기 7장",
+      "n": "출애굽기 7장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-07-p001",
@@ -1147,9 +1147,9 @@
     },
     {
       "key": "ch08",
-      "n": "제8장",
-      "title": "출애굽기 8장",
-      "titleKo": "출애굽기 8장",
+      "n": "출애굽기 8장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-08-p001",
@@ -1323,9 +1323,9 @@
     },
     {
       "key": "ch09",
-      "n": "제9장",
-      "title": "출애굽기 9장",
-      "titleKo": "출애굽기 9장",
+      "n": "출애굽기 9장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-09-p001",
@@ -1473,9 +1473,9 @@
     },
     {
       "key": "ch10",
-      "n": "제10장",
-      "title": "출애굽기 10장",
-      "titleKo": "출애굽기 10장",
+      "n": "출애굽기 10장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-10-p001",
@@ -1600,9 +1600,9 @@
     },
     {
       "key": "ch11",
-      "n": "제11장",
-      "title": "출애굽기 11장",
-      "titleKo": "출애굽기 11장",
+      "n": "출애굽기 11장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-11-p001",
@@ -1655,9 +1655,9 @@
     },
     {
       "key": "ch12",
-      "n": "제12장",
-      "title": "출애굽기 12장",
-      "titleKo": "출애굽기 12장",
+      "n": "출애굽기 12장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-12-p001",
@@ -1870,9 +1870,9 @@
     },
     {
       "key": "ch13",
-      "n": "제13장",
-      "title": "출애굽기 13장",
-      "titleKo": "출애굽기 13장",
+      "n": "출애굽기 13장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-13-p001",
@@ -1990,9 +1990,9 @@
     },
     {
       "key": "ch14",
-      "n": "제14장",
-      "title": "출애굽기 14장",
-      "titleKo": "출애굽기 14장",
+      "n": "출애굽기 14장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-14-p001",
@@ -2189,9 +2189,9 @@
     },
     {
       "key": "ch15",
-      "n": "제15장",
-      "title": "출애굽기 15장",
-      "titleKo": "출애굽기 15장",
+      "n": "출애굽기 15장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-15-p001",
@@ -2321,9 +2321,9 @@
     },
     {
       "key": "ch16",
-      "n": "제16장",
-      "title": "출애굽기 16장",
-      "titleKo": "출애굽기 16장",
+      "n": "출애굽기 16장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-16-p001",
@@ -2450,9 +2450,9 @@
     },
     {
       "key": "ch17",
-      "n": "제17장",
-      "title": "출애굽기 17장",
-      "titleKo": "출애굽기 17장",
+      "n": "출애굽기 17장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-17-p001",
@@ -2568,9 +2568,9 @@
     },
     {
       "key": "ch18",
-      "n": "제18장",
-      "title": "출애굽기 18장",
-      "titleKo": "출애굽기 18장",
+      "n": "출애굽기 18장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-18-p001",
@@ -2723,9 +2723,9 @@
     },
     {
       "key": "ch19",
-      "n": "제19장",
-      "title": "출애굽기 19장",
-      "titleKo": "출애굽기 19장",
+      "n": "출애굽기 19장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-19-p001",
@@ -2871,9 +2871,9 @@
     },
     {
       "key": "ch20",
-      "n": "제20장",
-      "title": "출애굽기 20장",
-      "titleKo": "출애굽기 20장",
+      "n": "출애굽기 20장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-20-p001",
@@ -3147,9 +3147,9 @@
     },
     {
       "key": "ch21",
-      "n": "제21장",
-      "title": "출애굽기 21장",
-      "titleKo": "출애굽기 21장",
+      "n": "출애굽기 21장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-21-p001",
@@ -3302,9 +3302,9 @@
     },
     {
       "key": "ch22",
-      "n": "제22장",
-      "title": "출애굽기 22장",
-      "titleKo": "출애굽기 22장",
+      "n": "출애굽기 22장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-22-p001",
@@ -3480,9 +3480,9 @@
     },
     {
       "key": "ch23",
-      "n": "제23장",
-      "title": "출애굽기 23장",
-      "titleKo": "출애굽기 23장",
+      "n": "출애굽기 23장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-23-p001",
@@ -3614,9 +3614,9 @@
     },
     {
       "key": "ch24",
-      "n": "제24장",
-      "title": "출애굽기 24장",
-      "titleKo": "출애굽기 24장",
+      "n": "출애굽기 24장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-24-p001",
@@ -3748,9 +3748,9 @@
     },
     {
       "key": "ch25",
-      "n": "제25장",
-      "title": "출애굽기 25장",
-      "titleKo": "출애굽기 25장",
+      "n": "출애굽기 25장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-25-p001",
@@ -3926,9 +3926,9 @@
     },
     {
       "key": "ch26",
-      "n": "제26장",
-      "title": "출애굽기 26장",
-      "titleKo": "출애굽기 26장",
+      "n": "출애굽기 26장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-26-p001",
@@ -4013,9 +4013,9 @@
     },
     {
       "key": "ch27",
-      "n": "제27장",
-      "title": "출애굽기 27장",
-      "titleKo": "출애굽기 27장",
+      "n": "출애굽기 27장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-27-p001",
@@ -4084,9 +4084,9 @@
     },
     {
       "key": "ch28",
-      "n": "제28장",
-      "title": "출애굽기 28장",
-      "titleKo": "출애굽기 28장",
+      "n": "출애굽기 28장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-28-p001",
@@ -4208,9 +4208,9 @@
     },
     {
       "key": "ch29",
-      "n": "제29장",
-      "title": "출애굽기 29장",
-      "titleKo": "출애굽기 29장",
+      "n": "출애굽기 29장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-29-p001",
@@ -4375,9 +4375,9 @@
     },
     {
       "key": "ch30",
-      "n": "제30장",
-      "title": "출애굽기 30장",
-      "titleKo": "출애굽기 30장",
+      "n": "출애굽기 30장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-30-p001",
@@ -4462,9 +4462,9 @@
     },
     {
       "key": "ch31",
-      "n": "제31장",
-      "title": "출애굽기 31장",
-      "titleKo": "출애굽기 31장",
+      "n": "출애굽기 31장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-31-p001",
@@ -4559,9 +4559,9 @@
     },
     {
       "key": "ch32",
-      "n": "제32장",
-      "title": "출애굽기 32장",
-      "titleKo": "출애굽기 32장",
+      "n": "출애굽기 32장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-32-p001",
@@ -4851,9 +4851,9 @@
     },
     {
       "key": "ch33",
-      "n": "제33장",
-      "title": "출애굽기 33장",
-      "titleKo": "출애굽기 33장",
+      "n": "출애굽기 33장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-33-p001",
@@ -4999,9 +4999,9 @@
     },
     {
       "key": "ch34",
-      "n": "제34장",
-      "title": "출애굽기 34장",
-      "titleKo": "출애굽기 34장",
+      "n": "출애굽기 34장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-34-p001",
@@ -5249,9 +5249,9 @@
     },
     {
       "key": "ch35",
-      "n": "제35장",
-      "title": "출애굽기 35장",
-      "titleKo": "출애굽기 35장",
+      "n": "출애굽기 35장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-35-p001",
@@ -5369,9 +5369,9 @@
     },
     {
       "key": "ch36",
-      "n": "제36장",
-      "title": "출애굽기 36장",
-      "titleKo": "출애굽기 36장",
+      "n": "출애굽기 36장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-36-p001",
@@ -5456,9 +5456,9 @@
     },
     {
       "key": "ch37",
-      "n": "제37장",
-      "title": "출애굽기 37장",
-      "titleKo": "출애굽기 37장",
+      "n": "출애굽기 37장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-37-p001",
@@ -5527,9 +5527,9 @@
     },
     {
       "key": "ch38",
-      "n": "제38장",
-      "title": "출애굽기 38장",
-      "titleKo": "출애굽기 38장",
+      "n": "출애굽기 38장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-38-p001",
@@ -5626,9 +5626,9 @@
     },
     {
       "key": "ch39",
-      "n": "제39장",
-      "title": "출애굽기 39장",
-      "titleKo": "출애굽기 39장",
+      "n": "출애굽기 39장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-39-p001",
@@ -5702,9 +5702,9 @@
     },
     {
       "key": "ch40",
-      "n": "제40장",
-      "title": "출애굽기 40장",
-      "titleKo": "출애굽기 40장",
+      "n": "출애굽기 40장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "exodus-chapter-40-p001",

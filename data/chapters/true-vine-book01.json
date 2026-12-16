@@ -9,8 +9,8 @@
   {
    "key": "1",
    "n": "표제",
-   "title": "Title Page",
-   "titleKo": "표제지",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-true_vine-p0001",
@@ -116,8 +116,8 @@
   {
    "key": "2",
    "n": "서문",
-   "title": "Preface",
-   "titleKo": "서문",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-true_vine-p0015",
@@ -1888,8 +1888,8 @@
   {
    "key": "34",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-true_vine-p0227",

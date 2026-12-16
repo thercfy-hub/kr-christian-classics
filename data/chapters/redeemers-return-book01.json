@@ -9,8 +9,8 @@
   {
    "key": "1",
    "n": "머리말",
-   "title": "Front Matter",
-   "titleKo": "머리말",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "pink-return-p0001",
@@ -25,8 +25,8 @@
   {
    "key": "2",
    "n": "표제",
-   "title": "Title Page",
-   "titleKo": "표제지",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "pink-return-p0002",
@@ -63,7 +63,7 @@
    "key": "3",
    "n": "서문",
    "title": "Foreword",
-   "titleKo": "서문",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "pink-return-p0006",
@@ -99,8 +99,8 @@
   {
    "key": "4",
    "n": "서론",
-   "title": "Introduction",
-   "titleKo": "서론",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "pink-return-p0010",
@@ -4412,8 +4412,8 @@
   {
    "key": "17",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "pink-return-p0599",

@@ -9,8 +9,8 @@
   {
    "key": "1",
    "n": "표제",
-   "title": "Title Page",
-   "titleKo": "표제지",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-covenants-p0001",
@@ -53,8 +53,8 @@
   {
    "key": "2",
    "n": "서론",
-   "title": "Introduction",
-   "titleKo": "서문",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-covenants-p0006",
@@ -2310,8 +2310,8 @@
   {
    "key": "4",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-covenants-p0320",

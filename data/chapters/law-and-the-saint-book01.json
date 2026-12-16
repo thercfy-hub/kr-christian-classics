@@ -9,8 +9,8 @@
   {
    "key": "1",
    "n": "머리말",
-   "title": "Front Matter",
-   "titleKo": "머리말",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "pink-law-p0001",
@@ -25,8 +25,8 @@
   {
    "key": "2",
    "n": "서론",
-   "title": "Introduction",
-   "titleKo": "서론",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "pink-law-p0002",
@@ -706,8 +706,8 @@
   {
    "key": "5",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "pink-law-p0091",

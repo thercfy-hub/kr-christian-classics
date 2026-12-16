@@ -9,8 +9,8 @@
   {
    "key": "1",
    "n": "표제",
-   "title": "Title Page",
-   "titleKo": "표제지",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-deeper-p0001",
@@ -68,7 +68,7 @@
    "key": "2",
    "n": "제1장",
    "title": "I. Daily Fellowship with God",
-   "titleKo": "I. 하나님과의 날마다의 교제",
+   "titleKo": "하나님과의 날마다의 교제",
    "paragraphs": [
     {
      "id": "murray-deeper-p0008",
@@ -161,7 +161,7 @@
    "key": "3",
    "n": "제2장",
    "title": "II. Privilege and Experience",
-   "titleKo": "II. 특권과 체험",
+   "titleKo": "특권과 체험",
    "paragraphs": [
     {
      "id": "murray-deeper-p0020",
@@ -352,7 +352,7 @@
    "key": "4",
    "n": "제3장",
    "title": "III. Carnal or Spiritual?",
-   "titleKo": "III. 육신에 속한 자인가, 신령한 자인가?",
+   "titleKo": "육신에 속한 자인가, 신령한 자인가?",
    "paragraphs": [
     {
      "id": "murray-deeper-p0046",
@@ -473,7 +473,7 @@
    "key": "5",
    "n": "제4장",
    "title": "IV. Out of and Into",
-   "titleKo": "IV. 빠져나옴과 들어감",
+   "titleKo": "빠져나옴과 들어감",
    "paragraphs": [
     {
      "id": "murray-deeper-p0062",
@@ -643,7 +643,7 @@
    "key": "6",
    "n": "제5장",
    "title": "V. The Blessing Secured",
-   "titleKo": "V. 확보된 축복",
+   "titleKo": "확보된 축복",
    "paragraphs": [
     {
      "id": "murray-deeper-p0085",
@@ -792,7 +792,7 @@
    "key": "7",
    "n": "제6장",
    "title": "VI. The Presence of Christ",
-   "titleKo": "VI. 그리스도의 임재",
+   "titleKo": "그리스도의 임재",
    "paragraphs": [
     {
      "id": "murray-deeper-p0105",
@@ -934,7 +934,7 @@
    "key": "8",
    "n": "제7장",
    "title": "VII. A Word to Workers",
-   "titleKo": "VII. 일꾼들에게 드리는 말씀",
+   "titleKo": "일꾼들에게 드리는 말씀",
    "paragraphs": [
     {
      "id": "murray-deeper-p0124",
@@ -1203,8 +1203,8 @@
   {
    "key": "10",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-deeper-p0160",

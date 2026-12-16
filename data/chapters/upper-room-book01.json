@@ -9,8 +9,8 @@
   {
    "key": "1",
    "n": "서문",
-   "title": "Preface",
-   "titleKo": "서문",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0001",
@@ -54,7 +54,7 @@
    "key": "2",
    "n": "제1장",
    "title": "Chapter I",
-   "titleKo": "제1장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0006",
@@ -301,7 +301,7 @@
    "key": "3",
    "n": "제2장",
    "title": "Chapter II",
-   "titleKo": "제2장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0040",
@@ -485,7 +485,7 @@
    "key": "4",
    "n": "제3장",
    "title": "Chapter III",
-   "titleKo": "제3장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0065",
@@ -802,7 +802,7 @@
    "key": "5",
    "n": "제4장",
    "title": "Chapter IV",
-   "titleKo": "제4장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0109",
@@ -1077,7 +1077,7 @@
    "key": "6",
    "n": "제5장",
    "title": "Chapter V",
-   "titleKo": "제5장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0147",
@@ -1429,7 +1429,7 @@
    "key": "7",
    "n": "제6장",
    "title": "Chapter VI",
-   "titleKo": "제6장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0196",
@@ -1704,7 +1704,7 @@
    "key": "8",
    "n": "제7장",
    "title": "Chapter VII",
-   "titleKo": "제7장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0234",
@@ -2133,7 +2133,7 @@
    "key": "9",
    "n": "제8장",
    "title": "Chapter VIII",
-   "titleKo": "제8장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0294",
@@ -2471,7 +2471,7 @@
    "key": "10",
    "n": "제9장",
    "title": "Chapter IX",
-   "titleKo": "제9장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0341",
@@ -2977,7 +2977,7 @@
    "key": "11",
    "n": "제10장",
    "title": "Chapter X",
-   "titleKo": "제10장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0412",
@@ -3271,7 +3271,7 @@
    "key": "12",
    "n": "제11장",
    "title": "Chapter XI",
-   "titleKo": "제11장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0452",
@@ -3567,7 +3567,7 @@
    "key": "13",
    "n": "제12장",
    "title": "Chapter XII",
-   "titleKo": "제12장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0493",
@@ -4003,7 +4003,7 @@
    "key": "14",
    "n": "제13장",
    "title": "Chapter XIII",
-   "titleKo": "제13장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0554",
@@ -4334,7 +4334,7 @@
    "key": "15",
    "n": "제14장",
    "title": "Chapter XIV",
-   "titleKo": "제14장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0600",
@@ -4609,7 +4609,7 @@
    "key": "16",
    "n": "제15장",
    "title": "Chapter XV",
-   "titleKo": "제15장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0638",
@@ -5066,7 +5066,7 @@
    "key": "17",
    "n": "제16장",
    "title": "Chapter XVI",
-   "titleKo": "제16장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0702",
@@ -6167,7 +6167,7 @@
    "key": "18",
    "n": "제17장",
    "title": "Chapter XVII",
-   "titleKo": "제17장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0855",
@@ -6638,7 +6638,7 @@
    "key": "19",
    "n": "제18장",
    "title": "Chapter XVIII",
-   "titleKo": "제18장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0921",
@@ -7030,7 +7030,7 @@
    "key": "20",
    "n": "제19장",
    "title": "Chapter XIX",
-   "titleKo": "제19장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p0975",
@@ -8589,7 +8589,7 @@
    "key": "21",
    "n": "제20장",
    "title": "Chapter XX",
-   "titleKo": "제20장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p1190",
@@ -9452,7 +9452,7 @@
    "key": "22",
    "n": "제21장",
    "title": "Chapter XXI",
-   "titleKo": "제21장",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p1312",
@@ -9689,8 +9689,8 @@
   {
    "key": "23",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "ryle-upper_room-p1344",

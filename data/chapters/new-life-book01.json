@@ -9,8 +9,8 @@
   {
    "key": "1",
    "n": "머리말",
-   "title": "Front Matter",
-   "titleKo": "머리말",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-new_life-p0001",
@@ -62,8 +62,8 @@
   {
    "key": "3",
    "n": "서문",
-   "title": "Preface",
-   "titleKo": "서문",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-new_life-p0006",
@@ -135,7 +135,7 @@
    "key": "4",
    "n": "제2장",
    "title": "I. The New Life",
-   "titleKo": "I. 새 생명",
+   "titleKo": "새 생명",
    "paragraphs": [
     {
      "id": "murray-new_life-p0015",
@@ -256,7 +256,7 @@
    "key": "5",
    "n": "제3장",
    "title": "II. The Milk Of The Word",
-   "titleKo": "II. 말씀의 젖",
+   "titleKo": "말씀의 젖",
    "paragraphs": [
     {
      "id": "murray-new_life-p0031",
@@ -384,7 +384,7 @@
    "key": "6",
    "n": "제4장",
    "title": "III. God's Word In Our Heart",
-   "titleKo": "III. 우리 마음 안의 하나님의 말씀",
+   "titleKo": "우리 마음 안의 하나님의 말씀",
    "paragraphs": [
     {
      "id": "murray-new_life-p0048",
@@ -491,7 +491,7 @@
    "key": "7",
    "n": "제5장",
    "title": "IV. Faith",
-   "titleKo": "IV. 믿음",
+   "titleKo": "믿음",
    "paragraphs": [
     {
      "id": "murray-new_life-p0062",
@@ -605,7 +605,7 @@
    "key": "8",
    "n": "제6장",
    "title": "V. The Power Of God's Word",
-   "titleKo": "V. 하나님의 말씀의 능력",
+   "titleKo": "하나님의 말씀의 능력",
    "paragraphs": [
     {
      "id": "murray-new_life-p0077",
@@ -740,7 +740,7 @@
    "key": "9",
    "n": "제7장",
    "title": "VI. God's Gift Of His Son",
-   "titleKo": "VI. 하나님께서 그분의 아들을 선물로 주심",
+   "titleKo": "하나님께서 그분의 아들을 선물로 주심",
    "paragraphs": [
     {
      "id": "murray-new_life-p0095",
@@ -840,7 +840,7 @@
    "key": "10",
    "n": "제8장",
    "title": "VII. Jesus' Surrender Of Himself",
-   "titleKo": "VII. 예수님께서 자신을 내어 주심",
+   "titleKo": "예수님께서 자신을 내어 주심",
    "paragraphs": [
     {
      "id": "murray-new_life-p0108",
@@ -919,7 +919,7 @@
    "key": "11",
    "n": "제9장",
    "title": "VIII. Children Of God",
-   "titleKo": "VIII. 하나님의 자녀들",
+   "titleKo": "하나님의 자녀들",
    "paragraphs": [
     {
      "id": "murray-new_life-p0118",
@@ -998,7 +998,7 @@
    "key": "12",
    "n": "제10장",
    "title": "IX. Our Surrender To Jesus",
-   "titleKo": "IX. 예수님께 대한 우리의 헌신",
+   "titleKo": "예수님께 대한 우리의 헌신",
    "paragraphs": [
     {
      "id": "murray-new_life-p0128",
@@ -1077,7 +1077,7 @@
    "key": "13",
    "n": "제11장",
    "title": "X. Saviour From Sin",
-   "titleKo": "X. 죄에서 구원하시는 구주",
+   "titleKo": "죄에서 구원하시는 구주",
    "paragraphs": [
     {
      "id": "murray-new_life-p0138",
@@ -1212,7 +1212,7 @@
    "key": "14",
    "n": "제12장",
    "title": "XI. The Confession Of Sin",
-   "titleKo": "XI. 죄의 고백",
+   "titleKo": "죄의 고백",
    "paragraphs": [
     {
      "id": "murray-new_life-p0156",
@@ -1340,7 +1340,7 @@
    "key": "15",
    "n": "제13장",
    "title": "XII. The Forgiveness Of Sins",
-   "titleKo": "XII. 죄 사함",
+   "titleKo": "죄 사함",
    "paragraphs": [
     {
      "id": "murray-new_life-p0173",
@@ -1468,7 +1468,7 @@
    "key": "16",
    "n": "제14장",
    "title": "XIII. The Cleansing Of Sin",
-   "titleKo": "XIII. 죄를 깨끗하게 하심",
+   "titleKo": "죄를 깨끗하게 하심",
    "paragraphs": [
     {
      "id": "murray-new_life-p0190",
@@ -1582,7 +1582,7 @@
    "key": "17",
    "n": "제15장",
    "title": "XIV. Holiness",
-   "titleKo": "XIV. 거룩",
+   "titleKo": "거룩",
    "paragraphs": [
     {
      "id": "murray-new_life-p0205",
@@ -1717,7 +1717,7 @@
    "key": "18",
    "n": "제16장",
    "title": "XV. Righteousness",
-   "titleKo": "XV. 의",
+   "titleKo": "의",
    "paragraphs": [
     {
      "id": "murray-new_life-p0223",
@@ -1817,7 +1817,7 @@
    "key": "19",
    "n": "제17장",
    "title": "XVI. Love",
-   "titleKo": "XVI. 사랑",
+   "titleKo": "사랑",
    "paragraphs": [
     {
      "id": "murray-new_life-p0236",
@@ -1917,7 +1917,7 @@
    "key": "20",
    "n": "제18장",
    "title": "XVII. Humility",
-   "titleKo": "XVII. 겸손",
+   "titleKo": "겸손",
    "paragraphs": [
     {
      "id": "murray-new_life-p0249",
@@ -2024,7 +2024,7 @@
    "key": "21",
    "n": "제19장",
    "title": "XVIII. Stumblings",
-   "titleKo": "XVIII. 실족함",
+   "titleKo": "실족함",
    "paragraphs": [
     {
      "id": "murray-new_life-p0263",
@@ -2096,7 +2096,7 @@
    "key": "22",
    "n": "제20장",
    "title": "XIX. Jesus The Keeper",
-   "titleKo": "XIX. 지키시는 예수님",
+   "titleKo": "지키시는 예수님",
    "paragraphs": [
     {
      "id": "murray-new_life-p0272",
@@ -2182,7 +2182,7 @@
    "key": "23",
    "n": "제21장",
    "title": "XX. Power And Weakness",
-   "titleKo": "XX. 능력과 연약함",
+   "titleKo": "능력과 연약함",
    "paragraphs": [
     {
      "id": "murray-new_life-p0283",
@@ -2273,7 +2273,7 @@
    "key": "24",
    "n": "제22장",
    "title": "XXI. The Life Of Feeling",
-   "titleKo": "XXI. 감정의 삶",
+   "titleKo": "감정의 삶",
    "paragraphs": [
     {
      "id": "murray-new_life-p0294",
@@ -2352,7 +2352,7 @@
    "key": "25",
    "n": "제23장",
    "title": "XXII. The Holy Ghost",
-   "titleKo": "XXII. 성령",
+   "titleKo": "성령",
    "paragraphs": [
     {
      "id": "murray-new_life-p0304",
@@ -2445,7 +2445,7 @@
    "key": "26",
    "n": "제24장",
    "title": "XXIII. The Leading Of The Spirit",
-   "titleKo": "XXIII. 성령의 인도하심",
+   "titleKo": "성령의 인도하심",
    "paragraphs": [
     {
      "id": "murray-new_life-p0316",
@@ -2573,7 +2573,7 @@
    "key": "27",
    "n": "제25장",
    "title": "XXIV. Grieving The Spirit",
-   "titleKo": "XXIV. 성령을 근심하게 함",
+   "titleKo": "성령을 근심하게 함",
    "paragraphs": [
     {
      "id": "murray-new_life-p0333",
@@ -2678,7 +2678,7 @@
    "key": "28",
    "n": "제26장",
    "title": "XXV. Flesh And Spirit",
-   "titleKo": "XXV. 육신과 성령",
+   "titleKo": "육신과 성령",
    "paragraphs": [
     {
      "id": "murray-new_life-p0346",
@@ -2930,7 +2930,7 @@
    "key": "29",
    "n": "제27장",
    "title": "XXVI. The Life Of Faith",
-   "titleKo": "XXVI. 믿음의 삶",
+   "titleKo": "믿음의 삶",
    "paragraphs": [
     {
      "id": "murray-new_life-p0380",
@@ -3030,7 +3030,7 @@
    "key": "30",
    "n": "제28장",
    "title": "XXVII. The Might Of Satan",
-   "titleKo": "XXVII. 사탄의 권세",
+   "titleKo": "사탄의 권세",
    "paragraphs": [
     {
      "id": "murray-new_life-p0393",
@@ -3137,7 +3137,7 @@
    "key": "31",
    "n": "제29장",
    "title": "XXVIII. The Conflict Of The Christian",
-   "titleKo": "XXVIII. 그리스도인의 싸움",
+   "titleKo": "그리스도인의 싸움",
    "paragraphs": [
     {
      "id": "murray-new_life-p0407",
@@ -3251,7 +3251,7 @@
    "key": "32",
    "n": "제30장",
    "title": "XXIX. Be A Blessing",
-   "titleKo": "XXIX. 복이 되라",
+   "titleKo": "복이 되라",
    "paragraphs": [
     {
      "id": "murray-new_life-p0422",
@@ -3358,7 +3358,7 @@
    "key": "33",
    "n": "제31장",
    "title": "XXX. Personal Work",
-   "titleKo": "XXX. 개인적인 사역",
+   "titleKo": "개인적인 사역",
    "paragraphs": [
     {
      "id": "murray-new_life-p0436",
@@ -3465,7 +3465,7 @@
    "key": "34",
    "n": "제32장",
    "title": "XXXI. Missionary Work",
-   "titleKo": "XXXI. 선교 사역",
+   "titleKo": "선교 사역",
    "paragraphs": [
     {
      "id": "murray-new_life-p0450",
@@ -3600,7 +3600,7 @@
    "key": "35",
    "n": "제33장",
    "title": "XXXII. Light And Joyfulness",
-   "titleKo": "XXXII. 빛과 기쁨",
+   "titleKo": "빛과 기쁨",
    "paragraphs": [
     {
      "id": "murray-new_life-p0468",
@@ -3721,7 +3721,7 @@
    "key": "36",
    "n": "제34장",
    "title": "XXXIII. Chastisement",
-   "titleKo": "XXXIII. 징계",
+   "titleKo": "징계",
    "paragraphs": [
     {
      "id": "murray-new_life-p0484",
@@ -3856,7 +3856,7 @@
    "key": "37",
    "n": "제35장",
    "title": "XXXIV. Prayer",
-   "titleKo": "XXXIV. 기도",
+   "titleKo": "기도",
    "paragraphs": [
     {
      "id": "murray-new_life-p0502",
@@ -3956,7 +3956,7 @@
    "key": "38",
    "n": "제36장",
    "title": "XXXV. The Prayer Meeting",
-   "titleKo": "XXXV. 기도회",
+   "titleKo": "기도회",
    "paragraphs": [
     {
      "id": "murray-new_life-p0515",
@@ -4047,7 +4047,7 @@
    "key": "39",
    "n": "제37장",
    "title": "XXXVI. The Fear Of The Lord",
-   "titleKo": "XXXVI. 여호와를 경외함",
+   "titleKo": "여호와를 경외함",
    "paragraphs": [
     {
      "id": "murray-new_life-p0526",
@@ -4175,7 +4175,7 @@
    "key": "40",
    "n": "제38장",
    "title": "XXXVII. Undivided Consecration",
-   "titleKo": "XXXVII. 나뉘지 않은 헌신",
+   "titleKo": "나뉘지 않은 헌신",
    "paragraphs": [
     {
      "id": "murray-new_life-p0543",
@@ -4282,7 +4282,7 @@
    "key": "41",
    "n": "제39장",
    "title": "XXXVIII. Assurance of Faith",
-   "titleKo": "XXXVIII. 믿음의 확신",
+   "titleKo": "믿음의 확신",
    "paragraphs": [
     {
      "id": "murray-new_life-p0557",
@@ -4403,7 +4403,7 @@
    "key": "42",
    "n": "제40장",
    "title": "XXXIX. Conformity To Jesus",
-   "titleKo": "XXXIX. 예수님을 닮음",
+   "titleKo": "예수님을 닮음",
    "paragraphs": [
     {
      "id": "murray-new_life-p0573",
@@ -6398,8 +6398,8 @@
   {
    "key": "56",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-new_life-p0838",

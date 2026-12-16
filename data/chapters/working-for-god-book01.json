@@ -9,8 +9,8 @@
   {
    "key": "1",
    "n": "표제",
-   "title": "Title Page",
-   "titleKo": "표제지",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-working-p0001",
@@ -137,8 +137,8 @@
   {
    "key": "2",
    "n": "서론",
-   "title": "Introduction",
-   "titleKo": "서론",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-working-p0018",
@@ -427,7 +427,7 @@
    "key": "3",
    "n": "제1장",
    "title": "I. Waiting and Working",
-   "titleKo": "I. 기다림과 일함",
+   "titleKo": "기다림과 일함",
    "paragraphs": [
     {
      "id": "murray-working-p0058",
@@ -520,7 +520,7 @@
    "key": "4",
    "n": "제2장",
    "title": "II. Good Works the Light of the World",
-   "titleKo": "II. 선한 행실, 세상의 빛",
+   "titleKo": "선한 행실, 세상의 빛",
    "paragraphs": [
     {
      "id": "murray-working-p0070",
@@ -620,7 +620,7 @@
    "key": "5",
    "n": "제3장",
    "title": "III. Son, go Work",
-   "titleKo": "III. 아들아, 가서 일하라",
+   "titleKo": "아들아, 가서 일하라",
    "paragraphs": [
     {
      "id": "murray-working-p0083",
@@ -727,7 +727,7 @@
    "key": "6",
    "n": "제4장",
    "title": "IV. To Each one his Work",
-   "titleKo": "IV. 각 사람에게 그의 일이",
+   "titleKo": "각 사람에게 그의 일이",
    "paragraphs": [
     {
      "id": "murray-working-p0097",
@@ -834,7 +834,7 @@
    "key": "7",
    "n": "제5장",
    "title": "V. To Each according to his Ability",
-   "titleKo": "V. 각 사람에게 그의 능력에 따라",
+   "titleKo": "각 사람에게 그의 능력에 따라",
    "paragraphs": [
     {
      "id": "murray-working-p0111",
@@ -906,7 +906,7 @@
    "key": "8",
    "n": "제6장",
    "title": "VI. Life and Work",
-   "titleKo": "VI. 생명과 일",
+   "titleKo": "생명과 일",
    "paragraphs": [
     {
      "id": "murray-working-p0120",
@@ -1006,7 +1006,7 @@
    "key": "9",
    "n": "제7장",
    "title": "VII. The Father abiding in Me doeth the Work",
-   "titleKo": "VII. 내 안에 거하시는 아버지께서 일을 행하신다",
+   "titleKo": "내 안에 거하시는 아버지께서 일을 행하신다",
    "paragraphs": [
     {
      "id": "murray-working-p0133",
@@ -1106,7 +1106,7 @@
    "key": "10",
    "n": "제8장",
    "title": "VIII. Greater Works",
-   "titleKo": "VIII. 더 큰 일들",
+   "titleKo": "더 큰 일들",
    "paragraphs": [
     {
      "id": "murray-working-p0146",
@@ -1199,7 +1199,7 @@
    "key": "11",
    "n": "제9장",
    "title": "IX. Created in Christ Jesus for Good Works",
-   "titleKo": "IX. 선한 일을 위하여 그리스도 예수 안에서 창조됨",
+   "titleKo": "선한 일을 위하여 그리스도 예수 안에서 창조됨",
    "paragraphs": [
     {
      "id": "murray-working-p0158",
@@ -1292,7 +1292,7 @@
    "key": "12",
    "n": "제10장",
    "title": "X. Work, for God works in You",
-   "titleKo": "X. 일하라, 하나님께서 너희 안에서 일하시기 때문이다",
+   "titleKo": "일하라, 하나님께서 너희 안에서 일하시기 때문이다",
    "paragraphs": [
     {
      "id": "murray-working-p0170",
@@ -1406,7 +1406,7 @@
    "key": "13",
    "n": "제11장",
    "title": "XI. Faith working by Love",
-   "titleKo": "XI. 사랑으로 역사하는 믿음",
+   "titleKo": "사랑으로 역사하는 믿음",
    "paragraphs": [
     {
      "id": "murray-working-p0185",
@@ -1520,7 +1520,7 @@
    "key": "14",
    "n": "제12장",
    "title": "XII. Bearing Fruit in every Good Work",
-   "titleKo": "XII. 모든 선한 일에 열매를 맺음",
+   "titleKo": "모든 선한 일에 열매를 맺음",
    "paragraphs": [
     {
      "id": "murray-working-p0200",
@@ -1613,7 +1613,7 @@
    "key": "15",
    "n": "제13장",
    "title": "XIII. Always abounding in the Work of the Lord",
-   "titleKo": "XIII. 항상 주의 일에 더욱 힘쓰라",
+   "titleKo": "항상 주의 일에 더욱 힘쓰라",
    "paragraphs": [
     {
      "id": "murray-working-p0212",
@@ -1692,7 +1692,7 @@
    "key": "16",
    "n": "제14장",
    "title": "XIV. Abounding Grace for Abounding Work",
-   "titleKo": "XIV. 풍성한 일을 위한 풍성한 은혜",
+   "titleKo": "풍성한 일을 위한 풍성한 은혜",
    "paragraphs": [
     {
      "id": "murray-working-p0222",
@@ -1799,7 +1799,7 @@
    "key": "17",
    "n": "제15장",
    "title": "XV. In the Work of Ministering",
-   "titleKo": "XV. 섬기는 일 안에서",
+   "titleKo": "섬기는 일 안에서",
    "paragraphs": [
     {
      "id": "murray-working-p0236",
@@ -1906,7 +1906,7 @@
    "key": "18",
    "n": "제16장",
    "title": "XVI. According to the Working of each several Part",
-   "titleKo": "XVI. 각 지체가 그 분량대로 일함에 따라",
+   "titleKo": "각 지체가 그 분량대로 일함에 따라",
    "paragraphs": [
     {
      "id": "murray-working-p0250",
@@ -1971,7 +1971,7 @@
    "key": "19",
    "n": "제17장",
    "title": "XVII. Women adorned with Good Work",
-   "titleKo": "XVII. 선한 일로 단장한 여인들",
+   "titleKo": "선한 일로 단장한 여인들",
    "paragraphs": [
     {
      "id": "murray-working-p0258",
@@ -2043,7 +2043,7 @@
    "key": "20",
    "n": "제18장",
    "title": "XVIII. Rich in Good Works",
-   "titleKo": "XVIII. 선한 일에 부요함",
+   "titleKo": "선한 일에 부요함",
    "paragraphs": [
     {
      "id": "murray-working-p0267",
@@ -2129,7 +2129,7 @@
    "key": "21",
    "n": "제19장",
    "title": "XIX. Prepared unto every Good Work",
-   "titleKo": "XIX. 모든 선한 일에 준비됨",
+   "titleKo": "모든 선한 일에 준비됨",
    "paragraphs": [
     {
      "id": "murray-working-p0278",
@@ -2208,7 +2208,7 @@
    "key": "22",
    "n": "제20장",
    "title": "XX. Furnished completely unto every Good Work",
-   "titleKo": "XX. 모든 선한 일에 완전히 갖추어짐",
+   "titleKo": "모든 선한 일에 완전히 갖추어짐",
    "paragraphs": [
     {
      "id": "murray-working-p0288",
@@ -2329,7 +2329,7 @@
    "key": "23",
    "n": "제21장",
    "title": "XXI. Zealous of Good Works",
-   "titleKo": "XXI. 선한 일에 열심을 냄",
+   "titleKo": "선한 일에 열심을 냄",
    "paragraphs": [
     {
      "id": "murray-working-p0304",
@@ -2401,7 +2401,7 @@
    "key": "24",
    "n": "제22장",
    "title": "XXII. Ready to every Good Work",
-   "titleKo": "XXII. 모든 선한 일에 준비됨",
+   "titleKo": "모든 선한 일에 준비됨",
    "paragraphs": [
     {
      "id": "murray-working-p0313",
@@ -2494,7 +2494,7 @@
    "key": "25",
    "n": "제23장",
    "title": "XXIII. Careful to maintain Good Works",
-   "titleKo": "XXIII. 선한 일을 힘써 행함",
+   "titleKo": "선한 일을 힘써 행함",
    "paragraphs": [
     {
      "id": "murray-working-p0325",
@@ -2601,7 +2601,7 @@
    "key": "26",
    "n": "제24장",
    "title": "XXIV. As His Fellow-Workers",
-   "titleKo": "XXIV. 그분의 동역자들로서",
+   "titleKo": "그분의 동역자들로서",
    "paragraphs": [
     {
      "id": "murray-working-p0339",
@@ -2701,7 +2701,7 @@
    "key": "27",
    "n": "제25장",
    "title": "XXV. According to the Working of His Power",
-   "titleKo": "XXV. 그분의 능력의 역사하심을 따라",
+   "titleKo": "그분의 능력의 역사하심을 따라",
    "paragraphs": [
     {
      "id": "murray-working-p0352",
@@ -2815,7 +2815,7 @@
    "key": "28",
    "n": "제26장",
    "title": "XXVI. Labouring more Abundantly",
-   "titleKo": "XXVI. 더욱 풍성히 수고함",
+   "titleKo": "더욱 풍성히 수고함",
    "paragraphs": [
     {
      "id": "murray-working-p0367",
@@ -2915,7 +2915,7 @@
    "key": "29",
    "n": "제27장",
    "title": "XXVII. A Doer that worketh shall be blessed in Doing",
-   "titleKo": "XXVII. 행하는 자가 그 행함 가운데 복을 받으리라",
+   "titleKo": "행하는 자가 그 행함 가운데 복을 받으리라",
    "paragraphs": [
     {
      "id": "murray-working-p0380",
@@ -2980,7 +2980,7 @@
    "key": "30",
    "n": "제28장",
    "title": "XXVIII. The Work of Soul-Saving",
-   "titleKo": "XXVIII. 영혼 구원의 일",
+   "titleKo": "영혼 구원의 일",
    "paragraphs": [
     {
      "id": "murray-working-p0388",
@@ -3080,7 +3080,7 @@
    "key": "31",
    "n": "제29장",
    "title": "XXIX. Praying and Working",
-   "titleKo": "XXIX. 기도함과 일함",
+   "titleKo": "기도함과 일함",
    "paragraphs": [
     {
      "id": "murray-working-p0401",
@@ -3185,7 +3185,7 @@
    "key": "32",
    "n": "제30장",
    "title": "XXX. I Know thy Works",
-   "titleKo": "XXX. 내가 너의 행위를 아노라",
+   "titleKo": "내가 너의 행위를 아노라",
    "paragraphs": [
     {
      "id": "murray-working-p0414",
@@ -3311,7 +3311,7 @@
    "key": "33",
    "n": "제31장",
    "title": "XXXI. That God may be Glorified",
-   "titleKo": "XXXI. 하나님께서 영광을 받으시도록",
+   "titleKo": "하나님께서 영광을 받으시도록",
    "paragraphs": [
     {
      "id": "murray-working-p0430",
@@ -3410,8 +3410,8 @@
   {
    "key": "34",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-working-p0443",

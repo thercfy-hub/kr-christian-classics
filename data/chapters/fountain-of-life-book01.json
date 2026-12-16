@@ -9,8 +9,8 @@
   {
    "key": "1",
    "n": "목차",
-   "title": "Contents",
-   "titleKo": "목차",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "flavel-fountain-p0001",
@@ -551,7 +551,7 @@
    "key": "2",
    "n": "제1장",
    "title": "To his much honoured and beloved Kinsman, Mr. John Flavel, of London, Merchant, and his virtuous Consort, the Author wisheth Grace, Mercy, and Peace.",
-   "titleKo": "크게 존경하고 사랑하는 친척인 런던의 상인 존 플라벨과 그의 덕망 있는 배우자에게, 저자는 은혜와 긍휼과 평강이 있기를 기원한다.",
+   "titleKo": "크게 존경하고 사랑하는 친척인 런던의 상인 존 플라벨과 그의 덕망 있는 배우자에게, 저자는 은혜와 긍휼과 평강이 있기를 기원한다",
    "paragraphs": [
     {
      "id": "flavel-fountain-p0077",
@@ -16194,8 +16194,8 @@
   {
    "key": "5",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "flavel-fountain-p2308",

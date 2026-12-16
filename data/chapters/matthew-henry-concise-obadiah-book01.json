@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "서론",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "concise-obadiah-preface-p001",
@@ -24,9 +24,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
-      "title": "오바댜 1장",
-      "titleKo": "오바댜 1장",
+      "n": "오바댜 1장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "concise-obadiah-chapter-01-p001",

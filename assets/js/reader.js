@@ -90,16 +90,30 @@
     return '<p class="body" id="' + p.id + '">' + body + '</p>';
   }
 
-  /* 목차 표시: n과 제목이 같거나 제목이 n으로 시작하면 한 번만 보여준다.
-     목차 목록에서는 60자로 줄이고, 장 제목(heading)에서는 전체를 보여준다. */
+  /* 목차 표시 형식: 권 구조는 「제1권 제1장 — 제목」, 권 없으면 「제1장 — 제목」,
+     합본은 「작품명 제1장 — 제목」, 주석은 「창세기 1장」, 설교집은 설교 제목만.
+     n과 제목이 같거나 제목이 n으로 시작하면 한 번만 보여준다.
+     목차 목록에서는 60자로 줄이고, 장 제목(heading)에서는 전체를 보여준다.
+     한국어 제목(titleKo)이 있으면 영어 원제(title)보다 먼저 쓴다. */
   function tocLabel(n, title, cap) {
     n = (n || "").trim(); title = (title || "").trim();
+    if (/[가-힣]/.test(title) && title.endsWith(".")) title = title.slice(0, -1);
     var s;
     if (!title || title === n) s = n;
     else if (!n || title.indexOf(n) === 0) s = title;
     else s = n + " — " + title;
     if (cap && s.length > 60) s = s.slice(0, 59).trim() + "…";
     return s;
+  }
+  function chapterLabel(c, cap) {
+    /* 한국어 제목이 없으면 영어 원제를 목차에 붙이지 않는다(예: 창세기 1장 — Genesis 1 방지).
+       영어 원제는 장 제목 아래 작은 글씨로만 보여준다. */
+    var t = c.titleKo || (/[가-힣]/.test(c.title || "") ? c.title : "");
+    return tocLabel(c.n, t, cap);
+  }
+  function shortLabel(s) {
+    s = (s || "").trim();
+    return s.length > 30 ? s.slice(0, 29).trim() + "…" : s;
   }
   /* 본문 문단이 없는 빈 장(쪽 단위 분할에서 생긴 제목만 있는 항목)은
      목차·이전/다음·위치 표시에서 숨긴다. 데이터와 장 key는 그대로 둔다. */
@@ -124,11 +138,21 @@
     }
     current = chs[idx];
     var vIdx = visible.findIndex(function (c) { return c.key === current.key; });
-    document.title = data.bookTitle + " " + current.n + " — KR Christian Classics";
+    /* 장 단위 목차 책은 쪽 청크 라벨(1쪽 등) 대신 목차 항목 라벨을 제목으로 쓴다. */
+    var tocEntry = null;
+    if (bookToc && bookToc.length) {
+      bookToc.forEach(function (t) { if (t.chi <= idx) tocEntry = t; });
+    }
+    var heading = tocEntry ? tocLabel(tocEntry.n, tocEntry.title) : chapterLabel(current);
+    document.title = data.bookTitle + " " + shortLabel(heading) + " — KR Christian Classics";
     var md = document.querySelector('meta[name="description"]');
-    if (md) md.setAttribute("content", (data.bookTitleKo || data.bookTitle) + " " + (data.volumeLabel || "") + " " + current.n + " " + current.title + " — 영어 원문 발췌 읽기. 한국 기독교 고전 도서관.");
-    $("#chapterTitle").textContent = tocLabel(current.n, current.title);
-    $("#chapterTitleKo").textContent = current.titleKo;
+    if (md) md.setAttribute("content", (data.bookTitleKo || data.bookTitle) + " " + (data.volumeLabel || "") + " " + heading + " — 영어 원문 발췌 읽기. 한국 기독교 고전 도서관.");
+    $("#chapterTitle").textContent = heading;
+    /* 영어 원제는 한국어 제목 아래에 작게 보여주고, 한국어 제목과 같으면 숨긴다. */
+    var subTitle = (!tocEntry && current.title && current.title !== current.titleKo && /[A-Za-z]{3}/.test(current.title) && !/[가-힣]/.test(current.title))
+      ? current.title : "";
+    $("#chapterTitleKo").textContent = subTitle;
+    $("#chapterTitleKo").style.display = subTitle ? "" : "none";
     $("#positionLabel").textContent = (data.volumeLabel ? data.volumeLabel + " · " : "") + (vIdx + 1) + " / " + visible.length + (data.excerptNote ? " (" + data.excerptNote + ")" : "");
     var body = $("#chapterBody");
     body.innerHTML = current.paragraphs.map(paraHTML).join("");
@@ -148,7 +172,7 @@
       toc.innerHTML = visible.map(function (c, i) {
         var cur = c.key === current.key;
         /* 목차 순번은 표시 단계에서 붙인다(데이터 라벨에는 넣지 않음). */
-        return '<li><a href="reader.html?book=' + bookSlug + '&ch=' + c.key + '" data-ch="' + c.key + '"' + (cur ? ' aria-current="true"' : '') + '>' + (i + 1) + '. ' + esc(tocLabel(c.n, c.title, true)) + '</a></li>';
+        return '<li><a href="reader.html?book=' + bookSlug + '&ch=' + c.key + '" data-ch="' + c.key + '"' + (cur ? ' aria-current="true"' : '') + '>' + (i + 1) + '. ' + esc(chapterLabel(c, true)) + '</a></li>';
       }).join("") + (data.nextNote ? '<li><a class="disabled" href="#" onclick="return false" aria-disabled="true">' + esc(data.nextNote) + '</a></li>' : "");
     }
     /* 현재 장이 목차 안에서 보이도록 목차 상자만 스크롤(페이지 스크롤 금지) */
@@ -160,9 +184,9 @@
     }
     /* Prev / next — 빈 장은 건너뛴다 */
     var prev = $("#prevCh"), next = $("#nextCh");
-    if (vIdx > 0) { prev.href = "reader.html?book=" + bookSlug + "&ch=" + visible[vIdx - 1].key; prev.dataset.ch = visible[vIdx - 1].key; prev.classList.remove("disabled"); prev.removeAttribute("aria-disabled"); prev.textContent = "← 이전: " + visible[vIdx - 1].n; }
+    if (vIdx > 0) { prev.href = "reader.html?book=" + bookSlug + "&ch=" + visible[vIdx - 1].key; prev.dataset.ch = visible[vIdx - 1].key; prev.classList.remove("disabled"); prev.removeAttribute("aria-disabled"); prev.textContent = "← 이전: " + shortLabel(bookToc && bookToc.length ? visible[vIdx - 1].n : chapterLabel(visible[vIdx - 1])); }
     else { prev.removeAttribute("href"); delete prev.dataset.ch; prev.classList.add("disabled"); prev.setAttribute("aria-disabled", "true"); prev.textContent = "← 이전 장 없음"; }
-    if (vIdx < visible.length - 1) { next.href = "reader.html?book=" + bookSlug + "&ch=" + visible[vIdx + 1].key; next.dataset.ch = visible[vIdx + 1].key; next.classList.remove("disabled"); next.removeAttribute("aria-disabled"); next.textContent = "다음: " + visible[vIdx + 1].n + " →"; }
+    if (vIdx < visible.length - 1) { next.href = "reader.html?book=" + bookSlug + "&ch=" + visible[vIdx + 1].key; next.dataset.ch = visible[vIdx + 1].key; next.classList.remove("disabled"); next.removeAttribute("aria-disabled"); next.textContent = "다음: " + shortLabel(bookToc && bookToc.length ? visible[vIdx + 1].n : chapterLabel(visible[vIdx + 1])) + " →"; }
     else { next.removeAttribute("href"); delete next.dataset.ch; next.classList.add("disabled"); next.setAttribute("aria-disabled", "true"); next.textContent = data.nextNote ? "다음 장 없음 (" + data.nextNote + ") →" : "다음 장 없음 →"; }
     /* Footnotes list at chapter end (no-JS anchor fallback target) */
     var fl = $("#footnotesList");

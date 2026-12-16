@@ -9,8 +9,8 @@
   {
    "key": "1",
    "n": "표제",
-   "title": "Title Page",
-   "titleKo": "표지",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-surrender-p0001",
@@ -3557,8 +3557,8 @@
   {
    "key": "11",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "murray-surrender-p0495",

@@ -10,7 +10,7 @@
    "key": "1",
    "n": "헌정 서신",
    "title": "The Epistle Dedicatory",
-   "titleKo": "헌정 서신",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "flavel-pneum-p0001",
@@ -264,7 +264,7 @@
    "key": "2",
    "n": "서문",
    "title": "The Preface",
-   "titleKo": "서문",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "flavel-pneum-p0036",
@@ -385,7 +385,7 @@
    "key": "3",
    "n": "제1장",
    "title": "Sermon 1. Gen. 2:7",
-   "titleKo": "설교 1. 창세기 2:7",
+   "titleKo": "창세기 2:7",
    "paragraphs": [
     {
      "id": "flavel-pneum-p0052",
@@ -2473,7 +2473,7 @@
    "key": "4",
    "n": "제2장",
    "title": "Sermon 2. Rev. 6:9,10,11",
-   "titleKo": "설교 2. 요한계시록 6:9, 10, 11",
+   "titleKo": "요한계시록 6:9, 10, 11",
    "paragraphs": [
     {
      "id": "flavel-pneum-p0349",
@@ -3721,7 +3721,7 @@
    "key": "5",
    "n": "제3장",
    "title": "Sermon 3. Eph. 5:29",
-   "titleKo": "설교 3. 에베소서 5:29",
+   "titleKo": "에베소서 5:29",
    "paragraphs": [
     {
      "id": "flavel-pneum-p0526",
@@ -4367,7 +4367,7 @@
    "key": "6",
    "n": "제4장",
    "title": "Sermon 4. 2 Pet. 1:13,14",
-   "titleKo": "설교 4. 베드로후서 1:13, 14",
+   "titleKo": "베드로후서 1:13, 14",
    "paragraphs": [
     {
      "id": "flavel-pneum-p0617",
@@ -4838,7 +4838,7 @@
    "key": "7",
    "n": "제5장",
    "title": "Sermon 5. Heb. 12:23",
-   "titleKo": "설교 5. 히브리서 12:23",
+   "titleKo": "히브리서 12:23",
    "paragraphs": [
     {
      "id": "flavel-pneum-p0683",
@@ -9012,7 +9012,7 @@
    "key": "8",
    "n": "제6장",
    "title": "Sermon 6. 1 Pet. 3:19",
-   "titleKo": "설교 6. 베드로전서 3:19",
+   "titleKo": "베드로전서 3:19",
    "paragraphs": [
     {
      "id": "flavel-pneum-p1278",
@@ -9959,7 +9959,7 @@
    "key": "9",
    "n": "제7장",
    "title": "Sermon 7. Matth. 16:26",
-   "titleKo": "설교 7. 마태복음 16:26",
+   "titleKo": "마태복음 16:26",
    "paragraphs": [
     {
      "id": "flavel-pneum-p1412",
@@ -11893,7 +11893,7 @@
    "key": "10",
    "n": "제8장",
    "title": "Sermon 8. Eph. 5:16",
-   "titleKo": "설교 8. 에베소서 5:16",
+   "titleKo": "에베소서 5:16",
    "paragraphs": [
     {
      "id": "flavel-pneum-p1687",
@@ -12328,8 +12328,8 @@
   {
    "key": "11",
    "n": "색인",
-   "title": "Indexes",
-   "titleKo": "색인",
+   "title": "",
+   "titleKo": "",
    "paragraphs": [
     {
      "id": "flavel-pneum-p1748",

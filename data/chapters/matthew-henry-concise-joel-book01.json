@@ -9,8 +9,8 @@
     {
       "key": "preface",
       "n": "서문",
-      "title": "서론",
-      "titleKo": "서론",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "concise-joel-preface-p001",
@@ -24,9 +24,9 @@
     },
     {
       "key": "ch01",
-      "n": "제1장",
-      "title": "요엘 1장",
-      "titleKo": "요엘 1장",
+      "n": "요엘 1장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "concise-joel-chapter-01-p001",
@@ -82,9 +82,9 @@
     },
     {
       "key": "ch02",
-      "n": "제2장",
-      "title": "요엘 2장",
-      "titleKo": "요엘 2장",
+      "n": "요엘 2장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "concise-joel-chapter-02-p001",
@@ -140,9 +140,9 @@
     },
     {
       "key": "ch03",
-      "n": "제3장",
-      "title": "요엘 3장",
-      "titleKo": "요엘 3장",
+      "n": "요엘 3장",
+      "title": "",
+      "titleKo": "",
       "paragraphs": [
         {
           "id": "concise-joel-chapter-03-p001",
