@@ -63,7 +63,7 @@
 
   /* ---- Header search scope notice + autocomplete (all pages) ----
      검색 범위 안내를 헤더 검색창 아래에 보이게 넣고, 입력 시 자동완성을 보여준다. */
-  var SEARCH_SCOPE = "책 제목과 저자 이름으로 검색할 수 있습니다.";
+  var SEARCH_SCOPE = "책 제목, 저자 이름, 본문 단어로 검색할 수 있습니다.";
   var SEARCH_SYNONYMS = {
     "신국": ["city of god"], "신국론": ["city of god"],
     "city of god": ["신국론", "신국"],
@@ -161,9 +161,8 @@
     var params = new URLSearchParams(location.search);
     var q = (params.get("q") || "").trim();
     var input = $("#searchInput"), out = $("#searchResults"), meta = $("#searchMeta");
-    var filterBox = $("#searchFilter"), sortSel = $("#searchSort");
+    var sortSel = $("#searchSort");
     if (input) input.value = q;
-    /* header search input keeps the same query (P2-3: two boxes stay in sync) */
     $$("form[data-search] input[type=search]").forEach(function (inp) {
       if (inp !== input) inp.value = q;
       inp.addEventListener("input", function () {
@@ -173,44 +172,191 @@
     });
     var allResults = [];
     function renderResults() {
-      var onlyReadable = filterBox && filterBox.checked;
       var sort = sortSel ? sortSel.value : "rel";
-      var list = allResults.filter(function (r) {
-        if (!onlyReadable) return true;
-        return r.kind === "도서" ? r.status === "reading" : r.kind === "본문";
-      });
+      var list = allResults.slice();
       if (sort === "title") {
-        list = list.slice().sort(function (a, b) { return String(a.sortKey || a.title).localeCompare(String(b.sortKey || b.title), "ko"); });
+        list.sort(function (a, b) { return String(a.sortKey || a.title).localeCompare(String(b.sortKey || b.title), "ko"); });
       } else {
-        list = list.slice().sort(function (a, b) { return (b.score - a.score) || String(a.title).localeCompare(String(b.title), "ko"); });
+        list.sort(function (a, b) { return (b.score - a.score) || String(a.title).localeCompare(String(b.title), "ko"); });
       }
-      var readable = allResults.filter(function (r) { return (r.kind === "도서" && r.status === "reading") || r.kind === "본문"; }).length;
       meta.textContent = "“" + q + "” 검색 결과";
-      if (!list.length) {
-        out.innerHTML = '<div class="empty"><p>“' + esc(q) + "”에 대한 검색 결과가 없습니다.</p><p class=\"small\">이 책은 아직 도서관에 등록되지 않았습니다. 등록된 도서는 <a href=\"books.html\">도서 목록</a>에서 확인해 주세요.</p><p class=\"small\">" + esc(SEARCH_SCOPE) + "</p></div>";
+      var html = "";
+      if (list.length) {
+        html += '<h3 class="search-section">책·저자</h3>' + list.map(function (r) {
+          return '<article class="search-result">' + (r.badge || '<span class="badge">' + esc(r.kind) + '</span>') +
+            (r.reason ? ' <span class="small muted">' + esc(r.reason) + '</span>' : '') +
+            '<h3><a href="' + esc(r.link) + '">' + highlightTerms(r.title, r.terms) + '</a></h3>' +
+            '<p class="meta">' + esc(r.sub) + '</p>' + (r.text ? '<p>' + highlightTerms(r.text, r.terms) + '</p>' : '') + '</article>';
+        }).join("");
+      }
+      html += '<h3 class="search-section">본문에서 찾기</h3><div id="bodyResults"><p class="muted">본문을 찾는 중…</p></div>';
+      out.innerHTML = html;
+    }
+    if (sortSel) sortSel.addEventListener("change", function () { renderResults(); renderBodyResults(); });
+
+    /* 본문 단어 검색: 첫 음절 샤드 색인(ko2 저장소)을 불러와 어절 접두 일치로 찾는다.
+       게시(posting)는 어절당 최대 500개까지 표본 추출돼 있어, 흔한 단어는 총 개수와
+       책 단위 묶음으로 보여준다. 미리보기는 장 파일을 불러와 문단 앞뒤 문맥을 붙인다. */
+    var SEARCH_BASE = params.get("searchbase") ||
+      "https://thercfy-hub.github.io/kr-christian-classics-ko2/data/search/";
+    var KO2_CHAPTER_BASE = SEARCH_BASE.replace(/data\/search\/$/, "data/chapters/");
+    var bodyState = null;
+    function decodePostings(b64) {
+      var bin = atob(b64), outArr = [], val = 0, shift = 0, prev = 0;
+      for (var i = 0; i < bin.length; i++) {
+        var byte = bin.charCodeAt(i);
+        val |= (byte & 0x7F) << shift;
+        if (byte & 0x80) { shift += 7; continue; }
+        prev += val; outArr.push(prev); val = 0; shift = 0;
+      }
+      return outArr;
+    }
+    function locateOrdinal(metaBooks, ordinal) {
+      var lo = 0, hi = metaBooks.length - 1;
+      while (lo <= hi) {
+        var mid = (lo + hi) >> 1, b = metaBooks[mid];
+        if (ordinal < b[4]) hi = mid - 1;
+        else {
+          var total = b[5].reduce(function (s, c) { return s + c[1]; }, 0);
+          if (ordinal >= b[4] + total) lo = mid + 1;
+          else {
+            var off = ordinal - b[4];
+            for (var i = 0; i < b[5].length; i++) {
+              if (off < b[5][i][1]) return { book: b, chKey: b[5][i][0], fileIdx: b[5][i][2], paraIdx: off };
+              off -= b[5][i][1];
+            }
+          }
+        }
+      }
+      return null;
+    }
+    function snippetHTML(paras, idx, token) {
+      function excerpt(text, around) {
+        text = String(text || "").replace(/\s+/g, " ");
+        if (!around) return esc(text.slice(0, 60)) + (text.length > 60 ? "…" : "");
+        var pos = text.indexOf(token);
+        if (pos < 0) pos = 0;
+        var from = Math.max(0, pos - 60), to = Math.min(text.length, pos + token.length + 80);
+        return (from > 0 ? "…" : "") + highlightTerms(text.slice(from, to), [token]) + (to < text.length ? "…" : "");
+      }
+      var html = "";
+      if (paras[idx - 1]) html += '<p class="small muted snippet-ctx">' + excerpt(paras[idx - 1].ko, false) + '</p>';
+      html += '<p class="snippet-main">' + excerpt(paras[idx].ko, true) + '</p>';
+      if (paras[idx + 1]) html += '<p class="small muted snippet-ctx">' + excerpt(paras[idx + 1].ko, false) + '</p>';
+      return html;
+    }
+    function renderBodyResults() {
+      var box = document.getElementById("bodyResults");
+      if (!box || !bodyState) return;
+      if (bodyState.error) { box.innerHTML = '<p class="muted">' + esc(bodyState.error) + '</p>'; return; }
+      var token = bodyState.token;
+      var groups = bodyState.groups;
+      if (!groups.length) {
+        box.innerHTML = '<p class="muted">본문에서 “' + esc(token) + '”로 시작하는 단어를 찾지 못했습니다.</p>';
         return;
       }
-      out.innerHTML = list.map(function (r) {
-        return '<article class="search-result">' + (r.badge || '<span class="badge">' + esc(r.kind) + '</span>') +
-          (r.reason ? ' <span class="small muted">' + esc(r.reason) + '</span>' : '') +
-          '<h3><a href="' + esc(r.link) + '">' + highlightTerms(r.title, r.terms) + '</a></h3>' +
-          '<p class="meta">' + esc(r.sub) + '</p>' + (r.text ? '<p>' + highlightTerms(r.text, r.terms) + '</p>' : '') + '</article>';
-      }).join("");
+      var shown = groups.slice(0, 30);
+      box.innerHTML = '<p class="small muted">“' + esc(token) + '” 본문 일치 약 ' +
+        bodyState.total.toLocaleString() + '곳 · ' + groups.length + '권' +
+        (groups.length > shown.length ? ' (많이 나온 책 ' + shown.length + '권만 표시)' : '') + '</p>' +
+        shown.map(function (g, gi) {
+          return '<article class="search-result"><span class="badge">본문</span> ' +
+            '<span class="small muted">' + g.count.toLocaleString() + '곳</span>' +
+            '<h3><a href="book.html?slug=' + esc(g.book[0]) + '">' + esc(g.book[1]) + '</a> ' +
+            '<span class="small muted">' + esc(g.book[2]) + '</span></h3>' +
+            '<div class="body-hits" id="bodyHits' + gi + '"><p class="muted small">미리보기 불러오는 중…</p></div></article>';
+        }).join("");
+      /* 미리보기: 책당 최대 3문단, 화면에 가까워질 때만 장 파일을 불러온다
+         (장 파일이 커서 30권분을 한꺼번에 받으면 느리다) */
+      var fileCache = {};
+      function loadPreview(g, gi) {
+        var hits = g.hits.slice(0, 3);
+        Promise.all(hits.map(function (h) {
+          var fname = g.book[0] + "-book" + String(h.fileIdx + 1).padStart(2, "0") + ".json";
+          var url = (g.book[3] ? KO2_CHAPTER_BASE : "data/chapters/") + fname;
+          if (!fileCache[url]) fileCache[url] = getJSON(url).catch(function () { return null; });
+          return fileCache[url].then(function (d) {
+            if (!d) return "";
+            var ch = d.chapters.find(function (c) { return c.key === h.chKey; });
+            if (!ch || !ch.paragraphs[h.paraIdx]) return "";
+            var p = ch.paragraphs[h.paraIdx];
+            var link = "reader.html?book=" + encodeURIComponent(g.book[0]) +
+              "&ch=" + encodeURIComponent(h.chKey) + "&hl=1#" + encodeURIComponent(p.id);
+            return '<div class="body-hit"><a class="body-hit-link" href="' + link + '">' +
+              snippetHTML(ch.paragraphs, h.paraIdx, token) + '</a></div>';
+          });
+        })).then(function (parts) {
+          var el = document.getElementById("bodyHits" + gi);
+          if (el) el.innerHTML = parts.join("") || '<p class="muted small">미리보기를 불러오지 못했습니다.</p>';
+        });
+      }
+      if ("IntersectionObserver" in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            io.unobserve(en.target);
+            var gi = Number(en.target.id.replace("bodyHits", ""));
+            loadPreview(shown[gi], gi);
+          });
+        }, { rootMargin: "600px" });
+        shown.forEach(function (g, gi) {
+          var el = document.getElementById("bodyHits" + gi);
+          if (el) io.observe(el);
+        });
+      } else {
+        shown.forEach(loadPreview);
+      }
     }
-    if (filterBox) filterBox.addEventListener("change", renderResults);
-    if (sortSel) sortSel.addEventListener("change", renderResults);
+    function searchBody() {
+      var tokens = q.split(/\s+/).filter(function (t) { return /[가-힣]/.test(t); });
+      if (!tokens.length) {
+        bodyState = { error: "본문 검색은 한국어 단어로 할 수 있습니다." };
+        renderBodyResults();
+        return;
+      }
+      var token = tokens.sort(function (a, b) { return b.length - a.length; })[0]
+        .replace(/[^가-힣]/g, "");
+      if (!token) { bodyState = { error: "본문 검색은 한국어 단어로 할 수 있습니다." }; renderBodyResults(); return; }
+      Promise.all([
+        getJSON(SEARCH_BASE + "meta.json"),
+        getJSON(SEARCH_BASE + encodeURIComponent(token[0]) + ".json").catch(function () { return null; })
+      ]).then(function (res) {
+        var metaBooks = res[0].books, shard = res[1];
+        if (!shard) { bodyState = { token: token, total: 0, groups: [] }; renderBodyResults(); return; }
+        var ordinals = [], total = 0;
+        shard.w.forEach(function (w, i) {
+          if (w.indexOf(token) === 0) {
+            total += shard.c[i];
+            ordinals = ordinals.concat(decodePostings(shard.p[i]));
+          }
+        });
+        ordinals = Array.from(new Set(ordinals)).sort(function (a, b) { return a - b; });
+        var byBook = {};
+        ordinals.forEach(function (o) {
+          var loc = locateOrdinal(metaBooks, o);
+          if (!loc) return;
+          var slug = loc.book[0];
+          if (!byBook[slug]) byBook[slug] = { book: loc.book, count: 0, hits: [] };
+          byBook[slug].count++;
+          if (byBook[slug].hits.length < 10) byBook[slug].hits.push(loc);
+        });
+        /* 책별 총 개수는 표본 비율로 추정하지 않고 표본 내 개수로 정렬만 한다 */
+        var groups = Object.values(byBook).sort(function (a, b) { return b.count - a.count; });
+        bodyState = { token: token, total: total, groups: groups };
+        renderBodyResults();
+      }).catch(function () {
+        bodyState = { error: "본문 검색 색인을 불러오지 못했습니다." };
+        renderBodyResults();
+      });
+    }
+
     if (!q) {
       meta.textContent = "검색어를 입력해 주세요.";
-      out.innerHTML = '<div class="empty">책 제목, 저자 이름, 주제, 성경 구절, 신학 용어로 검색할 수 있습니다.</div>';
+      out.innerHTML = '<div class="empty">책 제목, 저자 이름, 본문 단어로 검색할 수 있습니다.</div>';
     } else {
       meta.textContent = "“" + q + "” 검색 중…";
-      /* 본문 전문 검색은 신국론·죄의 죽임 2권만. 나머지는 제목·저자·소개글 검색. */
-      Promise.all([
-        getJSON("data/books.json"), getJSON("data/authors.json"),
-        getJSON("data/chapters/city-of-god-book01.json"),
-        getJSON("data/chapters/mortification-of-sin-book01.json")
-      ]).then(function (res) {
-        var books = res[0], authors = res[1], chFiles = [res[2], res[3]];
+      Promise.all([getJSON("data/books.json"), getJSON("data/authors.json")]).then(function (res) {
+        var books = res[0], authors = res[1];
         var authorById = {}; authors.forEach(function (a) { authorById[a.id] = a; });
         var vars = buildVariants(q, books, authors);
         var results = [];
@@ -222,7 +368,6 @@
           else if ((b.topics || []).some(function (t) { return matchVariant(t, vars); })) { score = 60; reason = "주제 일치"; }
           else if (matchVariant(b.intro, vars)) { score = 40; reason = "소개글 일치"; }
           if (!score) return;
-          if (b.status !== "reading") score -= 50; /* 준비 중인 책은 뒤로 */
           results.push({ kind: "도서", title: b.title + " (" + b.titleKo + ")", sortKey: b.titleKo || b.title,
             sub: (a.name || "") + " · " + b.year, text: b.intro, link: "book.html?slug=" + b.slug,
             score: score, reason: reason, status: b.status, badge: KRCC.statusBadge(b), terms: vars });
@@ -235,24 +380,9 @@
             sub: a.desc, text: "", link: "books.html#" + a.id,
             score: reason === "저자 일치" ? 80 : 40, reason: reason, terms: vars });
         });
-        chFiles.forEach(function (ch) {
-          ch.chapters.forEach(function (c) {
-            c.paragraphs.forEach(function (p) {
-              var hitEn = matchVariant(p.en, vars);
-              var hitKo = p.ko ? matchVariant(p.ko, vars) : null;
-              var hitRef = (p.refs || []).some(function (r) { return matchVariant(r, vars); });
-              if (!hitEn && !hitKo && !hitRef) return;
-              var snippet = (hitKo && p.ko) ? p.ko : p.en;
-              results.push({ kind: "본문", title: ch.bookTitle + " — " + c.n + " " + c.title,
-                sortKey: ch.bookTitle,
-                sub: "문단 " + p.id, text: String(snippet).slice(0, 220) + "…",
-                link: "reader.html?book=" + ch.book + "&ch=" + c.key + "#" + p.id,
-                score: 30, reason: "본문 일치", terms: vars });
-            });
-          });
-        });
         allResults = results;
         renderResults();
+        searchBody();
       }).catch(function () {
         meta.textContent = "검색 데이터를 불러오지 못했습니다.";
         out.innerHTML = '<div class="empty">데이터 파일을 불러오는 중 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.<p><button class="btn secondary" type="button" onclick="location.reload()">다시 시도</button></p></div>';

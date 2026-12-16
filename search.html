@@ -3,11 +3,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#1e2a3a">
 <title>검색 — KR Christian Classics</title>
-<meta name="description" content="책 제목과 저자 이름으로 기독교 고전을 검색합니다.">
+<meta name="description" content="책 제목, 저자 이름, 본문 단어로 기독교 고전을 검색합니다.">
 <link rel="canonical" href="https://thercfy-hub.github.io/kr-christian-classics/search.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="검색 — KR Christian Classics">
-<meta property="og:description" content="책 제목과 저자 이름으로 기독교 고전을 검색합니다.">
+<meta property="og:description" content="책 제목, 저자 이름, 본문 단어로 기독교 고전을 검색합니다.">
 <meta property="og:site_name" content="KR Christian Classics">
 <meta property="og:url" content="https://thercfy-hub.github.io/kr-christian-classics/search.html">
 <meta property="og:image" content="https://thercfy-hub.github.io/kr-christian-classics/assets/images/og-image.png">
@@ -33,11 +33,11 @@ try{var c=JSON.parse(localStorage.getItem("krcc-settings-cache-v1")||"null");if(
 </div></header>
 <div id="siteBanner" class="site-banner" hidden></div>
 <main id="main"><div class="wrap"><section class="block"><div class="section-head"><h2>검색</h2></div>
-<p class="notice info">책 제목과 저자 이름으로 검색할 수 있습니다.</p>
-<form class="search-box" data-search role="search"><input id="searchInput" type="search" name="q" placeholder="책 제목이나 저자 이름을 입력하세요" aria-label="검색어"><button class="btn secondary" type="submit">검색</button></form>
+<p class="notice info">책 제목, 저자 이름, 본문 단어로 검색할 수 있습니다.</p>
+<form class="search-box" data-search role="search"><input id="searchInput" type="search" name="q" placeholder="책 제목, 저자 이름, 본문 단어를 입력하세요" aria-label="검색어"><button class="btn secondary" type="submit">검색</button></form>
 <p class="small">인기 검색어: <span class="chips" id="popularSearches"><a class="chip" href="search.html?q=%EC%98%A4%EC%9B%AC">오웬</a><a class="chip" href="search.html?q=%EA%B8%B0%EB%8F%84">기도</a><a class="chip" href="search.html?q=%EC%8B%A0%EA%B5%AD%EB%A1%A0">신국론</a><a class="chip" href="search.html?q=%ED%95%98%EB%82%98%EB%8B%98%EC%9D%98%20%EC%A3%BC%EA%B6%8C">하나님의 주권</a><a class="chip" href="search.html?q=%EB%A7%A8%ED%84%B4">맨턴</a></span></p>
-<p class="small muted">검색 예시: “기도” “오웬” “신국론”처럼 책 제목이나 저자 이름으로 검색해 보세요.</p>
-<div class="filters"><label><input type="checkbox" id="searchFilter"> 열람 가능만 보기</label><label>정렬 <select id="searchSort"><option value="rel">관련성순</option><option value="title">제목순</option></select></label></div>
+<p class="small muted">검색 예시: “기도” “오웬” “신국론”처럼 책 제목·저자·본문 단어로 검색해 보세요.</p>
+<div class="filters"><label>정렬 <select id="searchSort"><option value="rel">관련성순</option><option value="title">제목순</option></select></label></div>
 <p class="muted" id="searchMeta"></p><div id="searchResults"></div>
 <noscript><div class="empty"><p>검색은 자바스크립트가 켜져 있을 때 동작합니다.</p><p class="small">자바스크립트 없이 둘러보려면 <a href="books.html">저자별 도서</a> 페이지를 이용하세요.</p></div></noscript></section></div></main>
 <footer class="site-footer"><div class="wrap"><div class="cols">

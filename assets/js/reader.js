@@ -58,6 +58,8 @@
      이 항목으로 그려 도서 상세와 순번·그룹이 일치한다. */
   var bookTocAll = null;
   var tocCollapsed = {};
+  /* 성경 구절 찾기에서 온 문단 하이라이트 대상(hl=1일 때만). 목차 이동 시 해제된다. */
+  var highlightPid = params.get("hl") && location.hash ? location.hash.slice(1) : null;
   var popup = $("#fnPopup"), backdrop = $("#fnBackdrop"), lastRef = null, lastFocus = null;
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
@@ -304,12 +306,37 @@
     }
     /* Language buttons state */
     $$("[data-lang-mode]").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.langMode === mode ? "true" : "false"); });
-    /* Hash jump after render */
-    if (location.hash) { var t = $(location.hash); if (t) t.scrollIntoView(); }
+    /* Hash jump after render. 성경 구절 찾기에서 온 경우(hl=1)는 해당 문단을
+       드래그 표시처럼 하이라이트하고 화면 중앙으로 스크롤한다.
+       일반 목차 이동(hl 없음)에서는 하이라이트하지 않는다. */
+    if (location.hash) {
+      var t = document.getElementById(location.hash.slice(1));
+      if (t) {
+        if (highlightPid && t.id === highlightPid) {
+          t.classList.add("para-highlight");
+          centerHighlight();
+        } else {
+          t.scrollIntoView();
+        }
+      }
+    }
     bindFootnoteRefs();
   }
   /* 목차·이전/다음 클릭: 새로고침 없이 장을 바꾸고 장 제목으로 스크롤.
      분할 파일의 장도 loadExtra가 전부 불러온 뒤라 이미 메모리에 있다. */
+  /* 하이라이트 문단을 화면 중앙으로. 로딩 중 높이가 바뀌므로 로딩 완료 뒤에도 다시 맞춘다. */
+  function centerHighlight() {
+    if (!highlightPid) return;
+    var t = document.getElementById(highlightPid);
+    if (!t) return;
+    t.classList.add("para-highlight");
+    var r = t.getBoundingClientRect();
+    /* 긴 문단은 중앙이 아니라 시작 부분이 화면 위쪽에 오게 한다 */
+    var offset = r.height > window.innerHeight * 0.8
+      ? window.innerHeight * 0.2
+      : window.innerHeight / 2 - r.height / 2;
+    window.scrollTo({ top: window.scrollY + r.top - offset, behavior: "instant" });
+  }
   function scrollToChapterTitle() {
     var t = $("#chapterTitle");
     /* html의 smooth 스크롤과 겹치면 중간에 멈추므로 즉시 이동 */
@@ -317,6 +344,7 @@
   }
   function gotoChapter(key, push, pid) {
     if (!data || !key) return;
+    highlightPid = null;
     chKey = key;
     renderChapter();
     if (push !== false && window.history && history.pushState) {
@@ -334,6 +362,11 @@
     else scrollToChapterTitle();
   }
   document.addEventListener("click", function (e) {
+    /* 하이라이트된 문단 밖을 누르면 표시를 지운다 */
+    if (highlightPid && !(e.target.closest && e.target.closest(".para-highlight"))) {
+      highlightPid = null;
+      $$(".para-highlight").forEach(function (x) { x.classList.remove("para-highlight"); });
+    }
     var gb = e.target.closest ? e.target.closest(".toc-group-btn") : null;
     if (gb) {
       var sub = gb.nextElementSibling;
@@ -512,7 +545,8 @@
         /* 영어 병합으로 다시 그려도 읽던 위치가 어긋나지 않게 복원 */
         var y = window.scrollY;
         renderChapter();
-        window.scrollTo(0, y);
+        if (highlightPid) centerHighlight();
+        else window.scrollTo(0, y);
       }
     }).catch(function () { /* 영어 불러오기 실패 시 한국어만 표시 */ });
   }
@@ -556,6 +590,7 @@
           fillHeader(book, author);
           /* 머리말이 바뀌며 높이가 달라질 수 있어, 목차에서 들어온 경우 다시 맞춤 */
           if (wantChapterScroll && !location.hash) scrollToChapterTitle();
+          centerHighlight();
           loadExternalEnglish(book);
         }
       });

@@ -134,6 +134,9 @@ dl.facts dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .reader .chapter-title{font-family:var(--serif);font-size:1.4rem;color:var(--navy);border-bottom:1px solid var(--line);padding-bottom:.4em;margin:1.5em 0 1.2em;scroll-margin-top:124px}
 .reader p.body{font-size:var(--fs);line-height:var(--lh);text-align:justify;font-family:var(--serif);overflow-wrap:anywhere}
 .reader p.body:target{background:#fdf3d0}
+/* 성경 구절 찾기에서 이동한 문단: 드래그 선택한 것처럼 표시 */
+.reader .para-highlight{background:#fbe38e;border-radius:4px;box-shadow:0 0 0 4px #fbe38e}
+body.dark-reader .reader .para-highlight{background:#5a4a1f;box-shadow:0 0 0 4px #5a4a1f}
 .para-ko{border-left:3px solid var(--gold);background:#fbf7ec;padding:12px 16px;border-radius:0 6px 6px 0}
 .parallel{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
 .parallel .col-en,.parallel .col-ko{font-size:var(--fs);line-height:var(--lh);font-family:var(--serif)}
@@ -404,3 +407,13 @@ body.dark-reader .site-banner{background:#4a3d1a;color:#f3ead8}
 .step-grid.nums{grid-template-columns:repeat(auto-fill,minmax(52px,1fr))}
 .step-btn{font:inherit;padding:12px 8px;min-height:48px;border:1px solid var(--line);border-radius:10px;background:var(--surface,#fff);color:inherit;cursor:pointer}
 .step-btn:hover,.step-crumb:hover{border-color:var(--accent,#9a7b2d)}
+
+/* 검색: 책·저자 / 본문 섹션, 본문 미리보기 */
+.search-section{margin:26px 0 10px}
+.body-hit{border-top:1px solid #e9e1cf;padding:8px 0}
+.body-hit-link{text-decoration:none;color:inherit;display:block}
+.body-hit-link:hover .snippet-main{text-decoration:underline}
+.snippet-main{margin:4px 0;line-height:1.6}
+.snippet-ctx{margin:2px 0}
+.snippet-main mark,.search-result mark{background:#fbe38e;color:inherit;padding:0 1px;border-radius:2px}
+body.dark-reader .snippet-main mark,body.dark-reader .search-result mark{background:#5a4a1f}

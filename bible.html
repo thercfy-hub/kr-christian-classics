@@ -128,7 +128,8 @@ try{var c=JSON.parse(localStorage.getItem("krcc-settings-cache-v1")||"null");if(
   document.getElementById("wholeChapter").addEventListener("click",function(){state.verse=0;renderResults();});
  }
  function itemLink(it,pid){
-  return 'reader.html?book='+encodeURIComponent(it.slug)+'&ch='+encodeURIComponent(it.ch)+(pid?'#'+encodeURIComponent(pid):'');
+  /* hl=1: 독서 화면에서 해당 문단을 드래그 표시처럼 하이라이트한다 */
+  return 'reader.html?book='+encodeURIComponent(it.slug)+'&ch='+encodeURIComponent(it.ch)+(pid?'&hl=1#'+encodeURIComponent(pid):'');
  }
  function kindLabel(k){return k==="commentary"?"주석":"신학 글·설교";}
  function renderResults(){
