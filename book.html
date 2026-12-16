@@ -54,7 +54,7 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
  var md=document.querySelector('meta[name="description"]');if(md)md.setAttribute("content",a.name+"의 "+b.title+"("+b.titleKo+") — "+b.intro);
  document.getElementById("bookJsonLd").textContent=JSON.stringify({"@context":"https://schema.org","@type":"Book","name":b.title,"author":{"@type":"Person","name":a.name},"inLanguage":"en","datePublished":b.year});
  var langs=b.languages.length?b.languages.map(function(l){return l==="en"?"English":"한국어";}).join(", "):"없음";
- var readBtn=b.status==="reading"?'<p><a class="btn" href="reader.html?book='+b.slug+'&ch=preface">서문부터 읽기 →</a></p>':'<div class="notice"><strong>원문 열람 준비 중 / 번역 준비 중</strong><br>이 도서는 원문과 한국어 번역이 모두 준비 중입니다. 본문이 등록되는 대로 이곳에서 읽을 수 있습니다.</div>';
+ var readBtn=b.status==="reading"?'<p><a class="btn" href="reader.html?book='+b.slug+'&ch=preface">처음부터 읽기 →</a></p>':'<div class="notice"><strong>원문 열람 준비 중 / 번역 준비 중</strong><br>이 도서는 원문과 한국어 번역이 모두 준비 중입니다. 본문이 등록되는 대로 이곳에서 읽을 수 있습니다.</div>';
  var statusText=KRCC.statusLabel(b)+(KRCC.readRange(b)?" · "+KRCC.readRange(b):"");
  /* 목차 형식: 「제1권 제1장 — 제목」/「제1장 — 제목」/「작품명 제1장 — 제목」/
     주석 「창세기 1장」/설교 제목만. 순번은 표시 단계에서 붙인다. */
@@ -145,20 +145,20 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
        '<ul class="toc-sub">'+inner+'</ul></li>';
    }).join("");
  }
- var tags='';
- var refs=b.refs.length?b.refs.map(function(x){return '<a class="tag" href="bible.html?ref='+encodeURIComponent(x)+'">'+x+'</a>';}).join(""):'<span class="muted">등록된 본문에 성경 구절 참조가 아직 없습니다.</span>';
+ var tags=(b.topics||[]).map(function(x){return '<span class="tag">'+x+'</span>';}).join("");
+ var refs=b.refs.length?'<h2>관련 성경 구절</h2><p>'+b.refs.map(function(x){return '<a class="tag" href="bible.html?ref='+encodeURIComponent(x)+'">'+x+'</a>';}).join("")+'</p>':'';
  el.innerHTML='<div class="book-detail simple-detail"><div>'+
  '<h1>'+b.title+'</h1><p class="slogan" style="font-family:var(--serif);color:var(--gold)">'+b.titleKo+'</p>'+
  '<dl class="facts"><dt>저자</dt><dd><a href="books.html#'+(['jamieson','fausset','brown'].includes(b.authorId)?'jamieson-fausset-brown':b.authorId)+'">'+a.name+'</a> ('+a.nameKo+', '+a.years+')</dd>'+
  '<dt>열람 상태</dt><dd>'+statusText+'</dd>'+
  '<dt>원제</dt><dd>'+b.title+'</dd><dt>저작 연도</dt><dd>'+b.year+' ('+b.yearNote+')</dd>'+
- '<dt>번역자</dt><dd>'+(b.translator||"번역 준비 중")+'</dd>'+
+ '<dt>번역자</dt><dd>'+(b.translator||(b.languages.indexOf("ko")!==-1?"미표기":"번역 준비 중"))+'</dd>'+
  '<dt>원문 출처</dt><dd>'+b.source+'</dd><dt>판본</dt><dd>'+b.edition+'</dd>'+
  '<dt>라이선스</dt><dd>'+b.license+'</dd>'+
  '<dt>사용 언어</dt><dd>'+langs+' · 한국어: '+b.koStatus+'</dd></dl>'+
  '<h2>문헌 소개</h2><p>'+b.intro+'</p>'+readBtn+
  '<h2>목차</h2>'+(hasGroups?'<p class="toc-tools"><button type="button" class="tool-btn" id="tocCollapseAll">모두 접기</button></p>':'')+'<ul class="toc-list">'+toc+'</ul>'+
- '<h2>관련 주제</h2><p>'+tags+'</p><h2>관련 성경 구절</h2><p>'+refs+'</p></div></div>';
+ (tags?'<h2>관련 주제</h2><p>'+tags+'</p>':'')+refs+'</div></div>';
  /* 그룹 헤더 클릭: 접기/펼치기 */
  el.querySelectorAll(".toc-group-btn").forEach(function(btn){
    btn.addEventListener("click",function(){
