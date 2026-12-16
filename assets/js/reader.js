@@ -54,6 +54,10 @@
      pid(문단 앵커)를 가지면 독서 목차도 그 항목으로 보여준다.
      본문 이동(이전/다음)은 쪽 청크 단위를 유지한다. */
   var bookToc = null;
+  /* books.json 전체 목차(그룹 정보 g/g2 포함). 장 파일과 1:1이면 독서 목차도
+     이 항목으로 그려 도서 상세와 순번·그룹이 일치한다. */
+  var bookTocAll = null;
+  var tocCollapsed = {};
   var popup = $("#fnPopup"), backdrop = $("#fnBackdrop"), lastRef = null, lastFocus = null;
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
@@ -156,25 +160,81 @@
     $("#positionLabel").textContent = (data.volumeLabel ? data.volumeLabel + " · " : "") + (vIdx + 1) + " / " + visible.length + (data.excerptNote ? " (" + data.excerptNote + ")" : "");
     var body = $("#chapterBody");
     body.innerHTML = current.paragraphs.map(paraHTML).join("");
-    /* TOC — 클릭하면 새로고침 없이 해당 장으로 이동한다(data-ch). */
+    /* TOC — 클릭하면 새로고침 없이 해당 장으로 이동한다(data-ch).
+       2단계 목차: 표제가 바뀌는 지점이 그룹 경계(books.json toc의 g/g2).
+       그룹 헤더를 누르면 접히고, 순번은 장 항목에만 붙는다. */
     var toc = $("#tocList");
+    function stripGroup(t) {
+      var n = (t.n || "").trim();
+      if (t.g && n.indexOf(t.g + " ") === 0) n = n.slice(t.g.length + 1);
+      if (t.g2 && n.indexOf(t.g2 + " ") === 0) n = n.slice(t.g2.length + 1);
+      if (n.indexOf("· ") === 0) n = n.slice(2);
+      return n;
+    }
+    var tocItems = null;
     if (bookToc && bookToc.length) {
       /* 장 단위 목차: 현재 쪽이 속한 항목을 표시한다. */
       var curEntry = -1;
       bookToc.forEach(function (t, i) { if (t.chi <= idx) curEntry = i; });
-      toc.innerHTML = bookToc.map(function (t, i) {
+      tocItems = bookToc.map(function (t, i) {
         var target = chs[t.chi];
-        if (!target) return "";
-        var cur = i === curEntry;
-        return '<li><a href="reader.html?book=' + bookSlug + '&ch=' + target.key + (t.pid ? '#' + t.pid : '') + '" data-ch="' + target.key + '"' + (t.pid ? ' data-pid="' + t.pid + '"' : '') + (cur ? ' aria-current="true"' : '') + '>' + (i + 1) + '. ' + esc(tocLabel(t.n, t.title, true)) + '</a></li>';
-      }).join("") + (data.nextNote ? '<li><a class="disabled" href="#" onclick="return false" aria-disabled="true">' + esc(data.nextNote) + '</a></li>' : "");
+        if (!target) return null;
+        return { g: t.g || null, g2: t.g2 || null, key: target.key, pid: t.pid || null,
+                 cur: i === curEntry, label: tocLabel(stripGroup(t), t.title, true) };
+      }).filter(Boolean);
+    } else if (bookTocAll && bookTocAll.length === chs.length) {
+      tocItems = bookTocAll.map(function (t, i) {
+        if (t.empty) return null;
+        return { g: t.g || null, g2: t.g2 || null, key: chs[i].key, pid: null,
+                 cur: i === idx, label: tocLabel(stripGroup(t), t.title, true) };
+      }).filter(Boolean);
     } else {
-      toc.innerHTML = visible.map(function (c, i) {
-        var cur = c.key === current.key;
-        /* 목차 순번은 표시 단계에서 붙인다(데이터 라벨에는 넣지 않음). */
-        return '<li><a href="reader.html?book=' + bookSlug + '&ch=' + c.key + '" data-ch="' + c.key + '"' + (cur ? ' aria-current="true"' : '') + '>' + (i + 1) + '. ' + esc(chapterLabel(c, true)) + '</a></li>';
-      }).join("") + (data.nextNote ? '<li><a class="disabled" href="#" onclick="return false" aria-disabled="true">' + esc(data.nextNote) + '</a></li>' : "");
+      tocItems = visible.map(function (c) {
+        return { g: null, g2: null, key: c.key, pid: null,
+                 cur: c.key === current.key, label: chapterLabel(c, true) };
+      });
     }
+    tocItems.forEach(function (x, i) {
+      x.html = '<li><a href="reader.html?book=' + bookSlug + '&ch=' + x.key + (x.pid ? '#' + x.pid : '') + '" data-ch="' + x.key + '"' + (x.pid ? ' data-pid="' + x.pid + '"' : '') + (x.cur ? ' aria-current="true"' : '') + '>' + (i + 1) + '. ' + esc(x.label) + '</a></li>';
+    });
+    var hasGroups = tocItems.some(function (x) { return x.g; });
+    var tools = $("#tocTools");
+    if (tools) tools.hidden = !hasGroups;
+    if (!hasGroups) {
+      toc.innerHTML = tocItems.map(function (x) { return x.html; }).join("");
+    } else {
+      var runs = [];
+      tocItems.forEach(function (x) {
+        var last = runs[runs.length - 1];
+        if (last && last.g === x.g) last.items.push(x);
+        else runs.push({ g: x.g, items: [x] });
+      });
+      var gi = 0;
+      toc.innerHTML = runs.map(function (r) {
+        if (!r.g) return r.items.map(function (x) { return x.html; }).join("");
+        gi++;
+        var outerGi = gi;
+        var subs = [];
+        r.items.forEach(function (x) {
+          var last = subs[subs.length - 1];
+          if (last && last.g2 === x.g2) last.items.push(x);
+          else subs.push({ g2: x.g2, items: [x] });
+        });
+        var inner = subs.map(function (s) {
+          if (!s.g2) return s.items.map(function (x) { return x.html; }).join("");
+          gi++;
+          var open2 = !tocCollapsed[gi];
+          return '<li class="toc-group toc-group2"><button type="button" class="toc-group-btn" aria-expanded="' + open2 + '" data-toc-group="' + gi + '">' + esc(s.g2) + ' <span class="toc-count">' + s.items.length + '</span></button>' +
+            '<ul class="toc-sub"' + (open2 ? "" : " hidden") + '>' + s.items.map(function (x) { return x.html; }).join("") + '</ul></li>';
+        }).join("");
+        var open = !tocCollapsed[outerGi];
+        /* 현재 읽는 항목이 든 그룹은 접혀 있어도 펼쳐서 보여준다. */
+        if (r.items.some(function (x) { return x.cur; })) open = true;
+        return '<li class="toc-group"><button type="button" class="toc-group-btn" aria-expanded="' + open + '" data-toc-group="' + outerGi + '">' + esc(r.g) + ' <span class="toc-count">' + r.items.length + '</span></button>' +
+          '<ul class="toc-sub"' + (open ? "" : " hidden") + '>' + inner + '</ul></li>';
+      }).join("");
+    }
+    if (data.nextNote) toc.innerHTML += '<li><a class="disabled" href="#" onclick="return false" aria-disabled="true">' + esc(data.nextNote) + '</a></li>';
     /* 현재 장이 목차 안에서 보이도록 목차 상자만 스크롤(페이지 스크롤 금지) */
     var curLink = toc.querySelector('a[aria-current="true"]');
     var sidebar = $("#tocSidebar");
@@ -230,10 +290,29 @@
     else scrollToChapterTitle();
   }
   document.addEventListener("click", function (e) {
+    var gb = e.target.closest ? e.target.closest(".toc-group-btn") : null;
+    if (gb) {
+      var sub = gb.nextElementSibling;
+      var open = gb.getAttribute("aria-expanded") === "true";
+      gb.setAttribute("aria-expanded", open ? "false" : "true");
+      if (sub) sub.hidden = open;
+      tocCollapsed[gb.dataset.tocGroup] = open;
+      return;
+    }
     var a = e.target.closest ? e.target.closest("a[data-ch]") : null;
     if (!a || !data) return;
     e.preventDefault();
     gotoChapter(a.dataset.ch, true, a.dataset.pid || null);
+  });
+  bind("#tocCollapseAll", function () {
+    var btn = $("#tocCollapseAll");
+    var collapse = btn.textContent === "모두 접기";
+    $$(".toc-group-btn").forEach(function (b) {
+      b.setAttribute("aria-expanded", collapse ? "false" : "true");
+      if (b.nextElementSibling) b.nextElementSibling.hidden = collapse;
+      tocCollapsed[b.dataset.tocGroup] = collapse;
+    });
+    btn.textContent = collapse ? "모두 펼치기" : "모두 접기";
   });
   window.addEventListener("popstate", function () {
     var p = new URLSearchParams(location.search);
@@ -406,6 +485,7 @@
         }).catch(function () { return [null, null]; });
   bookInfoPromise.then(function (info) {
     var book = info[0], author = info[1];
+    if (book && book.toc) bookTocAll = book.toc;
     if (book && book.toc && book.toc.some(function (t) { return typeof t.chi === "number"; })) {
       bookToc = book.toc.filter(function (t) { return !t.empty && typeof t.chi === "number"; });
     }

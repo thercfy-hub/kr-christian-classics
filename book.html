@@ -65,14 +65,57 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
  /* 목차 순번은 표시 단계에서 붙인다(데이터 라벨에는 넣지 않음).
     본문 문단이 없는 빈 항목(empty)은 목차에서 숨기고 순번도 건너뛴다.
     링크의 chi는 원래 장 순서 번호를 그대로 쓴다. */
+ /* 2단계 목차: 표제(작품명·권·성경책)가 바뀌는 지점이 그룹 경계다.
+    그룹 정보는 books.json toc 항목의 g(그룹)/g2(권 등 하위 그룹)에 있다.
+    같은 이름이 뒤에 다시 나와도 합치지 않고 별도 그룹으로 둔다. */
+ var stripGroup=function(t){var n=(t.n||"").trim();
+   if(t.g&&n.indexOf(t.g+" ")===0)n=n.slice(t.g.length+1);
+   if(t.g2&&n.indexOf(t.g2+" ")===0)n=n.slice(t.g2.length+1);
+   if(n.indexOf("· ")===0)n=n.slice(2);
+   return n;};
  var tocNum=0;
- var toc=b.toc.map(function(t,i){if(t.empty)return '';tocNum++;var num=tocNum+'. ';
-   /* 장 단위 목차 항목은 chi(쪽 청크 순서)와 pid(문단 앵커)를 따로 가진다. */
+ var tocItems=b.toc.map(function(t,i){if(t.empty)return null;tocNum++;
    var chi=(typeof t.chi==="number")?t.chi:i;
    var hash=t.pid?'#'+t.pid:'';
-   return t.ready&&b.status==="reading"
-   ? '<li><a href="reader.html?book='+b.slug+'&chi='+chi+hash+'">'+num+tocLabel(t.n,t.title)+'</a></li>'
-   : '<li>'+num+tocLabel(t.n,t.title)+(t.ready?'':' <em class="prep-mark">준비 중</em>')+'</li>';}).join("");
+   var label=tocNum+'. '+tocLabel(stripGroup(t),t.title);
+   var html=t.ready&&b.status==="reading"
+   ? '<li><a href="reader.html?book='+b.slug+'&chi='+chi+hash+'">'+label+'</a></li>'
+   : '<li>'+label+(t.ready?'':' <em class="prep-mark">준비 중</em>')+'</li>';
+   return {g:t.g||null,g2:t.g2||null,html:html};}).filter(Boolean);
+ var hasGroups=tocItems.some(function(x){return x.g;});
+ var toc="";
+ if(!hasGroups){
+   toc=tocItems.map(function(x){return x.html;}).join("");
+ }else{
+   /* 연속 구간으로 묶어 그룹 헤더 + 들여쓰기. 순번은 장 항목에만 붙는다. */
+   var runs=[];
+   tocItems.forEach(function(x){
+     var last=runs[runs.length-1];
+     if(last&&last.g===x.g)last.items.push(x);
+     else runs.push({g:x.g,items:[x]});
+   });
+   var gi=0;
+   toc=runs.map(function(r){
+     if(!r.g)return r.items.map(function(x){return x.html;}).join("");
+     gi++;
+     var outerGi=gi;
+     /* 권(g2)이 있으면 그룹 안에서 한 번 더 묶는다(예: 고백록 > 제2권). */
+     var subs=[];
+     r.items.forEach(function(x){
+       var last=subs[subs.length-1];
+       if(last&&last.g2===x.g2)last.items.push(x);
+       else subs.push({g2:x.g2,items:[x]});
+     });
+     var inner=subs.map(function(s){
+       if(!s.g2)return s.items.map(function(x){return x.html;}).join("");
+       gi++;
+       return '<li class="toc-group toc-group2"><button type="button" class="toc-group-btn" aria-expanded="true" data-toc-group="'+gi+'">'+s.g2+' <span class="toc-count">'+s.items.length+'</span></button>'+
+         '<ul class="toc-sub">'+s.items.map(function(x){return x.html;}).join("")+'</ul></li>';
+     }).join("");
+     return '<li class="toc-group"><button type="button" class="toc-group-btn" aria-expanded="true" data-toc-group="'+outerGi+'">'+r.g+' <span class="toc-count">'+r.items.length+'</span></button>'+
+       '<ul class="toc-sub">'+inner+'</ul></li>';
+   }).join("");
+ }
  var tags='';
  var refs=b.refs.length?b.refs.map(function(x){return '<a class="tag" href="bible.html?ref='+encodeURIComponent(x)+'">'+x+'</a>';}).join(""):'<span class="muted">등록된 본문에 성경 구절 참조가 아직 없습니다.</span>';
  el.innerHTML='<div class="book-detail simple-detail"><div>'+
@@ -85,8 +128,26 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
  '<dt>라이선스</dt><dd>'+b.license+'</dd>'+
  '<dt>사용 언어</dt><dd>'+langs+' · 한국어: '+b.koStatus+'</dd></dl>'+
  '<h2>문헌 소개</h2><p>'+b.intro+'</p>'+readBtn+
- '<h2>목차</h2><ul class="toc-list">'+toc+'</ul>'+
+ '<h2>목차</h2>'+(hasGroups?'<p class="toc-tools"><button type="button" class="tool-btn" id="tocCollapseAll">모두 접기</button></p>':'')+'<ul class="toc-list">'+toc+'</ul>'+
  '<h2>관련 주제</h2><p>'+tags+'</p><h2>관련 성경 구절</h2><p>'+refs+'</p></div></div>';
+ /* 그룹 헤더 클릭: 접기/펼치기 */
+ el.querySelectorAll(".toc-group-btn").forEach(function(btn){
+   btn.addEventListener("click",function(){
+     var sub=btn.nextElementSibling;
+     var open=btn.getAttribute("aria-expanded")==="true";
+     btn.setAttribute("aria-expanded",open?"false":"true");
+     if(sub)sub.hidden=open;
+   });
+ });
+ var collapseAll=document.getElementById("tocCollapseAll");
+ if(collapseAll)collapseAll.addEventListener("click",function(){
+   var collapse=collapseAll.textContent==="모두 접기";
+   el.querySelectorAll(".toc-group-btn").forEach(function(btn){
+     btn.setAttribute("aria-expanded",collapse?"false":"true");
+     if(btn.nextElementSibling)btn.nextElementSibling.hidden=collapse;
+   });
+   collapseAll.textContent=collapse?"모두 펼치기":"모두 접기";
+ });
 });
 </script>
 </body></html>

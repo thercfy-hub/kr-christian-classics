@@ -98,6 +98,17 @@ dl.facts dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .toc-list{list-style:none;padding:0}
 .toc-list li{padding:.5em 0;border-bottom:1px solid var(--line)}
 .toc-list a{text-decoration:none}
+/* 2단계 목차: 그룹 헤더(작품명·권·성경책) + 들여쓴 장 항목 */
+.toc-tools{margin:.2em 0 .6em}
+.toc-list li.toc-group,.toc-sidebar li.toc-group{padding:0;border-bottom:0}
+.toc-group-btn{display:flex;width:100%;align-items:center;gap:.5em;background:var(--surface-2);border:0;border-bottom:1px solid var(--line);padding:.55em .6em;font:inherit;font-weight:700;color:var(--navy);text-align:left;cursor:pointer;min-height:44px}
+.toc-group-btn::before{content:"▾";font-size:.8em;color:var(--gold-text)}
+.toc-group-btn[aria-expanded="false"]::before{content:"▸"}
+.toc-count{font-size:.8em;font-weight:400;color:var(--ink-faint)}
+.toc-sub{list-style:none;padding:0 0 0 1.1em;margin:0}
+.toc-group2>.toc-group-btn{background:none;font-weight:600}
+.toc-sidebar .toc-sub{padding-left:.9em}
+.toc-sidebar .toc-group-btn{border-radius:4px}
 .tag{display:inline-block;background:var(--surface-2);border-radius:4px;padding:.25em .7em;margin:0 .4em .4em 0;font-size:.88rem;text-decoration:none}
 .tag:hover{border:1px solid var(--gold)}
 
