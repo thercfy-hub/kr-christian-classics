@@ -8,7 +8,7 @@
   --accent:#1e2a3a; --danger:#8a2f2f;
   --serif:"Noto Serif KR","Georgia","Times New Roman",serif;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR","Malgun Gothic",sans-serif;
-  --read-w:680px; --fs:1.06rem; --lh:1.9;
+  --read-w:720px; --fs:1.06rem; --lh:1.9;
   /* 사이트 설정(data/site-settings.json)이 바꾸는 값. 기본값은 현재 디자인과 동일 */
   --base-fs:16px; --hero-top:#24344a; --gold-hover:#85681f;
 }
@@ -209,6 +209,7 @@ body.dark-reader .toc-sidebar a:hover{background:#33332e}
   .site-footer .cols{grid-template-columns:1fr}
 }
 @media (max-width:768px){
+  .wrap{padding:0 16px}
   .menu-toggle{display:block;margin-left:auto}
   .main-nav{display:none;flex-direction:column;position:absolute;top:64px;left:0;right:0;background:var(--navy);padding:10px 20px 16px}
   .main-nav.open{display:flex}
@@ -219,10 +220,8 @@ body.dark-reader .toc-sidebar a:hover{background:#33332e}
   .hero h1{font-size:1.7rem}
   .header-inner{flex-wrap:wrap}
   .parallel{grid-template-columns:1fr}
-  /* footnote bottom sheet */
-  .fn-popup{left:0 !important;right:0;top:auto !important;bottom:0;width:100%;max-width:100%;
-    max-height:70vh;border-radius:14px 14px 0 0;border-bottom:0}
-  .fn-popup::before{content:"";display:block;width:44px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 10px}
+  /* 각주 팝업: 누른 자리 옆 작은 창 (위치는 JS가 화면 안에 맞춤) */
+  .fn-popup{width:min(340px,calc(100vw - 16px));max-width:calc(100vw - 16px);max-height:55vh}
   body{font-size:calc(var(--base-fs) + 1px)}
 }
 

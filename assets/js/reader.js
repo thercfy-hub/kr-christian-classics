@@ -515,8 +515,8 @@
     return p;
   }
 
-  /* ---------- 각주 펼치기 ----------
-     표시를 누르면 문단 바로 아래에 각주가 펼쳐지고, 다시 누르면 접힌다. */
+  /* ---------- 각주 팝업 ----------
+     표시를 누르면 누른 자리 옆에 작은 창으로 뜨고, 밖을 누르면 닫힌다. */
   function footnoteTextFor(btn) {
     var key = btn.dataset.fnkey || "";
     if (key.indexOf("structured:") === 0) {
@@ -528,31 +528,41 @@
     var lang = btn.dataset.lang || "ko";
     return { n: t.n, text: (lang === "en" ? t.en : t.ko) || t.ko || t.en || "" };
   }
+  var openFnBtn = null;
+  function closeFootnotePopup() {
+    if (popup) popup.hidden = true;
+    if (backdrop) backdrop.hidden = true;
+    if (openFnBtn) openFnBtn.setAttribute("aria-expanded", "false");
+    openFnBtn = null;
+  }
   function toggleFootnote(btn) {
-    var host = btn.closest(".parallel") || btn.closest("p.body");
-    if (!host) return;
-    var key = btn.dataset.fnkey;
-    var box = null;
-    var sib = host.nextElementSibling;
-    while (sib && sib.classList && sib.classList.contains("fn-inline")) {
-      if (sib.dataset.fnkey === key) { box = sib; break; }
-      sib = sib.nextElementSibling;
-    }
-    if (box) {
-      box.hidden = !box.hidden;
-      btn.setAttribute("aria-expanded", box.hidden ? "false" : "true");
-      return;
-    }
+    if (openFnBtn === btn && popup && !popup.hidden) { closeFootnotePopup(); return; }
     var f = footnoteTextFor(btn);
-    if (!f) return;
-    box = document.createElement("div");
-    box.className = "fn-inline";
-    box.dataset.fnkey = key;
-    box.innerHTML = '<span class="fn-inline-num">각주 ' + f.n + '.</span> ' +
-      esc(f.text).replace(/\n/g, "<br>");
-    host.parentNode.insertBefore(box, host.nextSibling);
+    if (!f || !popup) return;
+    closeFootnotePopup();
+    $("#fnNumber").textContent = "각주 " + f.n;
+    $("#fnText").innerHTML = esc(f.text).replace(/\n/g, "<br>");
+    popup.hidden = false;
+    if (backdrop) backdrop.hidden = false;
+    /* 누른 자리 옆에 띄우되 화면 밖으로 나가지 않게 위치를 맞춘다 */
+    var r = btn.getBoundingClientRect();
+    var pw = popup.offsetWidth, ph = popup.offsetHeight;
+    var left = Math.min(Math.max(8, r.left), window.innerWidth - pw - 8);
+    var top = r.bottom + 8;
+    if (top + ph > window.innerHeight - 8) top = Math.max(8, r.top - ph - 8);
+    popup.style.left = left + "px";
+    popup.style.top = top + "px";
+    openFnBtn = btn;
     btn.setAttribute("aria-expanded", "true");
   }
+  if (backdrop) backdrop.addEventListener("click", closeFootnotePopup);
+  var fnClose = $("#fnClose");
+  if (fnClose) fnClose.addEventListener("click", closeFootnotePopup);
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") closeFootnotePopup();
+  });
+  var fnViewAll = $("#fnViewAll");
+  if (fnViewAll) fnViewAll.addEventListener("click", function () { closeFootnotePopup(); });
   function bindFootnoteRefs() {
     $$(".fn-ref").forEach(function (b) {
       b.addEventListener("click", function (e) {

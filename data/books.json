@@ -21948,12 +21948,13 @@
     "g2": "제5권"
    },
    {
-    "n": "제5권 제26장",
+    "n": "5-26",
     "title": "테오도시우스 아우구스투스의 믿음과 경건에 관하여",
     "ready": true,
     "g": "제5권",
     "chi": 14,
-    "pid": "augustine-city-of-god-korean-p00799"
+    "pid": "augustine-city-of-god-korean-p00799",
+    "g2": "제5권"
    },
    {
     "n": "6-1",
@@ -24746,12 +24747,13 @@
     "g2": "제17권"
    },
    {
-    "n": "제17권 제4장",
+    "n": "17-4",
     "title": "이스라엘 왕국과 제사장 직분의 예표된 변화에 관하여, 그리고 사무엘의 어머니 한나가 교회를 인격화하여 예언한 것들에 관하여",
     "ready": true,
     "g": "제17권",
     "chi": 46,
-    "pid": "augustine-city-of-god-korean-p02425"
+    "pid": "augustine-city-of-god-korean-p02425",
+    "g2": "제17권"
    },
    {
     "n": "17-5",
@@ -25411,12 +25413,13 @@
     "g2": "제18권"
    },
    {
-    "n": "제18권 제54장",
+    "n": "18-54",
     "title": "이교도들의 매우 어리석은 거짓말에 관하여, 그리스도교가 삼백예순다섯 해를 넘어 지속되지 않으리라고 꾸며내는 것",
     "ready": true,
     "g": "제18권",
     "chi": 64,
-    "pid": "augustine-city-of-god-korean-p02782"
+    "pid": "augustine-city-of-god-korean-p02782",
+    "g2": "제18권"
    },
    {
     "n": "19-1",
@@ -26148,12 +26151,13 @@
     "g2": "제21권"
    },
    {
-    "n": "제21권 제24장",
+    "n": "21-24",
     "title": "하나님의 심판에서 모든 피고인들이 성도들의 기도들의 덕으로 말미암아 아껴지리라고 상상하는 자들에 반대하여",
     "ready": true,
     "g": "제21권",
     "chi": 75,
-    "pid": "augustine-city-of-god-korean-p03471"
+    "pid": "augustine-city-of-god-korean-p03471",
+    "g2": "제21권"
    },
    {
     "n": "21-25",
@@ -26165,12 +26169,13 @@
     "g2": "제21권"
    },
    {
-    "n": "제21권 제26장",
+    "n": "21-26",
     "title": "그리스도를 기초로 삼는 것이 무엇이며, 불로 말미암는 것처럼 구원이 약속된 자들이 누구인지에 관하여",
     "ready": true,
     "g": "제21권",
     "chi": 76,
-    "pid": "augustine-city-of-god-korean-p03508"
+    "pid": "augustine-city-of-god-korean-p03508",
+    "g2": "제21권"
    },
    {
     "n": "21-27",
@@ -26389,12 +26394,13 @@
     "g2": "제22권"
    },
    {
-    "n": "제22권 제24장",
+    "n": "22-24",
     "title": "저주에 노출되었을지라도, 창조주께서 이 생애를 가득 채우신 복들에 관하여",
     "ready": true,
     "g": "제22권",
     "chi": 81,
-    "pid": "augustine-city-of-god-korean-p03696"
+    "pid": "augustine-city-of-god-korean-p03696",
+    "g2": "제22권"
    },
    {
     "n": "22-25",
@@ -26433,20 +26439,22 @@
     "g2": "제22권"
    },
    {
-    "n": "제22권 제29장",
+    "n": "22-29",
     "title": "복된 비전에 관하여",
     "ready": true,
     "g": "제22권",
     "chi": 83,
-    "pid": "augustine-city-of-god-korean-p03721"
+    "pid": "augustine-city-of-god-korean-p03721",
+    "g2": "제22권"
    },
    {
-    "n": "제22권 제30장",
+    "n": "22-30",
     "title": "하나님의 도성의 영원한 행복과, 영원한 안식일에 관하여",
     "ready": true,
     "g": "제22권",
     "chi": 84,
-    "pid": "augustine-city-of-god-korean-p03749"
+    "pid": "augustine-city-of-god-korean-p03749",
+    "g2": "제22권"
    }
   ],
   "topics": [
@@ -30766,12 +30774,13 @@
     "g2": "제4권"
    },
    {
-    "n": "제4권 제21장",
+    "n": "4-21",
     "title": "",
     "ready": true,
     "g": "제4권",
     "chi": 6,
-    "pid": "augustine-on-christian-doctrine-in-four-books-de-doctrina-p00394"
+    "pid": "augustine-on-christian-doctrine-in-four-books-de-doctrina-p00394",
+    "g2": "제4권"
    },
    {
     "n": "4-22",
@@ -30898,7 +30907,7 @@
     "pid": "augustine-npnf1-01-the-confessions-and-letters-of-st-augustine-p00001"
    },
    {
-    "n": "서문 제2장",
+    "n": "2",
     "title": "성 어거스틴의 생애 개요",
     "ready": true,
     "g": "서문",
@@ -30906,7 +30915,7 @@
     "pid": "augustine-npnf1-01-the-confessions-and-letters-of-st-augustine-p00067"
    },
    {
-    "n": "서문 제3장",
+    "n": "3",
     "title": "성 어거스틴에 대한 평가",
     "ready": true,
     "g": "서문",
@@ -30914,7 +30923,7 @@
     "pid": "augustine-npnf1-01-the-confessions-and-letters-of-st-augustine-p00102"
    },
    {
-    "n": "서문 제4장",
+    "n": "4",
     "title": "성 어거스틴의 저작들",
     "ready": true,
     "g": "서문",
@@ -30922,7 +30931,7 @@
     "pid": "augustine-npnf1-01-the-confessions-and-letters-of-st-augustine-p00116"
    },
    {
-    "n": "서문 제5장",
+    "n": "5",
     "title": "성 어거스틴이 후세에 끼친 영향, 그리고 가톨릭주의 및 개신교와의 관계",
     "ready": true,
     "g": "서문",
@@ -33449,7 +33458,7 @@
     "g2": "주후 392년"
    },
    {
-    "n": "제4장",
+    "n": "4",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -33683,7 +33692,7 @@
     "g2": "주후 404년"
    },
    {
-    "n": "제3장",
+    "n": "3",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -33715,7 +33724,7 @@
     "g": "서신"
    },
    {
-    "n": "제7장",
+    "n": "7",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -33723,7 +33732,7 @@
     "pid": "augustine-npnf1-01-the-confessions-and-letters-of-st-augustine-p03672"
    },
    {
-    "n": "제2장",
+    "n": "2",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -33755,7 +33764,7 @@
     "pid": "augustine-npnf1-01-the-confessions-and-letters-of-st-augustine-p03860"
    },
    {
-    "n": "제9장",
+    "n": "9",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -33764,7 +33773,7 @@
     "g2": "주후 408년"
    },
    {
-    "n": "제10장",
+    "n": "10",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -33800,7 +33809,7 @@
     "g2": "주후 408년"
    },
    {
-    "n": "제4장",
+    "n": "4",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -33809,7 +33818,7 @@
     "g2": "주후 409년"
    },
    {
-    "n": "제1장",
+    "n": "1",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -33818,7 +33827,7 @@
     "g2": "디오스코루스에게 보낸 서신"
    },
    {
-    "n": "제2장",
+    "n": "2",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -33827,7 +33836,7 @@
     "g2": "디오스코루스에게 보낸 서신"
    },
    {
-    "n": "제3장",
+    "n": "3",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -33836,7 +33845,7 @@
     "g2": "디오스코루스에게 보낸 서신"
    },
    {
-    "n": "제4장",
+    "n": "4",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -33845,7 +33854,7 @@
     "g2": "디오스코루스에게 보낸 서신"
    },
    {
-    "n": "제5장",
+    "n": "5",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -34025,7 +34034,7 @@
     "g2": "주후 412년"
    },
    {
-    "n": "제1장",
+    "n": "1",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -34087,7 +34096,7 @@
     "g2": "어거스틴 주교가 에보디우스 주교에게 보냄"
    },
    {
-    "n": "제2장",
+    "n": "2",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -34105,7 +34114,7 @@
     "g2": "주후 416년"
    },
    {
-    "n": "제2장",
+    "n": "2",
     "title": "",
     "ready": true,
     "g": "서신",
@@ -34876,12 +34885,13 @@
     "g2": "제3권"
    },
    {
-    "n": "제3권 제17장",
+    "n": "3-17",
     "title": "집정관직의 시작 뒤에 로마 공화국을 괴롭힌 재난들과 로마의 신들의 불개입에 대하여",
     "ready": true,
     "g": "제3권",
     "chi": 14,
-    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p00465"
+    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p00465",
+    "g2": "제3권"
    },
    {
     "n": "3-18",
@@ -35541,12 +35551,13 @@
     "g2": "제5권"
    },
    {
-    "n": "제5권 제26장",
+    "n": "5-26",
     "title": "테오도시우스 아우구스투스의 믿음과 경건에 대하여",
     "ready": true,
     "g": "제5권",
     "chi": 25,
-    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p00775"
+    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p00775",
+    "g2": "제5권"
    },
    {
     "n": "6-1",
@@ -38960,20 +38971,22 @@
     "g2": "제18권"
    },
    {
-    "n": "제18권 제54장",
+    "n": "18-54",
     "title": "이교도들의 매우 어리석은 거짓말에 관하여, 그리스도교 종교가 삼백육십오 년을 넘어 지속되지 않으리라고 꾸미는 것에 관하여",
     "ready": true,
     "g": "제18권",
     "chi": 93,
-    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p02303"
+    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p02303",
+    "g2": "제18권"
    },
    {
-    "n": "제19권 제1장",
+    "n": "19-1",
     "title": "바로가 최고의 선에 관한 다양한 의견들로 말미암아 철학의 이백팔십팔 가지 다른 종파들이 형성될 수 있음을 밝혀냈다는 것에 관하여",
     "ready": true,
     "g": "제19권",
     "chi": 94,
-    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p02308"
+    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p02308",
+    "g2": "제19권"
    },
    {
     "n": "19-2",
@@ -39696,12 +39709,13 @@
     "g2": "제21권"
    },
    {
-    "n": "제21권 제24장",
+    "n": "21-24",
     "title": "하나님의 심판 안에서 모든 고발받는 자들이 성도들의 기도들의 덕으로 아끼심을 받으리라고 상상하는 자들에 대항하여",
     "ready": true,
     "g": "제21권",
     "chi": 105,
-    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p02579"
+    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p02579",
+    "g2": "제21권"
    },
    {
     "n": "21-25",
@@ -39713,12 +39727,13 @@
     "g2": "제21권"
    },
    {
-    "n": "제21권 제26장",
+    "n": "21-26",
     "title": "그리스도를 기초로 가진다는 것이 무엇이며, 불로 말미암아 구원이 약속된 자들이 누구인가에 관하여",
     "ready": true,
     "g": "제21권",
     "chi": 106,
-    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p02591"
+    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p02591",
+    "g2": "제21권"
    },
    {
     "n": "21-27",
@@ -39937,12 +39952,13 @@
     "g2": "제22권"
    },
    {
-    "n": "제22권 제24장",
+    "n": "22-24",
     "title": "저주를 받을지라도 창조주께서 이 생애를 채우신 복들에 관하여",
     "ready": true,
     "g": "제22권",
     "chi": 112,
-    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p02694"
+    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p02694",
+    "g2": "제22권"
    },
    {
     "n": "22-25",
@@ -39981,20 +39997,22 @@
     "g2": "제22권"
    },
    {
-    "n": "제22권 제29장",
+    "n": "22-29",
     "title": "복된 이상에 관하여",
     "ready": true,
     "g": "제22권",
     "chi": 114,
-    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p02708"
+    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p02708",
+    "g2": "제22권"
    },
    {
-    "n": "제22권 제30장",
+    "n": "22-30",
     "title": "하나님의 도성의 영원한 행복과 영원한 안식에 관하여",
     "ready": true,
     "g": "제22권",
     "chi": 115,
-    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p02715"
+    "pid": "augustine-npnf1-02-st-augustine-city-of-god-and-christian-doctrine-p02715",
+    "g2": "제22권"
    },
    {
     "n": "서문",
@@ -41398,6 +41416,15 @@
     "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00098"
    },
    {
+    "n": "1-1",
+    "title": "이 저작은 이성의 오용으로 삼위일체 신앙을 궤변적으로 공격하는 자들에 반대하여 쓰였다. 하나님에 관하여 논쟁하는 자들은 세 가지 원인으로 오류에 빠진다. 성경은 거짓된 것을 제거하면서 우리를 점진적으로 신적 사물들로 이끈다. 참된 불멸이 무엇인가. 우리는 신적 사물들을 파악할 수 있게 되도록 신앙으로 양육받는다",
+    "ready": true,
+    "chi": 1,
+    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00113",
+    "g": "제1권",
+    "g2": "제1권"
+   },
+   {
     "n": "1-2",
     "title": "이 저작이 삼위일체에 관하여 어떻게 논술하고자 하는가",
     "ready": true,
@@ -41407,28 +41434,76 @@
     "g2": "제1권"
    },
    {
-    "n": "제1권 제4장",
+    "n": "1-3",
+    "title": "어거스틴이 독자들에게 요청하는 것. 이해가 둔한 독자들의 오류는 저자에게 돌려서는 안 된다",
+    "ready": true,
+    "chi": 1,
+    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00132",
+    "g": "제1권",
+    "g2": "제1권"
+   },
+   {
+    "n": "1-4",
     "title": "삼위일체에 관한 가톨릭 신앙의 교리가 무엇인가",
     "ready": true,
     "g": "제1권",
     "chi": 2,
-    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00139"
+    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00139",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제7장",
+    "n": "1-5",
+    "title": "삼위일체에 관한 난제들: 어떻게 셋이 한 하나님이신지, 그리고 나눌 수 없이 일하시면서도 어떻게 어떤 일들을 따로 행하시는지",
+    "ready": true,
+    "chi": 2,
+    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00148",
+    "g": "제1권",
+    "g2": "제1권"
+   },
+   {
+    "n": "1-6",
+    "title": "아들이 성부와 동일한 본질의 참 하나님이시다. 성부만이 아니라 삼위일체가 불멸이라고 단언된다. 모든 것이 성부 홀로부터가 아니라 성자로부터도 나온다. 성령이 성부와 성자와 동등한 참 하나님이시다",
+    "ready": true,
+    "chi": 2,
+    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00152",
+    "g": "제1권",
+    "g2": "제1권"
+   },
+   {
+    "n": "1-7",
     "title": "아들이 어떻게 성부보다 작으시며, 자기 자신보다도 작으신가",
     "ready": true,
     "g": "제1권",
     "chi": 3,
-    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00181"
+    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00181",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제9장",
+    "n": "1-8",
+    "title": "성자의 성부에 대한 복종에 관하여 오해되어 온 성경 본문들에 대한 설명. 그리스도께서는 왕국을 성부께 넘기시되 자기 자신에게서 빼앗는 식으로 넘기지 않으실 것이다. 그분을 보는 것이 모든 행위의 약속된 끝이다. 성령은 성부와 동등하게 우리의 복됨에 충분하시다",
+    "ready": true,
+    "chi": 3,
+    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00192",
+    "g": "제1권",
+    "g2": "제1권"
+   },
+   {
+    "n": "1-9",
     "title": "모든 것이 때로는 한 위격 안에서 이해된다",
     "ready": true,
     "g": "제1권",
     "chi": 4,
-    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00232"
+    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00232",
+    "g2": "제1권"
+   },
+   {
+    "n": "1-10",
+    "title": "그리스도께서 어떻게 왕국을 하나님 곧 성부께 넘기실 것인가. 왕국이 하나님 곧 성부께 넘겨진 뒤에 그리스도는 그때에 우리를 위해 중보하지 않으실 것이다",
+    "ready": true,
+    "chi": 4,
+    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00242",
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
     "n": "1-11",
@@ -41437,6 +41512,24 @@
     "g": "제1권",
     "chi": 5,
     "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00257",
+    "g2": "제1권"
+   },
+   {
+    "n": "1-12",
+    "title": "아들이 성부께서 아시는 그 날과 그 시각을 알지 못한다고 말해지는 방식. 그리스도에 대해 어떤 것들은 하나님의 형체에 따라, 다른 것들은 종의 형체에 따라 말해진다. 그리스도께서 왕국을 주시는 것이 그리스도의 일인 방식과 그렇지 않은 방식. 그리스도께서는 심판하시기도 하고 심판하지 않으시기도 할 것이다",
+    "ready": true,
+    "chi": 5,
+    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00275",
+    "g": "제1권",
+    "g2": "제1권"
+   },
+   {
+    "n": "1-13",
+    "title": "하나의 위격[신인적 위격]의 다양한 본성들 때문에 동일한 그리스도에 관하여 다양한 것들이 말해진다. 성부께서 심판하지 않으시고 심판을 아들에게 맡기셨다고 말해지는 이유",
+    "ready": true,
+    "chi": 5,
+    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00316",
+    "g": "제1권",
     "g2": "제1권"
    },
    {
@@ -41686,7 +41779,7 @@
     "n": "3-10",
     "title": "피조물이 표징의 방식으로 취해지는 경우의 수. 성찬",
     "ready": true,
-    "g": "서문",
+    "g": "제3권",
     "chi": 9,
     "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00634",
     "g2": "제3권"
@@ -42115,14 +42208,6 @@
     "g2": "제6권"
    },
    {
-    "n": "제7권",
-    "title": "어거스틴이, 삼위일체의 각 위격이 그 자체로 지혜인가 하는 문제로 돌아간다. 제기된 문제를 어떤 어려움으로, 혹은 어떤 방식으로 풀어야 하는가",
-    "ready": true,
-    "g": "제7권",
-    "chi": 15,
-    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p00999"
-   },
-   {
     "n": "7-1",
     "title": "어거스틴이, 삼위일체의 각 위격이 그 자체로 지혜인가 하는 문제로 돌아간다. 제기된 문제를 어떤 어려움으로, 혹은 어떤 방식으로 풀어야 하는가",
     "ready": true,
@@ -42222,44 +42307,49 @@
     "g2": "제8권"
    },
    {
-    "n": "6",
+    "n": "8-6",
     "title": "아직 의롭지 않은 사람이, 그가 사랑하는 의로운 사람을 어떻게 알 수 있는가",
     "ready": true,
     "chi": 18,
     "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p01082",
-    "g": "서문"
+    "g": "제8권",
+    "g2": "제8권"
    },
    {
-    "n": "7",
+    "n": "8-7",
     "title": "참된 사랑에 관하여, 그 사랑에 의해 우리는 삼위일체에 대한 지식에 이른다. 하나님은 천사들과 함께 놀라운 일들을 행하려고 바깥으로 구하는 것이 아니라, 선한 천사들의 경건을 본받음으로써 안으로 구하셔야 한다",
     "ready": true,
     "chi": 18,
     "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p01088",
-    "g": "서문"
+    "g": "제8권",
+    "g2": "제8권"
    },
    {
-    "n": "8",
+    "n": "8-8",
     "title": "형제를 사랑하는 자는 하나님을 사랑한다. 이는 그가 하나님에게서 나며 하나님이신 사랑 자체를 사랑하기 때문이다",
     "ready": true,
     "chi": 18,
     "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p01105",
-    "g": "서문"
+    "g": "제8권",
+    "g2": "제8권"
    },
    {
-    "n": "9",
+    "n": "8-9",
     "title": "의로운 자에 대한 우리의 사랑은 의로움의 불변하는 형상에 대한 사랑 자체에서 불붙는다",
     "ready": true,
     "chi": 18,
     "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p01111",
-    "g": "서문"
+    "g": "제8권",
+    "g2": "제8권"
    },
    {
-    "n": "10",
+    "n": "8-10",
     "title": "사랑 안에는 세 가지가 있는데, 이는 말하자면 삼위일체의 흔적이다",
     "ready": true,
     "chi": 18,
     "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p01114",
-    "g": "서문"
+    "g": "제8권",
+    "g2": "제8권"
    },
    {
     "n": "9-1",
@@ -42710,14 +42800,6 @@
     "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p01354",
     "g": "제12권",
     "g2": "제12권"
-   },
-   {
-    "n": "제13권",
-    "title": "신앙은 몸의 것이 아니라 마음의 것이다. 그것이 어떻게 모든 믿는 자들 안에서 공통되고 하나이며 동일한가. 믿는 자들의 신앙은 하나이며, 이는 바라는 자들의 의지",
-    "ready": true,
-    "g": "제13권",
-    "chi": 29,
-    "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p01358"
    },
    {
     "n": "13-1",
@@ -43563,7 +43645,7 @@
     "g": "신앙과 신경에 관한 논고"
    },
    {
-    "n": "신앙과 신경에 관한 논고 제9장",
+    "n": "9",
     "title": "성령과 삼위일체의 신비에 관하여",
     "ready": true,
     "g": "신앙과 신경에 관한 논고",
@@ -43571,7 +43653,7 @@
     "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p02752"
    },
    {
-    "n": "신앙과 신경에 관한 논고 제10장",
+    "n": "10",
     "title": "가톨릭 교회, 죄의 용서, 육신의 부활에 관하여. (1부)",
     "ready": true,
     "g": "신앙과 신경에 관한 논고",
@@ -43579,7 +43661,7 @@
     "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p02805"
    },
    {
-    "n": "제10장",
+    "n": "10",
     "title": "가톨릭 교회, 죄의 용서, 육신의 부활에 관하여. (2부)",
     "ready": true,
     "g": "신앙과 신경에 관한 논고",
@@ -43587,7 +43669,7 @@
     "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p03086"
    },
    {
-    "n": "제10장",
+    "n": "10",
     "title": "가톨릭 교회, 죄의 용서, 육신의 부활에 관하여. (3부)",
     "ready": true,
     "g": "신앙과 신경에 관한 논고",
@@ -43595,7 +43677,7 @@
     "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p03626"
    },
    {
-    "n": "제10장",
+    "n": "10",
     "title": "가톨릭 교회, 죄의 용서, 육신의 부활에 관하여. (4부)",
     "ready": true,
     "g": "신앙과 신경에 관한 논고",
@@ -43603,7 +43685,7 @@
     "pid": "augustine-npnf1-03-on-the-holy-trinity-doctrinal-treatises-moral-p03895"
    },
    {
-    "n": "제10장",
+    "n": "10",
     "title": "가톨릭 교회, 죄의 용서, 육신의 부활에 관하여. (5부)",
     "ready": true,
     "g": "신앙과 신경에 관한 논고",
@@ -43645,7 +43727,7 @@
     "pid": "augustine-npnf1-04-the-writings-against-the-manichaeans-and-p00001"
    },
    {
-    "n": "마니교 논쟁과 관련된 저작들 제2장",
+    "n": "2",
     "title": "마니교의 철학적 기초와 그 선행 요소들",
     "ready": true,
     "g": "마니교 논쟁과 관련된 저작들",
@@ -43693,7 +43775,7 @@
     "g": "마니교 논쟁과 관련된 저작들"
    },
    {
-    "n": "마니교 논쟁과 관련된 저작들 제8장",
+    "n": "8",
     "title": "마니교와 기독교의 관계",
     "ready": true,
     "g": "마니교 논쟁과 관련된 저작들",
@@ -43701,7 +43783,7 @@
     "pid": "augustine-npnf1-04-the-writings-against-the-manichaeans-and-p00116"
    },
    {
-    "n": "마니교 논쟁과 관련된 저작들 제9장",
+    "n": "9",
     "title": "어거스틴과 마니교도들",
     "ready": true,
     "g": "마니교 논쟁과 관련된 저작들",
@@ -43837,7 +43919,7 @@
     "g": "마니교도들의 도덕에 관하여"
    },
    {
-    "n": "마니교도들의 도덕에 관하여 제16장",
+    "n": "16",
     "title": "마니교도들의 괴물 같은 교리들의 폭로",
     "ready": true,
     "g": "마니교도들의 도덕에 관하여",
@@ -43877,7 +43959,7 @@
     "pid": "augustine-npnf1-04-the-writings-against-the-manichaeans-and-p00386"
    },
    {
-    "n": "두 영혼에 관하여, 마니교도들을 반박함 제5장",
+    "n": "5",
     "title": "악한 영혼들이, 아무리 정죄받을 만하다 해도, 그 종류에서 칭찬받을 만한 빛을 능가하는 방법",
     "ready": true,
     "g": "두 영혼에 관하여, 마니교도들을 반박함",
@@ -43949,7 +44031,7 @@
     "g": "두 영혼에 관하여, 마니교도들을 반박함"
    },
    {
-    "n": "두 영혼에 관하여, 마니교도들을 반박함 제15장",
+    "n": "15",
     "title": "그는 오류의 동료들이었던 친구들을 위해 기도한다",
     "ready": true,
     "g": "두 영혼에 관하여, 마니교도들을 반박함",
@@ -44973,7 +45055,7 @@
     "g2": "제33권"
    },
    {
-    "n": "코네티컷 주 하트퍼드 신학교 성경 및 교회 역사 교수 제2장",
+    "n": "2",
     "title": "어거스틴의 도나투스파 반대 저작 분석",
     "ready": true,
     "g": "코네티컷 주 하트퍼드 신학교 성경 및 교회 역사 교수",
@@ -45037,7 +45119,7 @@
     "pid": "augustine-npnf1-04-the-writings-against-the-manichaeans-and-p03506"
    },
    {
-    "n": "제20장",
+    "n": "20",
     "title": "밀레움의 폴리아누스[1658]가 말했다. “이단자가 거룩한 교회 안에서 세례를 받는 것은 옳다.”[1659]",
     "ready": true,
     "g": "코네티컷 주 하트퍼드 신학교 성경 및 교회 역사 교수",
@@ -45053,15 +45135,16 @@
     "pid": "augustine-npnf1-04-the-writings-against-the-manichaeans-and-p03595"
    },
    {
-    "n": "제1권",
+    "n": "1-3",
     "title": "페틸리아누스, 도나투스파, 키르타 주교의 서신들에 대한 답변 · 4. 페틸리아누스가 말했다. “죄 있는 물로 자기 영혼들을 더럽힌 자들이, 세례라는 이름 아래에서, 우리를 두 번 세례한다고 비난하는데 — 그 음란함보다야 어떤",
     "ready": true,
     "g": "코네티컷 주 하트퍼드 신학교 성경 및 교회 역사 교수",
     "chi": 64,
-    "pid": "augustine-npnf1-04-the-writings-against-the-manichaeans-and-p04047"
+    "pid": "augustine-npnf1-04-the-writings-against-the-manichaeans-and-p04053",
+    "g2": "제1권"
    },
    {
-    "n": "제4장",
+    "n": "4",
     "title": "페틸리아누스가 말했다. “이는 신실하지 못한 자에게서 믿음을 받는 자는 믿음이 아니라 죄를 받기 때문이다.”",
     "ready": true,
     "g": "코네티컷 주 하트퍼드 신학교 성경 및 교회 역사 교수",
@@ -45069,7 +45152,7 @@
     "pid": "augustine-npnf1-04-the-writings-against-the-manichaeans-and-p04093"
    },
    {
-    "n": "제10장",
+    "n": "10",
     "title": "페틸리아누스가 말했다. “사도가 어떤 사람을 박해했습니까? 혹은 그리스도께서 어떤 사람을 배반하셨습니까?” (1부)",
     "ready": true,
     "g": "코네티컷 주 하트퍼드 신학교 성경 및 교회 역사 교수",
@@ -45077,7 +45160,7 @@
     "pid": "augustine-npnf1-04-the-writings-against-the-manichaeans-and-p04108"
    },
    {
-    "n": "제93장",
+    "n": "93",
     "title": "페틸리아누스가 말했다. “사도가 어떤 사람을 박해했습니까? 혹은 그리스도께서 어떤 사람을 배반하셨습니까?” (2부)",
     "ready": true,
     "g": "코네티컷 주 하트퍼드 신학교 성경 및 교회 역사 교수",
@@ -45389,12 +45472,13 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p00587"
    },
    {
-    "n": "제2권 제3장",
+    "n": "2-3",
     "title": "하나님께서 불가능한 것을 명령하지 않으시는 방식. 자비의 행위는 죄를 지우는 수단이다",
     "ready": true,
     "g": "제2권",
     "chi": 8,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p00836"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p00836",
+    "g2": "제2권"
    },
    {
     "n": "2-6",
@@ -45532,12 +45616,13 @@
     "g2": "제2권"
    },
    {
-    "n": "제2권 제37장",
+    "n": "2-37",
     "title": "본성의 부패는 죄로 말미암은 것이며, 그 갱신은 그리스도로 말미암은 것이다",
     "ready": true,
     "g": "제2권",
     "chi": 9,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p00904"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p00904",
+    "g2": "제2권"
    },
    {
     "n": "2-40",
@@ -45612,12 +45697,13 @@
     "g2": "제2권"
    },
    {
-    "n": "제2권 제58장",
+    "n": "2-58",
     "title": "“죄 있는 육체의 모양”은 실재를 함의한다",
     "ready": true,
     "g": "제2권",
     "chi": 10,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p00946"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p00946",
+    "g2": "제2권"
    },
    {
     "n": "2-59",
@@ -45627,14 +45713,6 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p00948",
     "g": "제2권",
     "g2": "제2권"
-   },
-   {
-    "n": "제3권",
-    "title": "사랑하는 아들 마르켈리누스에게, 그리스도와 그리스도의 종들의 종인 주교 어거스틴이 주 안에서 문안하노라 · [I.]—펠라기우스는 거룩한 사람으로 여겨짐; 그의 사도 바울 해설",
-    "ready": true,
-    "g": "제3권",
-    "chi": 11,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p01158"
    },
    {
     "n": "3-3",
@@ -45682,12 +45760,13 @@
     "g2": "제3권"
    },
    {
-    "n": "제3권 제13장",
+    "n": "3-13",
     "title": "요비니아누스의 오류는 그토록 멀리 미치지 않았다",
     "ready": true,
     "g": "제3권",
     "chi": 12,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p01186"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p01186",
+    "g2": "제3권"
    },
    {
     "n": "3-14",
@@ -45829,7 +45908,7 @@
     "g": "영과 문자에 관한 저작"
    },
    {
-    "n": "영과 문자에 관한 저작 제66장",
+    "n": "66",
     "title": "완전한 의가 이 땅에서 발견되지 아니할지라도, 그것은 여전히 불가능하지 아니하다",
     "ready": true,
     "g": "영과 문자에 관한 저작",
@@ -45842,10 +45921,11 @@
     "ready": true,
     "g": "제3권",
     "chi": 16,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p01824"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p01824",
+    "g2": "제3권"
    },
    {
-    "n": "제24장",
+    "n": "24",
     "title": "죄와 죄의 형벌은 동일하다",
     "ready": true,
     "g": "제2권",
@@ -45853,7 +45933,7 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p01881"
    },
    {
-    "n": "제34장",
+    "n": "34",
     "title": "사람의 죄는 그 자신의 것이나, 그는 그 치유를 위하여 은혜를 필요로 한다",
     "ready": true,
     "g": "제2권",
@@ -45902,7 +45982,7 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p02004"
    },
    {
-    "n": "제9장",
+    "n": "9",
     "title": "(20.) 누가 흠 없이 행한다고 말해질 수 있는가; 정죄받을 죄들과 가벼운 죄들",
     "ready": true,
     "g": "펠라기우스에 반대하는 본성과 은혜에 관한 저작",
@@ -45910,7 +45990,7 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p02297"
    },
    {
-    "n": "제12장",
+    "n": "12",
     "title": "(29.) 두 번째 구절. 누가 모든 악한 일에서 떠난다고 말해질 수 있는가",
     "ready": true,
     "g": "펠라기우스에 반대하는 본성과 은혜에 관한 저작",
@@ -45918,7 +45998,7 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p02314"
    },
    {
-    "n": "제19장",
+    "n": "19",
     "title": "(40.) 아홉 번째 구절",
     "ready": true,
     "g": "펠라기우스에 반대하는 본성과 은혜에 관한 저작",
@@ -45926,7 +46006,7 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p02336"
    },
    {
-    "n": "제21장",
+    "n": "21",
     "title": "(44.) 저작의 결론. 중생한 자들에게는 정욕이 아니라 동의가 죄이다",
     "ready": true,
     "g": "펠라기우스에 반대하는 본성과 은혜에 관한 저작",
@@ -45939,10 +46019,11 @@
     "ready": true,
     "g": "제3권",
     "chi": 27,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p02597"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p02597",
+    "g2": "제3권"
    },
    {
-    "n": "제46장",
+    "n": "46",
     "title": "펠라기우스가 어거스틴에게 알려지게 된 경위; 코엘레스티우스가 카르타고에서 정죄됨",
     "ready": true,
     "g": "제2권",
@@ -45950,7 +46031,7 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p02706"
    },
    {
-    "n": "제56장",
+    "n": "56",
     "title": "펠라기우스는 성실한가?",
     "ready": true,
     "g": "제2권",
@@ -45998,7 +46079,7 @@
     "g": "펠라기우스의 행적에 관한 저작"
    },
    {
-    "n": "펠라기우스의 행적에 관한 저작 제66장",
+    "n": "66",
     "title": "예로니모스의 돌봄 아래 있던 거룩한 수도사들과 수녀들에 대한 펠라기우스파들의 가혹한 조치들",
     "ready": true,
     "g": "펠라기우스의 행적에 관한 저작",
@@ -46006,20 +46087,49 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p02747"
    },
    {
-    "n": "제1권",
+    "n": "1-4",
     "title": "그리스도의 은혜에 관하여 · [I.]—서론",
     "ready": true,
     "g": "제1권",
     "chi": 32,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p02938"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p02947",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제33장",
+    "n": "1-8",
+    "title": "펠라기우스파들에 따르면, 은혜는 마음의 내적이며 다양한 조명에 있음",
+    "ready": true,
+    "chi": 32,
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p02955",
+    "g": "제1권",
+    "g2": "제1권"
+   },
+   {
+    "n": "1-24",
+    "title": "펠라기우스는 모든 하나님께로 돌아섬의 기초에 자유 의지를 둠",
+    "ready": true,
+    "chi": 32,
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p02987",
+    "g": "제1권",
+    "g2": "제1권"
+   },
+   {
+    "n": "1-32",
+    "title": "펠라기우스파들이 기도를 필요하다고 여긴 까닭. 펠라기우스가 교황 인노켄티우스에게 신앙 고백서를 첨부하여 보낸 서신",
+    "ready": true,
+    "chi": 32,
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p03003",
+    "g": "제1권",
+    "g2": "제1권"
+   },
+   {
+    "n": "1-33",
     "title": "펠라기우스는 은혜의 주제에 관하여 율법과 가르침으로 이해될 수 없는 것을 아무것도 고백하지 아니함",
     "ready": true,
     "g": "제1권",
     "chi": 33,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p03005"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p03005",
+    "g2": "제1권"
    },
    {
     "n": "1-34",
@@ -46049,14 +46159,6 @@
     "g2": "제1권"
    },
    {
-    "n": "제2권",
-    "title": "원죄에 관하여 · [I.]—유아 세례에 관한 펠라기우스의 발언들에 주의를 기울이는 데 필요한 주의",
-    "ready": true,
-    "g": "제2권",
-    "chi": 34,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p03051"
-   },
-   {
     "n": "2-4",
     "title": "코엘레스티우스는 원죄를 단언하지 아니한 채 유아들을 위한 세례를 인정함",
     "ready": true,
@@ -46080,7 +46182,8 @@
     "ready": true,
     "g": "제3권",
     "chi": 35,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p03078"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p03078",
+    "g2": "제3권"
    },
    {
     "n": "3-17",
@@ -46124,7 +46227,8 @@
     "ready": true,
     "g": "제3권",
     "chi": 36,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p03108"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p03108",
+    "g2": "제3권"
    },
    {
     "n": "3-29",
@@ -46150,7 +46254,8 @@
     "ready": true,
     "g": "제3권",
     "chi": 37,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p03136"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p03136",
+    "g2": "제3권"
    },
    {
     "n": "원죄에 관하여 제48장 외",
@@ -46169,7 +46274,7 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p03443"
    },
    {
-    "n": "제11장",
+    "n": "11",
     "title": "결혼의 성례. 결혼은 해체할 수 없다. 이혼에 관한 세상의 법은 복음의 법과 다르다",
     "ready": true,
     "g": "『결혼과 정욕에 관하여』",
@@ -46201,7 +46306,7 @@
     "g": "『결혼과 정욕에 관하여』"
    },
    {
-    "n": "제27장",
+    "n": "27",
     "title": "정욕을 통하여 원죄가 전해진다. 결혼한 사람들에게서의 경죄들. 육신의 정욕, 죄의 딸이요 어머니",
     "ready": true,
     "g": "『결혼과 정욕에 관하여』",
@@ -46217,7 +46322,7 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p03512"
    },
    {
-    "n": "제41장",
+    "n": "41",
     "title": "펠라기우스파들은, 결혼이 선하다면 원죄가 결혼을 통하여 올 수 없다고 논증한다",
     "ready": true,
     "g": "『결혼과 정욕에 관하여』",
@@ -46241,7 +46346,7 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p03958"
    },
    {
-    "n": "제16장",
+    "n": "16",
     "title": "영혼들이 전파에 의하지 아니한다는 의견을 유지하는 데 따르는 어려움",
     "ready": true,
     "g": "(2) 어거스틴의 클라우디우스에게 보낸 서신 [CCVII.]에서",
@@ -46262,7 +46367,8 @@
     "ready": true,
     "g": "제3권",
     "chi": 49,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p04055"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p04055",
+    "g2": "제3권"
    },
    {
     "n": "3-17",
@@ -46296,7 +46402,8 @@
     "ready": true,
     "g": "제4권",
     "chi": 51,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p04196"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p04196",
+    "g2": "제4권"
    },
    {
     "n": "제4권",
@@ -46307,12 +46414,13 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p04222"
    },
    {
-    "n": "제4권 제13장",
+    "n": "4-13",
     "title": "성령께서 우리를 위하여 간구하신다고 말해지는 것은 무슨 의미인가",
     "ready": true,
     "g": "제4권",
     "chi": 53,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p04249"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p04249",
+    "g2": "제4권"
    },
    {
     "n": "빈센티우스 빅토르에게 보냄 제39장 외",
@@ -46368,7 +46476,8 @@
     "ready": true,
     "g": "제2권",
     "chi": 56,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p04425"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p04425",
+    "g2": "제2권"
    },
    {
     "n": "2-14",
@@ -46430,7 +46539,8 @@
     "ready": true,
     "g": "제2권",
     "chi": 57,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p04444"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p04444",
+    "g2": "제2권"
    },
    {
     "n": "2-27",
@@ -46604,7 +46714,7 @@
     "g2": "제2권"
    },
    {
-    "n": "제2장",
+    "n": "2",
     "title": "피조물의 찬양",
     "ready": true,
     "g": "제2권",
@@ -46612,12 +46722,13 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p04737"
    },
    {
-    "n": "제2권 제66장",
+    "n": "2-66",
     "title": "",
     "ready": true,
     "g": "제2권",
     "chi": 63,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p05049"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p05049",
+    "g2": "제2권"
    },
    {
     "n": "4",
@@ -46716,7 +46827,7 @@
     "g": "『은혜와 자유 의지에 관하여』 논고"
    },
    {
-    "n": "제25장",
+    "n": "25",
     "title": "율법이 그 은혜가 아닌 것과 같이, 우리 본성 자체도 우리가 그리스도인이 되는 그 은혜가 아님",
     "ready": true,
     "g": "『은혜와 자유 의지에 관하여』 논고",
@@ -46724,7 +46835,7 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p05130"
    },
    {
-    "n": "제37장",
+    "n": "37",
     "title": "계명들을 이루는 사랑은 우리 자신의 것이 아니라, 하나님의 것임",
     "ready": true,
     "g": "『은혜와 자유 의지에 관하여』 논고",
@@ -46732,7 +46843,7 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p05154"
    },
    {
-    "n": "제46장",
+    "n": "46",
     "title": "이해와 지혜는 하나님께 구해야 함",
     "ready": true,
     "g": "『은혜와 자유 의지에 관하여』 논고",
@@ -46740,12 +46851,13 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p05172"
    },
    {
-    "n": "제2권 제67장",
+    "n": "2-67",
     "title": "",
     "ready": true,
     "g": "제2권",
     "chi": 68,
-    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p05498"
+    "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p05498",
+    "g2": "제2권"
    },
    {
     "n": "19",
@@ -46940,7 +47052,7 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p05604"
    },
    {
-    "n": "제32장",
+    "n": "32",
     "title": "두 가지 부르심",
     "ready": true,
     "g": "『책망과 은혜에 관하여』 논고",
@@ -46948,7 +47060,7 @@
     "pid": "augustine-npnf1-05-st-augustine-anti-pelagian-writings-p05855"
    },
    {
-    "n": "제35장",
+    "n": "35",
     "title": "택함은 거룩함의 목적을 위한 것이다",
     "ready": true,
     "g": "『책망과 은혜에 관하여』 논고",
@@ -47311,7 +47423,7 @@
     "pid": "augustine-npnf1-06-st-augustine-sermon-on-the-mount-harmony-of-p00145"
    },
    {
-    "n": "각주 — 서론 에세이: 주해자로서의 성 어거스틴 제19장",
+    "n": "19",
     "title": "",
     "ready": true,
     "g": "각주 — 서론 에세이: 주해자로서의 성 어거스틴",
@@ -47327,7 +47439,7 @@
     "pid": "augustine-npnf1-06-st-augustine-sermon-on-the-mount-harmony-of-p00168"
    },
    {
-    "n": "각주 — 서론 에세이: 주해자로서의 성 어거스틴 제22장",
+    "n": "22",
     "title": "",
     "ready": true,
     "g": "각주 — 서론 에세이: 주해자로서의 성 어거스틴",
@@ -47850,12 +47962,13 @@
     "g2": "제2권"
    },
    {
-    "n": "제2권 제29장",
+    "n": "2-29",
     "title": "두 맹인과 벙어리 귀신 들린 자에 관하여, 그들의 이야기들은 오직 마태만이 이야기한다",
     "ready": true,
     "g": "제2권",
     "chi": 21,
-    "pid": "augustine-npnf1-06-st-augustine-sermon-on-the-mount-harmony-of-p01223"
+    "pid": "augustine-npnf1-06-st-augustine-sermon-on-the-mount-harmony-of-p01223",
+    "g2": "제2권"
    },
    {
     "n": "2-31",
@@ -48550,12 +48663,13 @@
     "g2": "제4권"
    },
    {
-    "n": "제4권 제10장",
+    "n": "4-10",
     "title": "복음서 기자 요한에 관하여, 그리고 그와 다른 세 사람 사이의 구별에 관하여",
     "ready": true,
     "g": "제4권",
     "chi": 33,
-    "pid": "augustine-npnf1-06-st-augustine-sermon-on-the-mount-harmony-of-p02272"
+    "pid": "augustine-npnf1-06-st-augustine-sermon-on-the-mount-harmony-of-p02272",
+    "g2": "제4권"
    },
    {
     "n": "제1설교",
@@ -51945,7 +52059,7 @@
     "g": "분열의 참된 본성에 관한 논고의 변호 등"
    },
    {
-    "n": "제4장",
+    "n": "4",
     "title": "분열의 본성에 관하여",
     "ready": true,
     "g": "분열의 참된 본성에 관한 논고의 변호 등",
@@ -51977,7 +52091,7 @@
     "pid": "owen-of-schism-p00498"
    },
    {
-    "n": "제8장",
+    "n": "8",
     "title": "독립주의와 도나투스주의에 관하여",
     "ready": true,
     "g": "고발자의 서문 검토",
@@ -51985,7 +52099,7 @@
     "pid": "owen-of-schism-p00507"
    },
    {
-    "n": "제9장",
+    "n": "9",
     "title": "",
     "ready": true,
     "g": "고발자의 서문 검토",
@@ -51993,7 +52107,7 @@
     "pid": "owen-of-schism-p00513"
    },
    {
-    "n": "제10장",
+    "n": "10",
     "title": "독립주의는 분열이 아니다",
     "ready": true,
     "g": "고발자의 서문 검토",
@@ -53758,7 +53872,7 @@
     "pid": "owen-vindici-evangelic-p00349"
    },
    {
-    "n": "제1장",
+    "n": "1",
     "title": "비들 씨의 첫 장 검토 — 성경에 관하여",
     "ready": true,
     "g": "제2부",
@@ -53766,7 +53880,7 @@
     "pid": "owen-vindici-evangelic-p00464"
    },
    {
-    "n": "제2장",
+    "n": "2",
     "title": "하나님의 본성에 관하여",
     "ready": true,
     "g": "제2부",
@@ -53774,7 +53888,7 @@
     "pid": "owen-vindici-evangelic-p00469"
    },
    {
-    "n": "제3장",
+    "n": "3",
     "title": "하나님의 형상과 신체적 보이는 모습에 관하여",
     "ready": true,
     "g": "제2부",
@@ -53782,7 +53896,7 @@
     "pid": "owen-vindici-evangelic-p00533"
    },
    {
-    "n": "제4장",
+    "n": "4",
     "title": "하나님께 열정과 애정, 분노, 두려움, 후회를 돌리는 것에 관하여 — 성경에서 어떤 의미로 행해지는지",
     "ready": true,
     "g": "제2부",
@@ -53790,7 +53904,7 @@
     "pid": "owen-vindici-evangelic-p00584"
    },
    {
-    "n": "제5장",
+    "n": "5",
     "title": "하나님의 예지나 예지에 관하여",
     "ready": true,
     "g": "제2부",
@@ -53798,7 +53912,7 @@
     "pid": "owen-vindici-evangelic-p00625"
    },
    {
-    "n": "제6장",
+    "n": "6",
     "title": "창조와 타락 전후 사람의 상태에 관하여",
     "ready": true,
     "g": "제2부",
@@ -53806,7 +53920,7 @@
     "pid": "owen-vindici-evangelic-p00752"
    },
    {
-    "n": "제7장",
+    "n": "7",
     "title": "예수 그리스도의 위격과, 그분이 어떤 근거로 하나님의 아들이신지에 관하여",
     "ready": true,
     "g": "제2부",
@@ -53814,7 +53928,7 @@
     "pid": "owen-vindici-evangelic-p00960"
    },
    {
-    "n": "제8장",
+    "n": "8",
     "title": "그리스도의 신성 일에서 라코프 교리문답 검토 입구 — 그에 반대하는 논증에 답하고, 그리스도의 영원에 대한 증거를 옹호함",
     "ready": true,
     "g": "제2부",
@@ -53822,7 +53936,7 @@
     "pid": "owen-vindici-evangelic-p01142"
    },
    {
-    "n": "제9장",
+    "n": "9",
     "title": "그리스도의 선영원성 더 증명됨 — 여러 성경 구절 옹호됨",
     "ready": true,
     "g": "제2부",
@@ -53830,7 +53944,7 @@
     "pid": "owen-vindici-evangelic-p01337"
    },
    {
-    "n": "제10장",
+    "n": "10",
     "title": "그리스도께 주어진 하나님 이름에 관하여",
     "ready": true,
     "g": "제2부",
@@ -53838,7 +53952,7 @@
     "pid": "owen-vindici-evangelic-p01414"
    },
    {
-    "n": "제11장",
+    "n": "11",
     "title": "예수 그리스도께 돌려진 창조 일에 관하여 등 — 거기서 영원한 신성 확증",
     "ready": true,
     "g": "제2부",
@@ -53846,7 +53960,7 @@
     "pid": "owen-vindici-evangelic-p01502"
    },
    {
-    "n": "제12장",
+    "n": "12",
     "title": "그리스도께 돌려진 모든 것을 다스리고 처분하는 섭리, 거기서 영원한 신성 더 확증됨, 다른 증거와 함께",
     "ready": true,
     "g": "제2부",
@@ -53854,7 +53968,7 @@
     "pid": "owen-vindici-evangelic-p01564"
    },
    {
-    "n": "제13장",
+    "n": "13",
     "title": "그리스도 성육신과 그에 대한 선재에 관하여",
     "ready": true,
     "g": "제2부",
@@ -53862,7 +53976,7 @@
     "pid": "owen-vindici-evangelic-p01591"
    },
    {
-    "n": "제14장",
+    "n": "14",
     "title": "그리스도 신성에 주어진 여러 다른 증거 옹호됨",
     "ready": true,
     "g": "제2부",
@@ -53894,7 +54008,7 @@
     "g": "제2부"
    },
    {
-    "n": "제18장",
+    "n": "18",
     "title": "그리스도 선지자 직분",
     "ready": true,
     "g": "제2부",
@@ -53902,7 +54016,7 @@
     "pid": "owen-vindici-evangelic-p01938"
    },
    {
-    "n": "제19장",
+    "n": "19",
     "title": "예수 그리스도 왕 직분과 돌려지고 마땅한 경배",
     "ready": true,
     "g": "제2부",
@@ -53910,7 +54024,7 @@
     "pid": "owen-vindici-evangelic-p02077"
    },
    {
-    "n": "제20장",
+    "n": "20",
     "title": "비들 씨 열한째 장 검토",
     "ready": true,
     "g": "제2부",
@@ -53918,7 +54032,7 @@
     "pid": "owen-vindici-evangelic-p02214"
    },
    {
-    "n": "제21장",
+    "n": "21",
     "title": "그리스도 죽음, 원인, 끝, 열매, 그로써 만족 교리 입구와 함께",
     "ready": true,
     "g": "제2부",
@@ -53926,7 +54040,7 @@
     "pid": "owen-vindici-evangelic-p02300"
    },
    {
-    "n": "제22장",
+    "n": "22",
     "title": "그로써 죄 속죄와 거기서 행해진 만족에 관하여 그리스도 죽음 여러 고려 — 첫째로 값으로, 둘째로 희생으로",
     "ready": true,
     "g": "제2부",
@@ -53934,7 +54048,7 @@
     "pid": "owen-vindici-evangelic-p02348"
    },
    {
-    "n": "제23장",
+    "n": "23",
     "title": "형벌이셨으므로 그리스도 죽음과 그로써 행해진 만족",
     "ready": true,
     "g": "제2부",
@@ -53942,7 +54056,7 @@
     "pid": "owen-vindici-evangelic-p02434"
    },
    {
-    "n": "제24장",
+    "n": "24",
     "title": "적절히 그렇게 불리는 형벌이셨음을 증명하는 그리스도 죽음 어떤 특별 증거",
     "ready": true,
     "g": "제2부",
@@ -53950,7 +54064,7 @@
     "pid": "owen-vindici-evangelic-p02510"
    },
    {
-    "n": "제25장",
+    "n": "25",
     "title": "이사야 53장에 관한 여담, Hugo Grotius 사악한 해석에서 옹호",
     "ready": true,
     "g": "제2부",
@@ -53958,7 +54072,7 @@
     "pid": "owen-vindici-evangelic-p02577"
    },
    {
-    "n": "제26장",
+    "n": "26",
     "title": "그리스도께서 겪으신 형벌 물질, 곧 고통받으신 것",
     "ready": true,
     "g": "제2부",
@@ -53966,7 +54080,7 @@
     "pid": "owen-vindici-evangelic-p02778"
    },
    {
-    "n": "제27장",
+    "n": "27",
     "title": "아버지와 아들 사이 언약, 우리를 위해 대신 벌받으시는 그리스도 이 분배 근거와 기초",
     "ready": true,
     "g": "제2부",
@@ -53974,7 +54088,7 @@
     "pid": "owen-vindici-evangelic-p02875"
    },
    {
-    "n": "제28장",
+    "n": "28",
     "title": "값이나 대속으로서 그리스도 죽음으로 구속",
     "ready": true,
     "g": "제2부",
@@ -53982,7 +54096,7 @@
     "pid": "owen-vindici-evangelic-p02931"
    },
    {
-    "n": "제29장",
+    "n": "29",
     "title": "희생으로서 그리스도 죽음으로 화해",
     "ready": true,
     "g": "제2부",
@@ -53990,7 +54104,7 @@
     "pid": "owen-vindici-evangelic-p03071"
    },
    {
-    "n": "제30장",
+    "n": "30",
     "title": "형벌인 죽음 고려에서 그리스도 만족이 더 증명되고, Smalcius 예외에서 옹호됨",
     "ready": true,
     "g": "제2부",
@@ -54014,7 +54128,7 @@
     "g": "그리스도 중보"
    },
    {
-    "n": "제33장",
+    "n": "33",
     "title": "하나님 계명 지킴과 순종 완전 — 이 삶에서 어떻게 달성 가능합니까?",
     "ready": true,
     "g": "그리스도 중보",
@@ -54022,7 +54136,7 @@
     "pid": "owen-vindici-evangelic-p03292"
    },
    {
-    "n": "제34장",
+    "n": "34",
     "title": "기도 — 그리스도께서 신자가 사용할 기도 형식을 규정하셨는지 — 구약 아래 그분께와 이름으로 기도함",
     "ready": true,
     "g": "그리스도 중보",
@@ -54030,7 +54144,7 @@
     "pid": "owen-vindici-evangelic-p03380"
    },
    {
-    "n": "제35장",
+    "n": "35",
     "title": "죽은 자 부활과 마지막 날 악한 자 상태",
     "ready": true,
     "g": "그리스도 중보",
@@ -55974,88 +56088,102 @@
     "g": "서문"
    },
    {
-    "n": "제1권 제1장",
+    "n": "1-1",
     "title": "",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제2장",
+    "n": "1-2",
     "title": "창조",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제3장",
+    "n": "1-3",
     "title": "",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제4장",
+    "n": "1-4",
     "title": "",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제6장",
+    "n": "1-6",
     "title": "",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제7장",
+    "n": "1-7",
     "title": "",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제2권 제1장",
+    "n": "2-1",
     "title": "",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제2장",
+    "n": "2-2",
     "title": "",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제5장",
+    "n": "2-5",
     "title": "",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제6장",
+    "n": "2-6",
     "title": "",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제7장",
+    "n": "2-7",
     "title": "",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제3권 제1장",
+    "n": "3-1",
     "title": "성화",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제2장",
+    "n": "3-2",
     "title": "",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제3장",
+    "n": "3-3",
     "title": "",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    }
   ],
   "topics": [
@@ -67390,7 +67518,8 @@
    {
     "n": "15-19",
     "title": "모든 피조물보다 먼저 나신 이시니 만물이 그분 안에서 창조되되 하늘과 땅에서 보이는 것들과 보이",
-    "ready": true
+    "ready": true,
+    "g2": "제15권"
    },
    {
     "n": "성경에서 오는 인내와 위로와 소망",
@@ -70531,300 +70660,337 @@
     "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p00601"
    },
    {
-    "n": "제1권 제1장",
+    "n": "1-1",
     "title": "그리스도 시대의 유대 세계 - 동방의 유대인 디아스포라",
     "ready": true,
     "g": "제1권",
     "chi": 2,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p00608"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p00608",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제2장",
+    "n": "1-2",
     "title": "서방의 유대인 이산 — 헬레니스트들 — 성경의 그리스어 번역에서 헬레니스트 문학의 기원 — 칠십인역의 성격",
     "ready": true,
     "g": "제1권",
     "chi": 3,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p00709"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p00709",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제3장",
+    "n": "1-3",
     "title": "옛 신앙이 새 신앙을 준비함 — 헬레니스트 신학의 발전: 외경, 아리스테아스, 아리스토불루스, 그리고 위경 문헌",
     "ready": true,
     "g": "제1권",
     "chi": 4,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p00776"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p00776",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제4장",
+    "n": "1-4",
     "title": "알렉산드리아의 필로, 랍비들, 그리고 복음서 — 랍비주의 및 요한복음과 관련한 헬레니즘의 최종 발전",
     "ready": true,
     "g": "제1권",
     "chi": 5,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p00829"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p00829",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제6장",
+    "n": "1-6",
     "title": "서방 유대인 디아스포라의 정치적·종교적 삶 — 오실 구원자에 대한 위대한 희망 안에서의 그들의 연합",
     "ready": true,
     "g": "제1권",
     "chi": 6,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01026"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01026",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제8장",
+    "n": "1-8",
     "title": "전통주의, 그 기원과 성격과 문헌 - 미쉬나와 탈무드 - 그리스도의 복음 - 새로운 날의 여명",
     "ready": true,
     "g": "제1권",
     "chi": 7,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01166"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01166",
+    "g2": "제1권"
    },
    {
-    "n": "제2권 제1장",
+    "n": "2-1",
     "title": "헤롯이 다스릴 때의 예루살렘",
     "ready": true,
     "g": "제2권",
     "chi": 8,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01286"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01286",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제2장",
+    "n": "2-2",
     "title": "헤롯의 개인사 — 예루살렘의 두 세계",
     "ready": true,
     "g": "제2권",
     "chi": 9,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01351"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01351",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제3장",
+    "n": "2-3",
     "title": "세례 요한의 탄생 예고",
     "ready": true,
     "g": "제2권",
     "chi": 10,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01412"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01412",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제4장",
+    "n": "2-4",
     "title": "예수 메시아의 수태고지와 그분의 선구자의 탄생",
     "ready": true,
     "g": "제2권",
     "chi": 11,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01480"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01480",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제5장",
+    "n": "2-5",
     "title": "유대인들은 어떤 메시아를 기대했는가?",
     "ready": true,
     "g": "제2권",
     "chi": 12,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01579"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01579",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제6장",
+    "n": "2-6",
     "title": "메시아 예수의 탄생",
     "ready": true,
     "g": "제2권",
     "chi": 13,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01791"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01791",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제7장",
+    "n": "2-7",
     "title": "동정녀의 정결과 성전에서의 봉헌",
     "ready": true,
     "g": "제2권",
     "chi": 14,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01844"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01844",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제8장",
+    "n": "2-8",
     "title": "동방 박사들의 방문과 경배, 그리고 이집트로의 피난",
     "ready": true,
     "g": "제2권",
     "chi": 15,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01905"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01905",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제9장",
+    "n": "2-9",
     "title": "나사렛에서의 어린 시절",
     "ready": true,
     "g": "제2권",
     "chi": 16,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01994"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p01994",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제11장",
+    "n": "2-11",
     "title": "티베리우스 카이사르 통치 15년과 안나스와 가야바의 대제사장직 아래에서 — 광야의 소리",
     "ready": true,
     "g": "제2권",
     "chi": 17,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02245"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02245",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제12장",
+    "n": "2-12",
     "title": "예수의 세례: 그 더 높은 의미",
     "ready": true,
     "g": "제2권",
     "chi": 18,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02395"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02395",
+    "g2": "제2권"
    },
    {
-    "n": "제3권 제1장",
+    "n": "3-1",
     "title": "예수의 시험",
     "ready": true,
     "g": "제3권",
     "chi": 19,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02460"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02460",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제2장",
+    "n": "3-2",
     "title": "예루살렘에서 온 사절단 — 바리새인과 사두개인과 에세네인의 세 종파 — 그들의 독특한 교리에 대한 검토. [1480]",
     "ready": true,
     "g": "제3권",
     "chi": 20,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02528"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02528",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제3장",
+    "n": "3-3",
     "title": "요한의 두 가지 증언—예수 사역의 첫 안식일—첫 주일—첫 제자들",
     "ready": true,
     "g": "제3권",
     "chi": 21,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02729"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02729",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제4장",
+    "n": "3-4",
     "title": "갈릴리 가나에서의 혼인 잔치 — 표적이 되는 기적",
     "ready": true,
     "g": "제3권",
     "chi": 22,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02817"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02817",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제5장",
+    "n": "3-5",
     "title": "성전 정결 — 표적 아닌 '표적'",
     "ready": true,
     "g": "제3권",
     "chi": 23,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02899"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02899",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제6장",
+    "n": "3-6",
     "title": "하나님께로부터 오신 선생님과 예루살렘으로부터 온 선생님 - 예수와 니고데모",
     "ready": true,
     "g": "제3권",
     "chi": 24,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02966"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p02966",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제7장",
+    "n": "3-7",
     "title": "유대에서 그리고 사마리아를 거쳐 — 사마리아인의 역사와 신학의 개요 — 유대인과 사마리아인",
     "ready": true,
     "g": "제3권",
     "chi": 25,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03012"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03012",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제8장",
+    "n": "3-8",
     "title": "수가의 우물가에 계신 예수",
     "ready": true,
     "g": "제3권",
     "chi": 26,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03139"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03139",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제9장",
+    "n": "3-9",
     "title": "가나로의 두 번째 방문 — 가버나움에서 귀족의' 아들을 고치심",
     "ready": true,
     "g": "제3권",
     "chi": 27,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03225"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03225",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제10장",
+    "n": "3-10",
     "title": "나사렛의 회당 - 회당 예배와 배치",
     "ready": true,
     "g": "제3권",
     "chi": 28,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03281"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03281",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제11장",
+    "n": "3-11",
     "title": "첫 번째 갈릴리 사역",
     "ready": true,
     "g": "제3권",
     "chi": 29,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03444"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03444",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제12장",
+    "n": "3-12",
     "title": "예루살렘의 '알 수 없는' 명절에서, 그리고 베데스다 연못 곁에서",
     "ready": true,
     "g": "제3권",
     "chi": 30,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03497"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03497",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제13장",
+    "n": "3-13",
     "title": "갈릴리 바다 곁에서 — 첫 제자들의 마지막 부르심과 물고기 떼를 잡는 기적",
     "ready": true,
     "g": "제3권",
     "chi": 31,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03556"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03556",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제14장",
+    "n": "3-14",
     "title": "가버나움에서의 안식일",
     "ready": true,
     "g": "제3권",
     "chi": 32,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03589"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03589",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제15장",
+    "n": "3-15",
     "title": "갈릴리를 통한 두 번째 여행 - 문둥병자를 고치심",
     "ready": true,
     "g": "제3권",
     "chi": 33,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03637"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03637",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제16장",
+    "n": "3-16",
     "title": "가버나움으로의 귀환 — 죄 사함에 관하여 — 중풍병자의 치유",
     "ready": true,
     "g": "제3권",
     "chi": 34,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03712"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03712",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제17장",
+    "n": "3-17",
     "title": "마태의 소명 — 죄인들에 대한 구주의 환영 — 그리스도의 복음과 대조되는 용서 교리에 관한 랍비 신학 — 열두 사도의 소명",
     "ready": true,
     "g": "제3권",
     "chi": 35,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03757"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03757",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제18장",
+    "n": "3-18",
     "title": "산상수훈 — 그리스도의 나라와 랍비적 가르침. [2499]",
     "ready": true,
     "g": "제3권",
     "chi": 36,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03893"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p03893",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제19장",
+    "n": "3-19",
     "title": "가버나움으로의 귀환 — 백부장의 종의 치유",
     "ready": true,
     "g": "제3권",
     "chi": 37,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04008"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04008",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제20장",
+    "n": "3-20",
     "title": "나인 청년의 부활 — 생명과 죽음의 만남",
     "ready": true,
     "g": "제3권",
     "chi": 38,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04069"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04069",
+    "g2": "제3권"
    },
    {
     "n": "3-21",
@@ -70845,132 +71011,148 @@
     "g2": "제3권"
    },
    {
-    "n": "제3권 제23장",
+    "n": "3-23",
     "title": "비유로 하신 새로운 가르침 — 갈릴리 호숫가에서 백성들에게 하신 비유들과 가버나움에서 제자들에게 하신 비유들",
     "ready": true,
     "g": "제3권",
     "chi": 40,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04269"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04269",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제24장",
+    "n": "3-24",
     "title": "그리스도께서 갈릴리 호수의 폭풍을 잠잠하게 하시다",
     "ready": true,
     "g": "제3권",
     "chi": 41,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04406"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04406",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제25장",
+    "n": "3-25",
     "title": "게라사에서 — 귀신들린 자의 치유",
     "ready": true,
     "g": "제3권",
     "chi": 42,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04444"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04444",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제26장",
+    "n": "3-26",
     "title": "여인의 치유 - 그리스도의 개인적 외모 - 야이로의 딸을 살리심",
     "ready": true,
     "g": "제3권",
     "chi": 43,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04485"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04485",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제27장",
+    "n": "3-27",
     "title": "나사렛으로의 두 번째 방문 — 열두 제자의 파송",
     "ready": true,
     "g": "제3권",
     "chi": 44,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04609"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04609",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제28장",
+    "n": "3-28",
     "title": "예수께 대한 마지막 증거에서 감옥에서의 참수까지, 세례 요한 이야기",
     "ready": true,
     "g": "제3권",
     "chi": 45,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04746"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04746",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제29장",
+    "n": "3-29",
     "title": "오천 명을 먹이신 기적",
     "ready": true,
     "g": "제3권",
     "chi": 46,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04871"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04871",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제30장",
+    "n": "3-30",
     "title": "게네사렛 호수에서의 기적의 밤",
     "ready": true,
     "g": "제3권",
     "chi": 47,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04942"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p04942",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제31장",
+    "n": "3-31",
     "title": "정결에 관한 바리새인들의 트집과 순결에 관한 주님의 가르침 - '손 씻기'와 서원에 관한 전통들",
     "ready": true,
     "g": "제3권",
     "chi": 48,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05012"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05012",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제32장",
+    "n": "3-32",
     "title": "대중 감정의 대위기 — 가버나움 회당에서의 마지막 강론들 — 생명의 떡이신 그리스도 — 너희도 가려느냐?",
     "ready": true,
     "g": "제3권",
     "chi": 49,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05187"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05187",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제33장",
+    "n": "3-33",
     "title": "예수와 수로보니게 여인",
     "ready": true,
     "g": "제3권",
     "chi": 50,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05273"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05273",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제34장",
+    "n": "3-34",
     "title": "반이방인 인구 가운데서의 기적들의 모음",
     "ready": true,
     "g": "제3권",
     "chi": 51,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05302"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05302",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제35장",
+    "n": "3-35",
     "title": "두 가지 안식일 논쟁 - 제자들이 곡식 이삭을 자르는 것과, 손 마른 사람을 고치심",
     "ready": true,
     "g": "제3권",
     "chi": 52,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05349"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05349",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제36장",
+    "n": "3-36",
     "title": "사천 명을 먹이심 — 달마누다로 — 하늘로부터의 표적 — 가이사랴 빌립보로 여행 — 바리새인과 사두개인의 누룩은 무엇인가?",
     "ready": true,
     "g": "제3권",
     "chi": 53,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05432"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05432",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제37장",
+    "n": "3-37",
     "title": "위대한 고백 — 위대한 위임 — 위대한 가르침 — 위대한 시험 — 위대한 결단",
     "ready": true,
     "g": "제3권",
     "chi": 54,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05480"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05480",
+    "g2": "제3권"
    },
    {
-    "n": "제4권 제1장",
+    "n": "4-1",
     "title": "변화",
     "ready": true,
     "g": "제4권",
     "chi": 55,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05578"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05578",
+    "g2": "제4권"
    },
    {
     "n": "4-2",
@@ -70991,68 +71173,76 @@
     "g2": "제4권"
    },
    {
-    "n": "제4권 제4장",
+    "n": "4-4",
     "title": "예루살렘으로의 여정 — 복음서 서술 마지막 부분의 연대기적 배열 — 길에서의 첫 사건들",
     "ready": true,
     "g": "제4권",
     "chi": 57,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05796"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05796",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제5장",
+    "n": "4-5",
     "title": "예루살렘으로의 여행의 추가 사건들 - 칠십 인의 파송과 귀환 - 베다니의 집 - 마르다와 마리아",
     "ready": true,
     "g": "제4권",
     "chi": 58,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05855"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05855",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제6장",
+    "n": "4-6",
     "title": "초막절에—성전에서의 첫 강론",
     "ready": true,
     "g": "제4권",
     "chi": 59,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05958"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p05958",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제7장",
+    "n": "4-7",
     "title": "절기의 마지막 날, 큰 날에",
     "ready": true,
     "g": "제4권",
     "chi": 60,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p06009"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p06009",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제8장",
+    "n": "4-8",
     "title": "초막절 팔일절에 성전에서 가르치심",
     "ready": true,
     "g": "제4권",
     "chi": 61,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p06065"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p06065",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제10장",
+    "n": "4-10",
     "title": "'선한 목자'와 그분의 '한 양 떼' — 초막절에서의 마지막 담화",
     "ready": true,
     "g": "제4권",
     "chi": 62,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p06254"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p06254",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제12장",
+    "n": "4-12",
     "title": "바리새인의 집에서의 아침 식사 - 유대인들 사이의 식사와 잔치 - 바리새주의에 대한 그리스도의 마지막 베뢰아 경고",
     "ready": true,
     "g": "제4권",
     "chi": 63,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p06369"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p06369",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제13장",
+    "n": "4-13",
     "title": "제자들에게 — 두 가지 사건과 그 교훈",
     "ready": true,
     "g": "제4권",
     "chi": 64,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p06443"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p06443",
+    "g2": "제4권"
    },
    {
     "n": "4-14",
@@ -71073,12 +71263,13 @@
     "g2": "제4권"
    },
    {
-    "n": "제4권 제16장",
+    "n": "4-16",
     "title": "경고의 세 비유: 개인에게, 민족에게, 그리고 신정 국가에게 — 어리석은 부자 — 열매 없는 무화과나무 — 큰 잔치",
     "ready": true,
     "g": "제4권",
     "chi": 66,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p06647"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p06647",
+    "g2": "제4권"
    },
    {
     "n": "4-17",
@@ -71099,12 +71290,13 @@
     "g2": "제4권"
    },
    {
-    "n": "제4권 제19장",
+    "n": "4-19",
     "title": "베레아 연작의 마지막 세 비유: 불의한 재판관 - 자기의롭다고 여기는 바리새인과 세리 - 무자비한 종",
     "ready": true,
     "g": "제4권",
     "chi": 68,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p06928"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p06928",
+    "g2": "제4권"
    },
    {
     "n": "4-20",
@@ -71152,12 +71344,13 @@
     "g2": "제4권"
    },
    {
-    "n": "제5권 제1장",
+    "n": "5-1",
     "title": "고난주간의 첫째 날 - 종려주일 - 예루살렘으로의 왕의 입성",
     "ready": true,
     "g": "제5권",
     "chi": 70,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p07485"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p07485",
+    "g2": "제5권"
    },
    {
     "n": "5-4",
@@ -71205,68 +71398,76 @@
     "g2": "제5권"
    },
    {
-    "n": "제5권 제9장",
+    "n": "5-9",
     "title": "수난 주간의 다섯째 날 — 유월절을 준비하라!",
     "ready": true,
     "g": "제5권",
     "chi": 73,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p08244"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p08244",
+    "g2": "제5권"
    },
    {
-    "n": "제5권 제10장",
+    "n": "5-10",
     "title": "유월절 만찬 — 주의 만찬의 제정",
     "ready": true,
     "g": "제5권",
     "chi": 74,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p08318"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p08318",
+    "g2": "제5권"
    },
    {
-    "n": "제5권 제11장",
+    "n": "5-11",
     "title": "그리스도의 마지막 담화 - 성별의 기도. [5716]",
     "ready": true,
     "g": "제5권",
     "chi": 75,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p08438"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p08438",
+    "g2": "제5권"
    },
    {
-    "n": "제5권 제12장",
+    "n": "5-12",
     "title": "겟세마네",
     "ready": true,
     "g": "제5권",
     "chi": 76,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p08574"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p08574",
+    "g2": "제5권"
    },
    {
-    "n": "제5권 제13장",
+    "n": "5-13",
     "title": "목요일 밤 — 안나스와 가야바 앞에 — 베드로와 예수",
     "ready": true,
     "g": "제5권",
     "chi": 77,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p08665"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p08665",
+    "g2": "제5권"
    },
    {
-    "n": "제5권 제14장",
+    "n": "5-14",
     "title": "성금요일 아침",
     "ready": true,
     "g": "제5권",
     "chi": 78,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p08783"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p08783",
+    "g2": "제5권"
    },
    {
-    "n": "제5권 제15장",
+    "n": "5-15",
     "title": "십자가에 못 박히시고, 죽으시고, 묻히시다.'",
     "ready": true,
     "g": "제5권",
     "chi": 79,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p08876"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p08876",
+    "g2": "제5권"
    },
    {
-    "n": "제5권 제16장",
+    "n": "5-16",
     "title": "그리스도께서 죽은 자 가운데서 부활하심에 대하여",
     "ready": true,
     "g": "제5권",
     "chi": 80,
-    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p09116"
+    "pid": "edersheim-the-life-and-times-of-jesus-the-messiah-p09116",
+    "g2": "제5권"
    },
    {
     "n": "5-17",
@@ -73114,7 +73315,7 @@
     "g": "기독교의 참된 종교에 대한 간략하고 단순한 신앙고백과 해설, 등"
    },
    {
-    "n": "기독교의 참된 종교에 대한 간략하고 단순한 신앙고백과 해설, 등 제17장",
+    "n": "17",
     "title": "기독교의 참된 종교에 대한 간략하고 단순한 신앙고백과 해설, 등 · 하나님의 보편적이고 거룩한 교회와 교회의 유일한 머리에 대하여. [아우크스부르크 신앙고백, 제7, 8조]",
     "ready": true,
     "g": "기독교의 참된 종교에 대한 간략하고 단순한 신앙고백과 해설, 등",
@@ -73274,7 +73475,7 @@
     "g": "‘9. 그리스도인 사역의 신적 제정"
    },
    {
-    "n": "‘9. 그리스도인 사역의 신적 제정 제17장",
+    "n": "17",
     "title": "하나님의 보편적이고 거룩한 교회에 관하여, 그리고 교회의 오직 한 머리에 관하여",
     "ready": true,
     "g": "‘9. 그리스도인 사역의 신적 제정",
@@ -73282,7 +73483,7 @@
     "pid": "schaff-creeds-of-christendom-volume-iii-the-creeds-of-the-p05137"
    },
    {
-    "n": "‘9. 그리스도인 사역의 신적 제정 제18장",
+    "n": "18",
     "title": "교회의 사역자들, 그들의 제정과 직무에 관하여",
     "ready": true,
     "g": "‘9. 그리스도인 사역의 신적 제정",
@@ -73580,7 +73781,7 @@
     "g": "기독교계 신조들의 역사"
    },
    {
-    "n": "제9장",
+    "n": "9",
     "title": "자유의지와 인간의 능력에 관하여. — 인간의 의지와 도덕적 능력은 세 가지 상태로 보아야 한다. (2부)",
     "ready": true,
     "g": "기독교계 신조들의 역사",
@@ -76258,7 +76459,7 @@
     "pid": "schaff-anf01-the-apostolic-fathers-with-justin-martyr-and-p04815"
    },
    {
-    "n": "로마에서 고난받은 거룩한 순교자들 유스티누스 제5장",
+    "n": "5",
     "title": "판결이 선고되고 집행되다",
     "ready": true,
     "g": "로마에서 고난받은 거룩한 순교자들 유스티누스",
@@ -77265,6 +77466,15 @@
     "g2": "제4권"
    },
    {
+    "n": "4-27",
+    "title": "옛 사람들의 죄들, 곧 하나님의 불쾌함을 초래한 죄들은, 그분의 섭리로 기록되어 우리가 그로써 교훈을 얻고 교만으로 가득 차지 않게 하려 하였다. 그러므로 우리는 그리스도께서 전하신 하나님 외에 다른 하나님이 계셨다고 추론해서는 안 되며, 오히려 옛 사람들에게 형벌을 내리신 바로 그 한 하나님이 우리에게 더 무거운 형벌을 내리실까 두려워해야 한다",
+    "ready": true,
+    "chi": 42,
+    "pid": "schaff-anf01-the-apostolic-fathers-with-justin-martyr-and-p07160",
+    "g": "제4권",
+    "g2": "제4권"
+   },
+   {
     "n": "4-28",
     "title": "그리스도의 자비를 과장하면서 심판에 대해서는 침묵하고, 신약의 더 풍성한 은혜만을 바라보며, 그것이 우리에게 요구하는 더 높은 수준의 완전함을 잊어버린 채, 세상을 창조하신 분 너머에 또 다른 하나님이 있다고 증명하려 애쓰는 사람들은 스스로 무분별함을 드러낸다",
     "ready": true,
@@ -77622,6 +77832,15 @@
     "chi": 50,
     "pid": "schaff-anf01-the-apostolic-fathers-with-justin-martyr-and-p07932",
     "g": "이단 반박",
+    "g2": "제5권"
+   },
+   {
+    "n": "5-33",
+    "title": "―같은 명제에 대한 더 많은 증거. 그리스도께서 하신 약속들에서 끌어온 것으로, 그분께서 아버지의 왕국에서 자기 제자들과 함께 포도나무 열매로 된 것을 마실 것이라고 선언하시면서, 동시에 그들에게 백 배로 보상하고, 잔치에 참여하게 하겠다고 약속하셨을 때의 것이다. 야곱이 한 축복이 이미 이것을 가리켰는데, 파피아스와 장로들이 그것을 해석한 대로이다",
+    "ready": true,
+    "chi": 50,
+    "pid": "schaff-anf01-the-apostolic-fathers-with-justin-martyr-and-p07947",
+    "g": "제5권",
     "g2": "제5권"
    },
    {
@@ -78754,7 +78973,7 @@
     "g": "아테네인, 철학자이자 그리스도인인 자의 죽은 자의 부활에 관하여"
    },
    {
-    "n": "아테네인, 철학자이자 그리스도인인 자의 죽은 자의 부활에 관하여 제25장",
+    "n": "25",
     "title": "논증의 계속과 결론",
     "ready": true,
     "g": "아테네인, 철학자이자 그리스도인인 자의 죽은 자의 부활에 관하여",
@@ -78762,7 +78981,7 @@
     "pid": "schaff-anf02-fathers-of-the-second-century-p02114"
    },
    {
-    "n": "아테네인, 철학자이자 그리스도인인 자의 죽은 자의 부활에 관하여 제1장",
+    "n": "1",
     "title": "우상 숭배의 불경건한 비의들을 버리고 신적 말씀과 아버지 하나님을 경배하라는 권면",
     "ready": true,
     "g": "아테네인, 철학자이자 그리스도인인 자의 죽은 자의 부활에 관하여",
@@ -78834,7 +79053,7 @@
     "g": "아테네인, 철학자이자 그리스도인인 자의 죽은 자의 부활에 관하여"
    },
    {
-    "n": "아테네인, 철학자이자 그리스도인인 자의 죽은 자의 부활에 관하여 제10장",
+    "n": "10",
     "title": "조상들의 관습을 버리는 것이 옳지 않다는 이교도들의 반론에 대한 답변",
     "ready": true,
     "g": "아테네인, 철학자이자 그리스도인인 자의 죽은 자의 부활에 관하여",
@@ -78842,7 +79061,7 @@
     "pid": "schaff-anf02-fathers-of-the-second-century-p02636"
    },
    {
-    "n": "아테네인, 철학자이자 그리스도인인 자의 죽은 자의 부활에 관하여 제11장",
+    "n": "11",
     "title": "그리스도의 오심을 통해 인간에게 베풀어진 유익이 얼마나 큰가",
     "ready": true,
     "g": "아테네인, 철학자이자 그리스도인인 자의 죽은 자의 부활에 관하여",
@@ -78858,36 +79077,40 @@
     "pid": "schaff-anf02-fathers-of-the-second-century-p02712"
    },
    {
-    "n": "제1권 제5장",
+    "n": "1-5",
     "title": "진리에 따라 걷는 모든 자는 하나님의 자녀이다",
     "ready": true,
     "g": "제1권",
     "chi": 26,
-    "pid": "schaff-anf02-fathers-of-the-second-century-p02786"
+    "pid": "schaff-anf02-fathers-of-the-second-century-p02786",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제6장",
+    "n": "1-6",
     "title": "자녀라는 이름이 기초 원리에 대한 교훈을 함의하지 않는다",
     "ready": true,
     "g": "제1권",
     "chi": 27,
-    "pid": "schaff-anf02-fathers-of-the-second-century-p02829"
+    "pid": "schaff-anf02-fathers-of-the-second-century-p02829",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제7장",
+    "n": "1-7",
     "title": "교사가 누구이며, 그분의 가르침에 관하여",
     "ready": true,
     "g": "제1권",
     "chi": 28,
-    "pid": "schaff-anf02-fathers-of-the-second-century-p02913"
+    "pid": "schaff-anf02-fathers-of-the-second-century-p02913",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제8장",
+    "n": "1-8",
     "title": "공의로운 것은 선하지 않다고 생각하는 자들을 반박함",
     "ready": true,
     "g": "제1권",
     "chi": 29,
-    "pid": "schaff-anf02-fathers-of-the-second-century-p02957"
+    "pid": "schaff-anf02-fathers-of-the-second-century-p02957",
+    "g2": "제1권"
    },
    {
     "n": "1-9",
@@ -78935,12 +79158,13 @@
     "g2": "제1권"
    },
    {
-    "n": "제2권 제1장",
+    "n": "2-1",
     "title": "먹는 것에 관하여",
     "ready": true,
     "g": "제2권",
     "chi": 31,
-    "pid": "schaff-anf02-fathers-of-the-second-century-p03152"
+    "pid": "schaff-anf02-fathers-of-the-second-century-p03152",
+    "g2": "제2권"
    },
    {
     "n": "2-2",
@@ -78988,12 +79212,13 @@
     "g2": "제2권"
    },
    {
-    "n": "제2권 제7장",
+    "n": "2-7",
     "title": "함께 사는 자들을 위한 지시",
     "ready": true,
     "g": "제2권",
     "chi": 33,
-    "pid": "schaff-anf02-fathers-of-the-second-century-p03369"
+    "pid": "schaff-anf02-fathers-of-the-second-century-p03369",
+    "g2": "제2권"
    },
    {
     "n": "2-8",
@@ -79014,12 +79239,13 @@
     "g2": "제2권"
    },
    {
-    "n": "제2권 제10장",
+    "n": "2-10",
     "title": "— 자녀 출산에 관해 다루어야 할 사항들. [1490]",
     "ready": true,
     "g": "제2권",
     "chi": 35,
-    "pid": "schaff-anf02-fathers-of-the-second-century-p03475"
+    "pid": "schaff-anf02-fathers-of-the-second-century-p03475",
+    "g2": "제2권"
    },
    {
     "n": "2-11",
@@ -79049,7 +79275,7 @@
     "g2": "제2권"
    },
    {
-    "n": "교육자 제2장",
+    "n": "2",
     "title": "몸을 꾸미는 것에 반대하여",
     "ready": true,
     "g": "교육자",
@@ -79121,7 +79347,7 @@
     "g": "교육자"
    },
    {
-    "n": "교육자 제11장",
+    "n": "11",
     "title": "―그리스도인의 삶에 대한 간략한 개관",
     "ready": true,
     "g": "교육자",
@@ -79129,7 +79355,7 @@
     "pid": "schaff-anf02-fathers-of-the-second-century-p03870"
    },
    {
-    "n": "교육자 제12장",
+    "n": "12",
     "title": "계속: 성경 본문과 함께",
     "ready": true,
     "g": "교육자",
@@ -79638,7 +79864,7 @@
     "g": "『스트로마타』, 또는 『잡록』"
    },
    {
-    "n": "『스트로마타』, 또는 『잡록』 제6장",
+    "n": "6",
     "title": "이단자들의 둘째 종류를 다룬다, 곧 만유의 창조주이신 하나님에 대한 불경건한 견해에서 절제를 행하는 자들",
     "ready": true,
     "g": "『스트로마타』, 또는 『잡록』",
@@ -79787,7 +80013,7 @@
     "g2": "제4권"
    },
    {
-    "n": "『스트로마타』, 곧 『잡록』 제6장",
+    "n": "6",
     "title": "팔복에 관한 몇 가지 요점",
     "ready": true,
     "g": "『스트로마타』, 곧 『잡록』",
@@ -79795,7 +80021,7 @@
     "pid": "schaff-anf02-fathers-of-the-second-century-p05942"
    },
    {
-    "n": "『스트로마타』, 곧 『잡록』 제7장",
+    "n": "7",
     "title": "순교자의 복됨",
     "ready": true,
     "g": "『스트로마타』, 곧 『잡록』",
@@ -79947,7 +80173,7 @@
     "g": "『스트로마타』, 곧 『잡록』"
    },
    {
-    "n": "『스트로마타』, 곧 『잡록』 제26장",
+    "n": "26",
     "title": "완전한 사람이 몸과 세상의 것들을 다루는 방식",
     "ready": true,
     "g": "『스트로마타』, 곧 『잡록』",
@@ -80206,7 +80432,7 @@
     "pid": "schaff-anf02-fathers-of-the-second-century-p08304"
    },
    {
-    "n": "『스트로마타』, 곧 잡록집 제2장",
+    "n": "2",
     "title": "아들은 모든 이의 통치자요 구주이시다",
     "ready": true,
     "g": "『스트로마타』, 곧 잡록집",
@@ -80238,7 +80464,7 @@
     "g": "『스트로마타』, 곧 잡록집"
    },
    {
-    "n": "『스트로마타』, 곧 잡록집 제6장",
+    "n": "6",
     "title": "순결한 마음에서 끊임없이 드리는 기도와 찬양이 희생 제사보다 훨씬 낫다",
     "ready": true,
     "g": "『스트로마타』, 곧 잡록집",
@@ -80278,7 +80504,7 @@
     "g": "『스트로마타』, 곧 잡록집"
    },
    {
-    "n": "『스트로마타』, 곧 잡록집 제11장",
+    "n": "11",
     "title": "영지주의자의 삶에 대한 기술",
     "ready": true,
     "g": "『스트로마타』, 곧 잡록집",
@@ -80342,7 +80568,7 @@
     "g": "『스트로마타』, 곧 잡록집"
    },
    {
-    "n": "『스트로마타』, 또는 『잡록』 제9장",
+    "n": "9",
     "title": "원인의 서로 다른 종류에 대하여",
     "ready": true,
     "g": "『스트로마타』, 또는 『잡록』",
@@ -80384,7 +80610,7 @@
     "pid": "schaff-anf03-latin-christianity-its-founder-tertullian-p00001"
    },
    {
-    "n": "변증 제1장",
+    "n": "1",
     "title": "",
     "ready": true,
     "g": "변증",
@@ -80648,7 +80874,7 @@
     "pid": "schaff-anf03-latin-christianity-its-founder-tertullian-p01728"
    },
    {
-    "n": "유대인들에 대한 답변 제8장",
+    "n": "8",
     "title": "그리스도의 탄생과 수난의 때, 그리고 예루살렘의 멸망에 대하여",
     "ready": true,
     "g": "유대인들에 대한 답변",
@@ -80656,7 +80882,7 @@
     "pid": "schaff-anf03-latin-christianity-its-founder-tertullian-p01886"
    },
    {
-    "n": "유대인들에 대한 답변 제9장",
+    "n": "9",
     "title": "그리스도의 탄생과 업적에 대한 예언들에 관하여",
     "ready": true,
     "g": "유대인들에 대한 답변",
@@ -80688,7 +80914,7 @@
     "g": "유대인들에 대한 답변"
    },
    {
-    "n": "유대인들에 대한 답변 제13장",
+    "n": "13",
     "title": "예루살렘의 파괴와 유대의 황폐로부터의 논증",
     "ready": true,
     "g": "유대인들에 대한 답변",
@@ -80704,7 +80930,7 @@
     "pid": "schaff-anf03-latin-christianity-its-founder-tertullian-p02172"
    },
    {
-    "n": "영혼에 관한 논고 제17장",
+    "n": "17",
     "title": "플라톤이 비난한 감각들의 진실성, 그리스도 자신이 옹호하시다",
     "ready": true,
     "g": "영혼에 관한 논고",
@@ -81800,7 +82026,7 @@
     "g": "마르키온을 반박하는 다섯 권의 책"
    },
    {
-    "n": "제24장",
+    "n": "24",
     "title": "성도들과 함께하는 그리스도의 천년 영광과 하늘 영광",
     "ready": true,
     "g": "마르키온을 반박하는 다섯 권의 책",
@@ -81808,12 +82034,13 @@
     "pid": "schaff-anf03-latin-christianity-its-founder-tertullian-p04657"
    },
    {
-    "n": "제4권",
+    "n": "4-1",
     "title": "마르키온의 대조들을 검토하여 마르키온 자신의 복음서의 시험에 가져옴. 구약과 신약의 경륜들에 있는 어떤 참된 대조들. 이 변화들은 그것들을 명령하신 동일하신 한",
     "ready": true,
     "g": "마르키온을 반박하는 다섯 권의 책",
     "chi": 38,
-    "pid": "schaff-anf03-latin-christianity-its-founder-tertullian-p04704"
+    "pid": "schaff-anf03-latin-christianity-its-founder-tertullian-p04706",
+    "g2": "제4권"
    },
    {
     "n": "4",
@@ -83730,7 +83957,7 @@
     "pid": "schaff-anf04-fathers-of-the-third-century-tertullian-part-p00001"
    },
    {
-    "n": "팔리움에 관하여 제3장",
+    "n": "3",
     "title": "짐승들도 마찬가지로 변이의 법칙에 종속된다",
     "ready": true,
     "g": "팔리움에 관하여",
@@ -83778,7 +84005,7 @@
     "g": "팔리움에 관하여"
    },
    {
-    "n": "제17장",
+    "n": "17",
     "title": "이방인의 본보기들이 이 \"육체의 연약함\"을 부끄럽게 여기라고 외친다. [690]",
     "ready": true,
     "g": "팔리움에 관하여",
@@ -83946,7 +84173,7 @@
     "pid": "schaff-anf04-fathers-of-the-third-century-tertullian-part-p01382"
    },
    {
-    "n": "제17장",
+    "n": "17",
     "title": "결론",
     "ready": true,
     "g": "팔리움에 관하여",
@@ -83994,12 +84221,13 @@
     "pid": "schaff-anf04-fathers-of-the-third-century-tertullian-part-p04365"
    },
    {
-    "n": "제5권",
+    "n": "5-1",
     "title": "마르키온의 여러 이단들에 대한 일반적인 답변. [1625]",
     "ready": true,
     "g": "팔리움에 관하여",
     "chi": 16,
-    "pid": "schaff-anf04-fathers-of-the-third-century-tertullian-part-p04768"
+    "pid": "schaff-anf04-fathers-of-the-third-century-tertullian-part-p05241",
+    "g2": "제5권"
    },
    {
     "n": "7",
@@ -84218,7 +84446,7 @@
     "pid": "schaff-anf04-fathers-of-the-third-century-tertullian-part-p05769"
    },
    {
-    "n": "루피누스의 서문 제1장",
+    "n": "1",
     "title": "하나님에 관하여",
     "ready": true,
     "g": "루피누스의 서문",
@@ -84226,7 +84454,7 @@
     "pid": "schaff-anf04-fathers-of-the-third-century-tertullian-part-p05804"
    },
    {
-    "n": "루피누스의 서문 제2장",
+    "n": "2",
     "title": "그리스도에 대하여",
     "ready": true,
     "g": "루피누스의 서문",
@@ -84250,7 +84478,7 @@
     "g": "루피누스의 서문"
    },
    {
-    "n": "루피누스의 서문 제5장",
+    "n": "5",
     "title": "이성적 본성들에 관하여",
     "ready": true,
     "g": "루피누스의 서문",
@@ -84258,7 +84486,7 @@
     "pid": "schaff-anf04-fathers-of-the-third-century-tertullian-part-p05931"
    },
    {
-    "n": "루피누스의 서문 제6장",
+    "n": "6",
     "title": "종말 또는 완성에 관하여",
     "ready": true,
     "g": "루피누스의 서문",
@@ -84266,7 +84494,7 @@
     "pid": "schaff-anf04-fathers-of-the-third-century-tertullian-part-p05952"
    },
    {
-    "n": "루피누스의 서문 제7장",
+    "n": "7",
     "title": "무형체적 존재와 형체적 존재에 관하여",
     "ready": true,
     "g": "루피누스의 서문",
@@ -84274,7 +84502,7 @@
     "pid": "schaff-anf04-fathers-of-the-third-century-tertullian-part-p05968"
    },
    {
-    "n": "루피누스의 서문 제8장",
+    "n": "8",
     "title": "천사들에 관하여",
     "ready": true,
     "g": "루피누스의 서문",
@@ -84444,7 +84672,7 @@
     "pid": "schaff-anf04-fathers-of-the-third-century-tertullian-part-p06783"
    },
    {
-    "n": "같은 책에서 발췌한 또 다른 단편 제1장",
+    "n": "1",
     "title": "성경은 하나님께 영감을 받은 것이다",
     "ready": true,
     "g": "같은 책에서 발췌한 또 다른 단편",
@@ -85202,6 +85430,15 @@
     "g2": "제5권"
    },
    {
+    "n": "5-2",
+    "title": "나아세니파는 자기들의 체계를 마리암네를 통해 주님의 형제 야고보에게 돌린다; 실제로는 고대의 신비들로 거슬러 올라갈 수 있다; \"토마에 따른 복음\"에 주어진 그들의 심리학; 영혼에 대한 아시리아 이론; 나아세니파와 아시리아인들의 체계 비교; 나아세니파가 프리기아와 이집트의 신비들에서 끌어낸 지지; 이시스 신비; 나아세니파에 의해 알레고리화된 이 신비들",
+    "ready": true,
+    "chi": 5,
+    "pid": "schaff-anf05-fathers-of-the-third-century-hippolytus-cyprian-p00658",
+    "g": "제5권",
+    "g2": "제5권"
+   },
+   {
     "n": "5-5",
     "title": "그들의 찬가 중 하나에서 취한 나아세니의 체계에 대한 설명",
     "ready": true,
@@ -85909,7 +86146,7 @@
     "g": "그리고 결론으로, 진리의 교리가 무엇인지"
    },
    {
-    "n": "그리고 결론으로, 진리의 교리가 무엇인지 제29장",
+    "n": "29",
     "title": "진리의 교리 계속",
     "ready": true,
     "g": "그리고 결론으로, 진리의 교리가 무엇인지",
@@ -85917,7 +86154,7 @@
     "pid": "schaff-anf05-fathers-of-the-third-century-hippolytus-cyprian-p02018"
    },
    {
-    "n": "그리고 결론으로, 진리의 교리가 무엇인지 제30장",
+    "n": "30",
     "title": "저자의 결론적 권면",
     "ready": true,
     "g": "그리고 결론으로, 진리의 교리가 무엇인지",
@@ -86061,7 +86298,7 @@
     "pid": "schaff-anf05-fathers-of-the-third-century-hippolytus-cyprian-p08622"
    },
    {
-    "n": "삼위일체에 관한 노바티아누스의 논고 제2장",
+    "n": "2",
     "title": "서문",
     "ready": true,
     "g": "삼위일체에 관한 노바티아누스의 논고",
@@ -86399,7 +86636,7 @@
     "g": "전도서의 의역"
    },
    {
-    "n": "제12장",
+    "n": "12",
     "title": "kathexei plege. OEcolampadius는 이를 magnus enim fons로 옮기는데, 분명히 pege로 읽은 것이다",
     "ready": true,
     "g": "전도서의 의역",
@@ -86439,7 +86676,7 @@
     "pid": "schaff-anf06-fathers-of-the-third-century-gregory-thaumaturgus-p01211"
    },
    {
-    "n": "제2장",
+    "n": "2",
     "title": "1절. \"나는 내 마음으로 말하기를, 오라, 즐거움으로 시험하고 선을 보라 하였으나. 이것도 허무하도다.\"",
     "ready": true,
     "g": "전도서의 의역",
@@ -86671,7 +86908,7 @@
     "g": "마니교도들에 관하여"
    },
    {
-    "n": "제26장",
+    "n": "26",
     "title": "마니교도들의 많이 회자되는 불; 그 불 자체가 물질임",
     "ready": true,
     "g": "마니교도들에 관하여",
@@ -86945,7 +87182,7 @@
     "g": "서문.--진리에 대한 지식이 얼마나 큰 가치를 지니며…"
    },
    {
-    "n": "서문.--진리에 대한 지식이 얼마나 큰 가치를 지니며… 제20장",
+    "n": "20",
     "title": "로마인들 특유의 신들과 그들의 신성한 의례에 관하여",
     "ready": true,
     "g": "서문.--진리에 대한 지식이 얼마나 큰 가치를 지니며…",
@@ -87940,6 +88177,258 @@
     "g": "신적인 제도의 가르침"
    },
    {
+    "n": "7-3",
+    "title": "한 분의 하나님에 관한 시인들의 증언",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02643",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-4",
+    "title": "하나님의 유일성에 대한 철학자들의 증언",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02647",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-5",
+    "title": "예언하는 여인들--즉 시빌들--이 오직 한 분의 하나님만이 계신다고 선언한다는 것에 관하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02652",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-6",
+    "title": "하나님은 영원하시고 불멸하시므로, 성별과 계승을 필요로 하지 않으신다는 것에 관하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02657",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-7",
+    "title": "헤라클레스의 악한 삶과 죽음에 관하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02659",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-8",
+    "title": "아에스쿨라피우스, 아폴로, 마르스, 카스토르와 폴룩스, 그리고 메르쿠리우스와 바쿠스에 관하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02663",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-9",
+    "title": "신들의 수치스러운 행위들에 관하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02670",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-10",
+    "title": "유피테르와 그의 방탕한 삶에 관하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02672",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-11",
+    "title": "시인들이 유피테르의 추악함을 가린 다양한 상징들",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02675",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-12",
+    "title": "시인들은 신들에 관한 그 모든 일을 발명하지 않는다",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02678",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-13",
+    "title": "유피테르의 행위는 역사가 에우헤메루스에게서 전해진다",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02680",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-14",
+    "title": "사투르누스와 우라누스의 행위는 역사가들에게서 취했다",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02684",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-20",
+    "title": "로마인들에게 고유한 신들에 관하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02687",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-21",
+    "title": "로마 신들의 거룩한 의식들에 관하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02692",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-22",
+    "title": "파우누스와 누마가 도입한 거룩한 의식들에 관하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02694",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-23",
+    "title": "야만인들의 신들과 거룩한 의식들에 관하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02701",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-24",
+    "title": "거룩한 의식들과 미신들의 기원에 관하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02706",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-25",
+    "title": "황금시대와 형상들과 인간을 처음 만든 프로메테우스에 관하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02711",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-26",
+    "title": "원소들과 별들의 숭배에 관하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02719",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-27",
+    "title": "인간의 창조와 죄와 처벌에 관하여. 그리고 선한 천사들과 악한 천사들에 관하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02723",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-28",
+    "title": "귀신들과 그들의 악한 행실에 대하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02732",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-29",
+    "title": "하나님의 인내와 섭리에 대하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02735",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-30",
+    "title": "거짓 지혜에 대하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02744",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-31",
+    "title": "지식과 추측에 대하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02748",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-32",
+    "title": "철학자들의 학파들과 그들의 불일치에 대하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02751",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-33",
+    "title": "삶에서 추구해야 할 최고선이 무엇인가에 대하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02754",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-34",
+    "title": "사람은 의를 위해 태어났음에 대하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02760",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-35",
+    "title": "불멸이 최고선임에 대하여",
+    "ready": true,
+    "chi": 26,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p02765",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
     "n": "36",
     "title": "철학자들, 곧 에피쿠로스와 피타고라스에 대하여",
     "ready": true,
@@ -88212,6 +88701,51 @@
     "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p03296"
    },
    {
+    "n": "7-15",
+    "title": "목소리에 대하여",
+    "ready": true,
+    "chi": 31,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p03515",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-16",
+    "title": "마음과 그 자리에 대하여",
+    "ready": true,
+    "chi": 31,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p03519",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-17",
+    "title": "영혼에 관하여, 그리고 철학자들이 그에 관해 가진 견해",
+    "ready": true,
+    "chi": 31,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p03529",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-18",
+    "title": "영혼과 정신, 그리고 그 감정에 관하여",
+    "ready": true,
+    "chi": 31,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p03534",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
+    "n": "7-19",
+    "title": "영혼에 관하여, 그리고 그것이 하나님에 의해 주어짐에 관하여",
+    "ready": true,
+    "chi": 31,
+    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p03551",
+    "g": "제7권",
+    "g2": "제7권"
+   },
+   {
     "n": "18",
     "title": "",
     "ready": true,
@@ -88476,7 +89010,7 @@
     "g": "열두 사도들을 통하여 열방에 전하신 주님의 가르침"
    },
    {
-    "n": "열두 사도들을 통하여 열방에 전하신 주님의 가르침 제11장",
+    "n": "11",
     "title": "교사들과 사도들과 선지자들에 관하여",
     "ready": true,
     "g": "열두 사도들을 통하여 열방에 전하신 주님의 가르침",
@@ -88514,14 +89048,6 @@
     "g": "열두 사도들을 통하여 열방에 전하신 주님의 가르침",
     "chi": 39,
     "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p05401"
-   },
-   {
-    "n": "제5권",
-    "title": "제1절--순교자들에 관하여",
-    "ready": true,
-    "g": "열두 사도들을 통하여 열방에 전하신 주님의 가르침",
-    "chi": 40,
-    "pid": "schaff-anf07-fathers-of-the-third-and-fourth-centuries-p05472"
    },
    {
     "n": "제6권",
@@ -93826,7 +94352,7 @@
     "pid": "schaff-anf08-the-twelve-patriarchs-excerpts-and-epistles-the-p05479"
    },
    {
-    "n": "요셉의 이야기 제5장",
+    "n": "5",
     "title": "제5장 (1부)",
     "ready": true,
     "g": "요셉의 이야기",
@@ -93972,7 +94498,7 @@
     "pid": "schaff-anf09-the-gospel-of-peter-the-diatessaron-of-tatian-the-p05080"
    },
    {
-    "n": "세드락의 묵시록 제1장",
+    "n": "1",
     "title": "서론",
     "ready": true,
     "g": "세드락의 묵시록",
@@ -96208,7 +96734,7 @@
     "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p00001"
    },
    {
-    "n": "의 생애와 저작들 제2장",
+    "n": "2",
     "title": "의 생애와 저작들 · 에우세비우스의 저작들",
     "ready": true,
     "g": "의 생애와 저작들",
@@ -96224,7 +96750,7 @@
     "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p00252"
    },
    {
-    "n": "에우세비우스의 교회사 제2장",
+    "n": "2",
     "title": "우리 구주이자 주 예수 그리스도의 선재와 신성에 대한 개요",
     "ready": true,
     "g": "에우세비우스의 교회사",
@@ -96264,7 +96790,7 @@
     "g": "에우세비우스의 교회사"
    },
    {
-    "n": "에우세비우스의 교회사 제7장",
+    "n": "7",
     "title": "그리스도의 족보에 관한 복음서들의 주장된 불일치",
     "ready": true,
     "g": "에우세비우스의 교회사",
@@ -96304,7 +96830,7 @@
     "g": "에우세비우스의 교회사"
    },
    {
-    "n": "에우세비우스의 교회사 제12장",
+    "n": "12",
     "title": "우리 구주의 제자들",
     "ready": true,
     "g": "에우세비우스의 교회사",
@@ -96312,7 +96838,7 @@
     "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p00821"
    },
    {
-    "n": "에우세비우스의 교회사 제13장",
+    "n": "13",
     "title": "에데사인들의 왕에 관한 이야기",
     "ready": true,
     "g": "에우세비우스의 교회사",
@@ -96320,7 +96846,7 @@
     "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p00841"
    },
    {
-    "n": "에우세비우스의 교회사 제1장",
+    "n": "1",
     "title": "그리스도께서 승천하신 후 사도들이 취한 행로",
     "ready": true,
     "g": "에우세비우스의 교회사",
@@ -96448,7 +96974,7 @@
     "g": "에우세비우스의 교회사"
    },
    {
-    "n": "에우세비우스의 교회사 제17장",
+    "n": "17",
     "title": "이집트의 금욕주의자들에 대한 필로의 기록",
     "ready": true,
     "g": "에우세비우스의 교회사",
@@ -96488,7 +97014,7 @@
     "g": "에우세비우스의 교회사"
    },
    {
-    "n": "에우세비우스의 교회사 제22장",
+    "n": "22",
     "title": "바울이 유대에서 결박되어 로마로 보내졌고, 변론했으며, 모든 혐의에서 무죄 판결을 받았다",
     "ready": true,
     "g": "에우세비우스의 교회사",
@@ -96546,12 +97072,13 @@
     "g2": "제1권"
    },
    {
-    "n": "제3권 제3장",
+    "n": "3-3",
     "title": "사도들의 서신들",
     "ready": true,
     "g": "제3권",
     "chi": 20,
-    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p01435"
+    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p01435",
+    "g2": "제3권"
    },
    {
     "n": "3-4",
@@ -96878,12 +97405,13 @@
     "g2": "제4권"
    },
    {
-    "n": "제4권 제7장",
+    "n": "4-7",
     "title": "그 시기에 거짓으로 그렇게 불리는 지식의 지도자들이 된 사람들. [1015]",
     "ready": true,
     "g": "제4권",
     "chi": 30,
-    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p02187"
+    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p02187",
+    "g2": "제4권"
    },
    {
     "n": "4-8",
@@ -96940,20 +97468,22 @@
     "g2": "제4권"
    },
    {
-    "n": "제4권 제14장",
+    "n": "4-14",
     "title": "사도들의 친구 폴리카르푸스에 관해 전해진 사정들",
     "ready": true,
     "g": "제4권",
     "chi": 33,
-    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p02339"
+    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p02339",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제15장",
+    "n": "4-15",
     "title": "베루스 치하에서 [1131] 폴리카르푸스가 다른 이들과 함께 스미르나에서 순교하다",
     "ready": true,
     "g": "제4권",
     "chi": 34,
-    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p02369"
+    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p02369",
+    "g2": "제4권"
    },
    {
     "n": "4-16",
@@ -96974,12 +97504,13 @@
     "g2": "제4권"
    },
    {
-    "n": "제4권 제18장",
+    "n": "4-18",
     "title": "우리에게 전해진 유스티누스의 저술들",
     "ready": true,
     "g": "제4권",
     "chi": 36,
-    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p02504"
+    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p02504",
+    "g2": "제4권"
    },
    {
     "n": "4-23",
@@ -97278,20 +97809,22 @@
     "g2": "제6권"
    },
    {
-    "n": "제6권 제11장",
+    "n": "6-11",
     "title": "알렉산데르",
     "ready": true,
     "g": "제6권",
     "chi": 48,
-    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p03596"
+    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p03596",
+    "g2": "제6권"
    },
    {
-    "n": "제6권 제12장",
+    "n": "6-12",
     "title": "세라피온과 현존하는 그의 저작들",
     "ready": true,
     "g": "제6권",
     "chi": 49,
-    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p03614"
+    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p03614",
+    "g2": "제6권"
    },
    {
     "n": "6-13",
@@ -97366,12 +97899,13 @@
     "g2": "제6권"
    },
    {
-    "n": "제6권 제21장",
+    "n": "6-21",
     "title": "그때 잘 알려졌던 감독들",
     "ready": true,
     "g": "제6권",
     "chi": 53,
-    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p03793"
+    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p03793",
+    "g2": "제6권"
    },
    {
     "n": "6-22",
@@ -97626,12 +98160,13 @@
     "g2": "제7권"
    },
    {
-    "n": "제7권 제10장",
+    "n": "7-10",
     "title": "발레리아누스와 그 아래에서의 박해",
     "ready": true,
     "g": "제7권",
     "chi": 60,
-    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p04271"
+    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p04271",
+    "g2": "제7권"
    },
    {
     "n": "7-11",
@@ -98057,12 +98592,13 @@
     "g2": "제9권"
    },
    {
-    "n": "제9권 제9장",
+    "n": "9-9",
     "title": "하나님을 사랑하는 황제들의 승리.[2748]",
     "ready": true,
     "g": "제9권",
     "chi": 70,
-    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p05395"
+    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p05395",
+    "g2": "제9권"
    },
    {
     "n": "9-10",
@@ -98110,12 +98646,13 @@
     "g2": "제10권"
    },
    {
-    "n": "제10권 제4장",
+    "n": "10-4",
     "title": "사태의 찬란함에 대한 찬양 연설",
     "ready": true,
     "g": "제10권",
     "chi": 72,
-    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p05533"
+    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p05533",
+    "g2": "제10권"
    },
    {
     "n": "10-5",
@@ -98195,7 +98732,7 @@
     "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p05910"
    },
    {
-    "n": "제1장",
+    "n": "1",
     "title": "생애",
     "ready": true,
     "g": "제10권",
@@ -98203,7 +98740,7 @@
     "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p06317"
    },
    {
-    "n": "제2장",
+    "n": "2",
     "title": "성격",
     "ready": true,
     "g": "제10권",
@@ -98211,7 +98748,7 @@
     "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p06398"
    },
    {
-    "n": "제3장",
+    "n": "3",
     "title": "저작들",
     "ready": true,
     "g": "제10권",
@@ -98219,7 +98756,7 @@
     "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p06447"
    },
    {
-    "n": "5. 탐욕에 관하여 궁정 신하를 꾸짖은 것 (V. C. 4. 30) 제4장",
+    "n": "4",
     "title": "5. 탐욕에 관하여 궁정 신하를 꾸짖은 것 (V. C. 4. 30) · 신화적 콘스탄티누스",
     "ready": true,
     "g": "5. 탐욕에 관하여 궁정 신하를 꾸짖은 것 (V. C. 4. 30)",
@@ -98259,6 +98796,15 @@
     "chi": 84,
     "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p07297",
     "g": "에우세비우스 팜필루스",
+    "g2": "제1권"
+   },
+   {
+    "n": "1-60",
+    "title": "칙령 말미의 권고. 아무도 자기 이웃을 괴롭혀서는 안 된다는 것",
+    "ready": true,
+    "chi": 84,
+    "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p07481",
+    "g": "제1권",
     "g2": "제1권"
    },
    {
@@ -98471,7 +99017,7 @@
     "g": "연설문 서문"
    },
    {
-    "n": "연설문 서문 제11장",
+    "n": "11",
     "title": "",
     "ready": true,
     "g": "연설문 서문",
@@ -98479,7 +99025,7 @@
     "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p08436"
    },
    {
-    "n": "연설문 서문 제12장",
+    "n": "12",
     "title": "",
     "ready": true,
     "g": "연설문 서문",
@@ -98495,7 +99041,7 @@
     "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p08491"
    },
    {
-    "n": "연설문 서문 제17장",
+    "n": "17",
     "title": "",
     "ready": true,
     "g": "연설문 서문",
@@ -98503,7 +99049,7 @@
     "pid": "schaff-npnf2-01-eusebius-pamphilius-church-history-life-of-p08569"
    },
    {
-    "n": "연설문 서문 제18장",
+    "n": "18",
     "title": "",
     "ready": true,
     "g": "연설문 서문",
@@ -98962,7 +99508,7 @@
     "g": "또 다른 신앙 해설"
    },
    {
-    "n": "또 다른 신앙 해설 제37장",
+    "n": "37",
     "title": "아리미눔 공의회와 거기서 공포된 신조에 관하여 [391]",
     "ready": true,
     "g": "또 다른 신앙 해설",
@@ -101832,12 +102378,13 @@
     "g2": "제9권"
    },
    {
-    "n": "제9권 제17장",
+    "n": "9-17",
     "title": "선지자 스가랴와 첫 순교자 스데반의 유해 발견",
     "ready": true,
     "g": "제9권",
     "chi": 50,
-    "pid": "schaff-npnf2-02-socrates-and-sozomenus-ecclesiastical-histories-p04026"
+    "pid": "schaff-npnf2-02-socrates-and-sozomenus-ecclesiastical-histories-p04026",
+    "g2": "제9권"
    }
   ],
   "topics": [
@@ -104548,11 +105095,12 @@
     "pid": "schaff-npnf2-09-hilary-of-poitiers-john-of-damascus-p01550"
    },
    {
-    "n": "제9권",
-    "title": "",
+    "n": "9-1",
+    "title": "신성은 파악할 수 없으며, 거룩한 선지자들과 사도들과 복음서 기자들에 의해 우리에게 전해지지 않은 것들을 엿보고 간섭해서는 안 된다는 것에 관하여",
     "ready": true,
-    "chi": 12,
-    "pid": "schaff-npnf2-09-hilary-of-poitiers-john-of-damascus-p01681"
+    "chi": 15,
+    "pid": "schaff-npnf2-09-hilary-of-poitiers-john-of-damascus-p02480",
+    "g2": "제9권"
    },
    {
     "n": "제10권",
@@ -104953,11 +105501,12 @@
     "g2": "제3권"
    },
    {
-    "n": "제3권 제14장",
+    "n": "3-14",
     "title": "우리 주 예수 그리스도의 의지와 자유의지에 관하여",
     "ready": true,
     "chi": 22,
-    "pid": "schaff-npnf2-09-hilary-of-poitiers-john-of-damascus-p03549"
+    "pid": "schaff-npnf2-09-hilary-of-poitiers-john-of-damascus-p03549",
+    "g2": "제3권"
    },
    {
     "n": "3-15",
@@ -105080,11 +105629,12 @@
     "g2": "제3권"
    },
    {
-    "n": "제4권 제13장",
+    "n": "4-13",
     "title": "주님의 거룩하고 흠 없는 신비들에 관하여",
     "ready": true,
     "chi": 24,
-    "pid": "schaff-npnf2-09-hilary-of-poitiers-john-of-damascus-p04013"
+    "pid": "schaff-npnf2-09-hilary-of-poitiers-john-of-damascus-p04013",
+    "g2": "제4권"
    },
    {
     "n": "4-14",
@@ -105191,11 +105741,12 @@
     "g2": "제4권"
    },
    {
-    "n": "제4권 제27장",
+    "n": "4-27",
     "title": "부활에 관하여",
     "ready": true,
     "chi": 27,
-    "pid": "schaff-npnf2-09-hilary-of-poitiers-john-of-damascus-p04457"
+    "pid": "schaff-npnf2-09-hilary-of-poitiers-john-of-damascus-p04457",
+    "g2": "제4권"
    }
   ],
   "topics": [
@@ -105264,7 +105815,7 @@
     "pid": "schaff-npnf2-10-ambrose-selected-works-and-letters-p00978"
    },
    {
-    "n": "제22장",
+    "n": "22",
     "title": "",
     "ready": true,
     "g": "밀라노 주교 성 암브로시우스",
@@ -105331,20 +105882,22 @@
     "g2": "제2권"
    },
    {
-    "n": "제2권 제11장",
+    "n": "2-11",
     "title": "",
     "ready": true,
     "g": "제2권",
     "chi": 11,
-    "pid": "schaff-npnf2-10-ambrose-selected-works-and-letters-p02563"
+    "pid": "schaff-npnf2-10-ambrose-selected-works-and-letters-p02563",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제12장",
+    "n": "2-12",
     "title": "",
     "ready": true,
     "g": "제2권",
     "chi": 12,
-    "pid": "schaff-npnf2-10-ambrose-selected-works-and-letters-p02597"
+    "pid": "schaff-npnf2-10-ambrose-selected-works-and-letters-p02597",
+    "g2": "제2권"
    },
    {
     "n": "제2권 제13장 외",
@@ -105443,7 +105996,7 @@
     "pid": "schaff-npnf2-10-ambrose-selected-works-and-letters-p04862"
    },
    {
-    "n": "제8장",
+    "n": "8",
     "title": "78. 폐하, 어떤 사람들이 아버지와 아들이 서로 동등하지 않음을 보이려고 즐겨 제기하는 어리석은 자의 이의가 있습니다. 그들은 아버지는 아들을 낳으셨으므로 전능하시지만, 아들은 낳을 수 없었으므로 전능하지 않다고 말합니다",
     "ready": true,
     "g": "밀라노의 주교 성 암브로시우스의 두 책",
@@ -105451,7 +106004,7 @@
     "pid": "schaff-npnf2-10-ambrose-selected-works-and-letters-p04925"
    },
    {
-    "n": "제9장",
+    "n": "9",
     "title": "아들이 존재의 시작을 가졌음을 보이려고 아리우스파가 제기한 여러 궤변적 논증들이 검토되고 반박되는데, 아리우스파는 분명히 아무것도 증명하지 못하거나, 무언가를 증명한다면 자기들에게 불리하게 증명한다는 근거에서 그러하",
     "ready": true,
     "g": "밀라노의 주교 성 암브로시우스의 두 책",
@@ -105491,7 +106044,7 @@
     "pid": "schaff-npnf2-10-ambrose-selected-works-and-letters-p05374"
    },
    {
-    "n": "제13장",
+    "n": "13",
     "title": "153. 그러나 하나님의 하나의 이름과 권리가 아버지와 아들 모두에게 속한다면, 하나님의 아들도 참 하나님이시며 영원한 왕이시므로, 하나님의 아들은 그분의 신성 안에서 복종하게 되지 않는다. 그러므로 아우구스투스 황제여, 우리가 그분의 복종을 어떻게 여겨야 하는지 생각해 보자",
     "ready": true,
     "g": "밀라노의 주교 성 암브로시우스의 두 책",
@@ -105531,7 +106084,7 @@
     "pid": "schaff-npnf2-10-ambrose-selected-works-and-letters-p06642"
    },
    {
-    "n": "과부에 관한 논고 제15장",
+    "n": "15",
     "title": "",
     "ready": true,
     "g": "과부에 관한 논고",
@@ -105637,7 +106190,7 @@
     "pid": "schaff-npnf-211-sulpitius-severus-vincent-of-lerins-john-p01015"
    },
    {
-    "n": "모든 이단의 속된 새로운 것들에 맞서 가톨릭 신앙의 고… 제33장",
+    "n": "33",
     "title": "모든 이단의 속된 새로운 것들에 맞서 가톨릭 신앙의 고대성과 보편성을 위하여 · 가톨릭 교회의 자녀들은 교부들의 신앙에 충실하고 그 신앙을 위해 죽어야 한다",
     "ready": true,
     "g": "모든 이단의 속된 새로운 것들에 맞서 가톨릭 신앙의 고…",
@@ -105645,7 +106198,7 @@
     "pid": "schaff-npnf-211-sulpitius-severus-vincent-of-lerins-john-p01339"
    },
    {
-    "n": "서론과 서문, 주석을 곁들여 제1장",
+    "n": "1",
     "title": "서론과 서문, 주석을 곁들여 · 카시아누스의 생애",
     "ready": true,
     "g": "서론과 서문, 주석을 곁들여",
@@ -112274,112 +112827,130 @@
     "g": "서문"
    },
    {
-    "n": "제1권 제1장",
+    "n": "1-1",
     "title": "하나님을 아는 지식과 우리 자신을 아는 지식은 서로 연결되어 있다. —그 연결의 본성",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제2장",
+    "n": "1-2",
     "title": "하나님을 안다는 것은 무엇인가, —이 지식의 경향",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제3장",
+    "n": "1-3",
     "title": "하나님을 아는 지식은 인간의 마음에 본성적으로 심겨 있다",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제4장",
+    "n": "1-4",
     "title": "하나님을 아는 지식은 무지하게 혹은 악의적으로 질식되거나 타락된다",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제5장",
+    "n": "1-5",
     "title": "하나님을 아는 지식은 세계의 창조와 끊임없는 통치에서 두드러진다",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제6장",
+    "n": "1-6",
     "title": "창조주로서 하나님께 나아오는 데 안내자이자 교사로서 성경이 필요함",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제7장",
+    "n": "1-7",
     "title": "성경에 온전한 권위를 부여하기 위해 성령의 증언이 필요함. 성경의 신뢰성이 교회의 판단에 의존한다고 가장하는 불경건",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제8장",
+    "n": "1-8",
     "title": "자연적 이성이 허용하는 한에서 성경의 신뢰성은 충분히 증명됨",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제9장",
+    "n": "1-9",
     "title": "성경을 계시로 대체하는 광신자들에 의해 전복되는 경건의 모든 원리",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제10장",
+    "n": "1-10",
     "title": "성경에서, 참되신 하나님이 이교도들의 모든 신들과 배타적으로 대조되심",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제11장",
+    "n": "1-11",
     "title": "하나님께 보이는 형상을 돌리는 불경건.—우상들을 세우는 것은 참되신 하나님에게서 떠나는 것임",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제12장",
+    "n": "1-12",
     "title": "하나님께서 예배의 유일한 대상이 되시도록 우상과 구별되심",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제13장",
+    "n": "1-13",
     "title": "세 위격 안에 있는 신적 본질의 일치가 세상의 기초로부터 성경에서 가르쳐짐",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제14장",
+    "n": "1-14",
     "title": "세상과 그 안에 있는 만물의 창조에서, 참 하나님은 어떤 표지들에 의해 허구의 신들과 구별되신다",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제15장",
+    "n": "1-15",
     "title": "사람이 창조된 상태. 영혼의 능력—하나님의 형상—자유의지—원래의 의",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제16장",
+    "n": "1-16",
     "title": "하나님께 창조된 세상은 여전히 그분께 소중히 여겨지고 보호받는다. 그 각 부분과 모든 부분은 그분의 섭리로 다스려진다",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제17장",
+    "n": "1-17",
     "title": "섭리 교리의 활용",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
-    "n": "제1권 제18장",
+    "n": "1-18",
     "title": "하나님이 모든 오염에서 자유로우신 채로, 악한 자들의 도구됨이 하나님에 의해 사용됨",
     "ready": true,
-    "g": "제1권"
+    "g": "제1권",
+    "g2": "제1권"
    },
    {
     "n": "제2권",
@@ -112388,106 +112959,123 @@
     "g": "제2권"
    },
    {
-    "n": "제2권 제1장",
+    "n": "2-1",
     "title": "아담의 타락과 반역을 통하여, 인류 전체가 저주받고 타락하게 됨. 원죄에 관하여",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제2장",
+    "n": "2-2",
     "title": "인간은 이제 의지의 자유를 빼앗기고 비참하게 노예가 되었다",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제3장",
+    "n": "2-3",
     "title": "인간의 부패한 본성에서 나오는 모든 것은 정죄받을 만하다",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제4장",
+    "n": "2-4",
     "title": "하나님께서 어떻게 사람들의 마음 안에서 일하시는가",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제5장",
+    "n": "2-5",
     "title": "자유의지를 지지하기 위해 보통 제기되는 논증들의 반박",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제6장",
+    "n": "2-6",
     "title": "잃어버린 인간을 위한 구속은 그리스도 안에서 구해야 한다",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제7장",
+    "n": "2-7",
     "title": "율법이 주어진 것은 한 백성을 자기에게 붙들어 두기 위함이 아니라, 그리스도께서 오실 때까지 그분 안에서 구원의 희망을 살아 있게 하기 위함이었",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제8장",
+    "n": "2-8",
     "title": "도덕법의 해설",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제9장",
+    "n": "2-9",
     "title": "그리스도는 율법 아래 유대인들에게 알려지셨으나, 오직 복음 아래에서만 나타나셨다",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제10장",
+    "n": "2-10",
     "title": "구약과 신약 사이의 유사성",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제11장",
+    "n": "2-11",
     "title": "두 언약 사이의 차이",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제12장",
+    "n": "2-12",
     "title": "그리스도께서 중보자의 직분을 수행하시려면 사람이 되셔야 했다",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제13장",
+    "n": "2-13",
     "title": "그리스도께서는 인간 본성의 참 실체를 입으셨다",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제14장",
+    "n": "2-14",
     "title": "두 본성이 어떻게 중보자의 위격을 이루는가",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제15장",
+    "n": "2-15",
     "title": "그리스도 안에서 간략히 살펴야 할 세 가지—곧 선지자, 왕, 제사장으로서의 그의 직분",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제16장",
+    "n": "2-16",
     "title": "그리스도께서 우리의 구원을 이루심에 있어 구속자의 직분을 어떻게 수행하셨는가. 그리스도의 죽음, 부활, 승천",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
-    "n": "제2권 제17장",
+    "n": "2-17",
     "title": "그리스도께서 우리를 위하여 은혜와 구원을 공로로 얻으셨다고 바르게, 그리고 본래적으로 말해진다",
     "ready": true,
-    "g": "제2권"
+    "g": "제2권",
+    "g2": "제2권"
    },
    {
     "n": "제3권",
@@ -112496,154 +113084,179 @@
     "g": "제3권"
    },
    {
-    "n": "제3권 제1장",
+    "n": "3-1",
     "title": "성령의 비밀스러운 사역으로 우리에게 유익하게 되는 그리스도의 유익",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제2장",
+    "n": "3-2",
     "title": "믿음에 관하여. 그 정의. 그 고유한 속성",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제3장",
+    "n": "3-3",
     "title": "믿음에 의한 중생. 회개에 대하여",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제4장",
+    "n": "3-4",
     "title": "스콜라 학자들의 궤변적인 전문 용어로 설명된 고해성사는 복음이 요구하는 순수함과 크게 다르다. 고백과 만족에 대하여",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제5장",
+    "n": "3-5",
     "title": "만족을 보충하는 방식들, 곧 면죄부와 연옥에 관하여",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제6장",
+    "n": "3-6",
     "title": "그리스도인의 삶. 그 삶으로 권면하는 성경적 논증",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제7장",
+    "n": "3-7",
     "title": "그리스도인의 삶 요약. 자기 부인에 관하여",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제8장",
+    "n": "3-8",
     "title": "십자가를 지는 것에 관하여—자기 부인의 한 가지",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제9장",
+    "n": "3-9",
     "title": "미래의 삶을 묵상하는 것에 관하여",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제10장",
+    "n": "3-10",
     "title": "현재의 삶과 그 위안을 어떻게 사용할 것인가에 관하여",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제11장",
+    "n": "3-11",
     "title": "믿음으로 말미암는 칭의에 관하여. 그 이름과 실재가 모두 정의됨",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제12장",
+    "n": "3-12",
     "title": "값없는 칭의 교리를 진지하게 확신하기 위해 하나님의 심판대를 묵상할 필요성",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제13장",
+    "n": "3-13",
     "title": "무상의 칭의에서 주목해야 할 두 가지",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제14장",
+    "n": "3-14",
     "title": "칭의의 시작. 어떤 의미에서 점진적인가",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제15장",
+    "n": "3-15",
     "title": "행위의 자랑하는 공로는 의를 베푸시는 하나님의 영광과 구원의 확실성을 모두 전복시킨다",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제16장",
+    "n": "3-16",
     "title": "이 교리에 혐오를 던지려고 시도하는 비방에 대한 반박",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제17장",
+    "n": "3-17",
     "title": "율법과 복음의 약속이 화해된다",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제18장",
+    "n": "3-18",
     "title": "보상에서 부당하게 추론된 행위의 의",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제19장",
+    "n": "3-19",
     "title": "그리스도인의 자유에 관하여",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제20장",
+    "n": "3-20",
     "title": "기도에 관하여—믿음의 끊임없는 훈련. 거기서 얻는 매일의 혜택",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제21장",
+    "n": "3-21",
     "title": "하나님께서 어떤 자들을 구원에, 다른 자들을 멸망에 예정하신 영원한 선택에 관하여",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제22장",
+    "n": "3-22",
     "title": "성경의 증거들로 확증되는 이 교리",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제23장",
+    "n": "3-23",
     "title": "이 교리가 항상 부당하게 공격받는 비방들에 대한 반박",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제24장",
+    "n": "3-24",
     "title": "하나님의 부르심으로 확증되는 선택. 유기된 자들은 자기들이 정해진 의로운 멸망을 스스로 초래한다",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
-    "n": "제3권 제25장",
+    "n": "3-25",
     "title": "최후 부활에 관하여",
     "ready": true,
-    "g": "제3권"
+    "g": "제3권",
+    "g2": "제3권"
    },
    {
     "n": "제4권",
@@ -112652,124 +113265,144 @@
     "g": "제4권"
    },
    {
-    "n": "제4권 제1장",
+    "n": "4-1",
     "title": "참 교회에 관하여. 모든 경건한 자의 어머니로서 교회와 연합을 기를 의무",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제2장",
+    "n": "4-2",
     "title": "거짓 교회와 참된 교회의 비교",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제3장",
+    "n": "4-3",
     "title": "교회의 교사들과 사역자들에 관하여. 그들의 선택과 직분",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제4장",
+    "n": "4-4",
     "title": "초대 교회의 상태와, 교황권 이전에 사용되던 다스림의 방식에 관하여",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제5장",
+    "n": "4-5",
     "title": "교황권의 폭정에 의해 전적으로 타락한 고대의 다스림 형태",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제6장",
+    "n": "4-6",
     "title": "로마 교좌의 수위권에 관하여",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제7장",
+    "n": "4-7",
     "title": "로마 교황권의 시작과 부상에 대하여, 그것이 교회의 자유를 파괴하고 모든 참된 다스림을 전복하는 높이에 이를 때까지",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제8장",
+    "n": "4-8",
     "title": "신앙 조항들에 관한 교회의 권세에 대하여. 교리의 순수성을 파괴하는 교황 교회의 억제되지 않은 방종",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제9장",
+    "n": "4-9",
     "title": "공의회와 그 권위에 대하여",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제10장",
+    "n": "4-10",
     "title": "법을 제정할 권세에 관하여. 이 점에서 교황과 그 추종자들이 영혼들을 폭압적으로 억압하고 파괴하는 잔인함에 관하여",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제11장",
+    "n": "4-11",
     "title": "교회의 관할권과, 교황권에서 예시된 그 남용에 관하여",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제12장",
+    "n": "4-12",
     "title": "교회의 권징과, 견책과 출교에서의 그 으뜸가는 사용에 관하여",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제13장",
+    "n": "4-13",
     "title": "서원에 관하여. 경솔하게 서원함으로써 생기는 비참한 얽힘",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제14장",
+    "n": "4-14",
     "title": "성례에 관하여",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제15장",
+    "n": "4-15",
     "title": "세례에 관하여",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제16장",
+    "n": "4-16",
     "title": "유아세례. 그리스도의 제도와의 일치와 표징의 본성",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제17장",
+    "n": "4-17",
     "title": "성찬과 그로 말미암아 부여되는 유익에 관하여",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제18장",
+    "n": "4-18",
     "title": "교황주의 미사에 관하여. 그것이 주님의 성찬을 속되게 할 뿐 아니라 소멸시키는 방식",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제19장",
+    "n": "4-19",
     "title": "거짓되게 그렇게 불리는 다섯 성례에 관하여. 그 가짜임이 증명되고, 그 참된 성격이 설명된다",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    },
    {
-    "n": "제4권 제20장",
+    "n": "4-20",
     "title": "시민 정부에 관하여",
     "ready": true,
-    "g": "제4권"
+    "g": "제4권",
+    "g2": "제4권"
    }
   ],
   "topics": [
