@@ -150,24 +150,46 @@
      문장 경계에서 나눠 여러 문단처럼 보여준다. 데이터·문단 id는 불변이라
      앵커·하이라이트·각주·검색 착지는 그대로 동작한다.
      한국어 460자 초과 문단을 약 300자 조각으로, 영어는 720자 초과를 약 480자로.
-     인용부호 안쪽 경계는 피하고, 약어(St. 등)·소수점·이니셜에서는 끊지 않는다. */
+     인용부호(굽은·홑·곧은)·괄호 안쪽 경계는 피하고, 약어(St.·Thes. 등)·소수점·이니셜·
+     홀로 선 목록 번호 뒤에서는 끊지 않는다. 공백 뒤 각주 표시는 앞 문장에 붙인다.
+     문장 경계가 없어 너무 길게 남은 조각은 절 표시 앞이나 공백에서 나눈다. */
   var ABBREV = { st:1, mr:1, mrs:1, ms:1, dr:1, rev:1, hon:1, prof:1, vs:1, etc:1,
                  no:1, vol:1, chap:1, sec:1, cf:1, viz:1, ibid:1, p:1, pp:1, ed:1,
                  trans:1, al:1, fig:1, gen:1, ex:1, lev:1, deut:1, ps:1, isa:1,
-                 matt:1, rom:1, cor:1, gal:1, eph:1, phil:1, col:1, thess:1, tim:1, heb:1 };
+                 matt:1, rom:1, cor:1, gal:1, eph:1, phil:1, col:1, thess:1, tim:1, heb:1,
+                 /* 성경 책 약어 보완 */
+                 num:1, josh:1, judg:1, sam:1, chron:1, neh:1, esth:1, prov:1, eccl:1,
+                 cant:1, jer:1, lam:1, ezek:1, dan:1, hos:1, obad:1, mic:1, nah:1,
+                 hab:1, zeph:1, hag:1, zech:1, mal:1, thes:1, tit:1, philem:1, jas:1,
+                 pet:1, psal:1, vv:1,
+                 /* 학술·서지 약어 보완 */
+                 lib:1, ch:1, bk:1, pt:1, sect:1, art:1, cap:1, tom:1, ann:1, sc:1,
+                 ca:1, esp:1, op:1, loc:1, seq:1, ff:1, hist:1, nat:1, comm:1, ep:1,
+                 serm:1, hom:1, tract:1, adv:1, contr:1, lect:1, prop:1, div:1,
+                 /* 달 이름 약어 (Jul.=율리우스, Aug.=어거스틴인 경우도 함께) */
+                 jan:1, feb:1, mar:1, apr:1, jun:1, jul:1, aug:1, sep:1, sept:1,
+                 oct:1, nov:1, dec:1 };
   function splitParaText(text, lang) {
     var limit = lang === "en" ? 720 : 460;
     var target = lang === "en" ? 480 : 300;
     if (!text || text.length <= limit) return [text];
-    /* 인용부호 깊이(여는 따옴표 안이면 경계 후보에 벌점) */
-    var depth = new Array(text.length + 1), d = 0;
+    /* 인용 깊이: 굽은 따옴표·홑따옴표·곧은 따옴표(" 토글)·괄호.
+       곧은 따옴표는 문단 안 개수가 짝수일 때만 토글을 믿는다
+       (홀수면 앞 문단에서 열린 인용일 수 있어 방향을 알 수 없다). */
+    var straightTotal = (text.match(/"/g) || []).length;
+    var useStraight = straightTotal % 2 === 0;
+    var depth = new Array(text.length + 1), d = 0, paren = 0, straight = 0;
+    var parenDepth = new Array(text.length + 1), straightDepth = new Array(text.length + 1);
     for (var i = 0; i < text.length; i++) {
-      depth[i] = d;
+      depth[i] = d; parenDepth[i] = paren; straightDepth[i] = straight;
       var c = text[i];
-      if (c === "“" || c === "「" || c === "『") d++;
-      else if (c === "”" || c === "」" || c === "』") d = Math.max(0, d - 1);
+      if (c === "“" || c === "「" || c === "『" || c === "‘") d++;
+      else if (c === "”" || c === "」" || c === "』" || c === "’") d = Math.max(0, d - 1);
+      else if (c === "(") paren++;
+      else if (c === ")") paren = Math.max(0, paren - 1);
+      else if (c === '"' && useStraight) straight = straight ? 0 : 1;
     }
-    depth[text.length] = d;
+    depth[text.length] = d; parenDepth[text.length] = paren; straightDepth[text.length] = straight;
     var bounds = []; /* {pos, penalty} pos=조각이 끝나는 위치 */
     for (i = 0; i < text.length; i++) {
       c = text[i];
@@ -180,6 +202,10 @@
         if (/\d/.test(text[i - 1] || "") && /\d/.test(text[i + 1] || "")) continue; /* 소수점 */
         var wm = text.slice(Math.max(0, i - 12), i).match(/([A-Za-z]+)$/);
         if (wm && (wm[1].length === 1 || ABBREV[wm[1].toLowerCase()])) continue; /* 이니셜·약어 */
+        /* 홀로 선 목록 번호(… . 1.) 뒤에서는 끊지 않는다 — 번호가 앞 조각 끝에 남는 것 방지.
+           연도(네 자리)는 문장 끝일 수 있어 제외한다. */
+        var nm = text.slice(Math.max(0, i - 6), i).match(/(?:^|[\s.!?…。])([0-9]{1,3})$/);
+        if (nm && !wm) continue;
       }
       var end = i + 1;
       /* 닫는 따옴표·괄호와 각주 표시는 앞 문장에 붙인다 */
@@ -188,10 +214,16 @@
         more = false;
         while (end < text.length && "”’\"')」』】".indexOf(text[end]) !== -1) { end++; more = true; }
         var fm = text.slice(end).match(/^(\{\{fn:\d+\}\}|\[\d+\])/);
-        if (fm) { end += fm[0].length; more = true; }
+        if (fm) { end += fm[0].length; more = true; continue; }
+        /* 공백 뒤 각주 표시도 앞 문장에 붙인다("…이다. [7] 다음"에서 [7]이 다음 조각 머리에 남지 않게) */
+        var fm2 = text.slice(end).match(/^[ \t]+(\{\{fn:\d+\}\}|\[\d+\])(?=[ \t\n]|$)/);
+        if (fm2) { end += fm2[0].length; more = true; }
       }
       if (end < text.length && !/\s/.test(text[end])) continue;
-      bounds.push({ pos: end, penalty: (isClause ? target * 0.55 : 0) + (depth[end] > 0 ? target * 0.6 : 0) });
+      bounds.push({ pos: end, penalty: (isClause ? target * 0.55 : 0) +
+        (depth[end] > 0 ? target * 0.6 : 0) +
+        (straightDepth[end] > 0 ? target * 0.6 : 0) +
+        (parenDepth[end] > 0 ? target * 0.35 : 0) });
     }
     var nPieces = Math.ceil(text.length / target);
     var ideal = text.length / nPieces;
@@ -205,18 +237,39 @@
         var score = Math.abs(b.pos - desired) + b.penalty;
         if (score < bestScore) { bestScore = score; best = b; }
       });
-      if (!best) break;
+      if (!best) continue; /* 한 지점에서 못 끊어도 뒤 지점은 계속 시도 */
       cuts.push(best.pos);
       start = best.pos;
     }
-    if (!cuts.length) return [text];
     var pieces = [], prev = 0;
     cuts.concat([text.length]).forEach(function (pos) {
       var seg = text.slice(prev, pos).trim();
       if (seg) pieces.push(seg);
       prev = pos;
     });
-    return pieces.length ? pieces : [text];
+    if (!pieces.length) pieces = [text];
+    /* 문장 경계가 없어 너무 길게 남은 조각(성경 본문 인용·색인 목록 등)은
+       절 표시(12절) 앞이나 공백에서 한 번 더 나눈다. */
+    var maxPiece = limit * 1.5, out = [];
+    pieces.forEach(function (seg) {
+      var rest = seg;
+      while (rest.length > maxPiece) {
+        var cut = -1, bestScore2 = Infinity;
+        var re = /\s(?=\d{1,3}절\s)|\s/g, m;
+        while ((m = re.exec(rest)) !== null) {
+          var pos2 = m.index;
+          if (pos2 < minPiece || rest.length - pos2 < minPiece) continue;
+          var isVerse = /^\s\d{1,3}절\s/.test(rest.slice(pos2));
+          var score2 = Math.abs(pos2 - target) + (isVerse ? 0 : target * 0.8);
+          if (score2 < bestScore2) { bestScore2 = score2; cut = pos2; }
+        }
+        if (cut < 0) break;
+        out.push(rest.slice(0, cut).trim());
+        rest = rest.slice(cut).trim();
+      }
+      if (rest) out.push(rest);
+    });
+    return out.length ? out : [text];
   }
   /* 문단 하나를 조각 <p>들로. 첫 조각만 id를 가져 앵커가 그대로 동작하고,
      모든 조각에 data-pid를 붙여 하이라이트가 전체에 걸리게 한다.
@@ -547,9 +600,13 @@
     if (!t) return;
     markHighlight();
     var r = t.getBoundingClientRect();
-    /* 긴 문단은 중앙이 아니라 시작 부분이 화면 위쪽에 오게 한다 */
-    var offset = r.height > window.innerHeight * 0.8
-      ? window.innerHeight * 0.2
+    /* 긴 문단은 중앙이 아니라 시작 부분이 화면 위쪽에 오게 한다.
+       나눠 표시된 문단도 첫 조각만 중앙에 두면 뒤 조각이 화면 밖에 남으므로
+       조각이 여럿이면 시작 부분을 위쪽에 둔다(검색어가 뒤쪽에 있을 수 있다). */
+    var pieceCount = t.classList.contains("parallel") ? 1
+      : $$('[data-pid="' + highlightPid + '"]').length;
+    var offset = (r.height > window.innerHeight * 0.8 || pieceCount > 1)
+      ? window.innerHeight * 0.18
       : window.innerHeight / 2 - r.height / 2;
     window.scrollTo({ top: window.scrollY + r.top - offset, behavior: "instant" });
   }
