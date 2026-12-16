@@ -425,3 +425,31 @@ body.dark-reader .site-banner{background:#4a3d1a;color:#f3ead8}
 .snippet-ctx{margin:2px 0}
 .snippet-main mark,.search-result mark{background:#fbe38e;color:inherit;padding:0 1px;border-radius:2px}
 body.dark-reader .snippet-main mark,body.dark-reader .search-result mark{background:#5a4a1f}
+
+/* ---------- 독서 화면 반응형 레이아웃 (2026-12-16) ----------
+   PC에서 본문이 가운데 좁은 열에 몰리고 오른쪽 빈 공간이 크던 문제 수정.
+   화면 폭 구간별로 컨테이너·목차·본문 폭을 조절한다. 모바일(767px 이하)은 기존 그대로. */
+@media (min-width:768px){
+  body[data-page="reader"] .wrap{max-width:1400px;padding:0 32px}
+  body[data-page="reader"] .header-inner{max-width:1400px;padding:0 32px}
+}
+/* 태블릿 세로(768~1023px): 목차는 위쪽에 높이 제한을 두고, 본문은 가운데 680px */
+@media (min-width:768px) and (max-width:1023px){
+  .reader-layout{grid-template-columns:1fr;gap:20px}
+  .toc-sidebar{position:static;max-height:340px;overflow:auto}
+  .reader{width:100%;max-width:680px;margin:0 auto}
+  .reader:has(.parallel){max-width:100%}
+  .parallel{grid-template-columns:1fr 1fr}
+}
+/* 태블릿 가로·작은 노트북(1024~1279px): 목차 240px 옆 배치, 본문 최대 720px */
+@media (min-width:1024px) and (max-width:1279px){
+  .reader-layout{grid-template-columns:240px minmax(0,1fr);gap:32px}
+  .reader{width:100%;max-width:720px}
+  .reader:has(.parallel){max-width:100%}
+}
+/* PC(1280px 이상): 컨테이너 1400px, 목차 300px, 본문 최대 820px(대조 모드 1080px) */
+@media (min-width:1280px){
+  .reader-layout{grid-template-columns:300px minmax(0,1fr);gap:40px}
+  .reader{width:100%;max-width:820px}
+  .reader:has(.parallel){max-width:1080px}
+}
