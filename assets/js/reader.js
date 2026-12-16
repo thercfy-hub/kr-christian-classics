@@ -209,7 +209,8 @@
     }
     function itemLabel(t) {
       var num = itemNum(t);
-      if (num) return { num: num, label: num + (t.title ? " " + shortTitle(t.title) : "") };
+      /* 숫자 뒤에 점을 찍는다: 장 번호 항목은 "5. 제목". */
+      if (num) return { num: num, label: num + "." + (t.title ? " " + shortTitle(t.title) : "") };
       return { num: null, label: tocLabel(stripGroup(t), t.title, true) };
     }
     var tocItems = null;
@@ -236,10 +237,10 @@
       });
     }
     var hasGroups = tocItems.some(function (x) { return x.g; });
-    /* 번호 항목이나 그룹이 있으면 순번을 붙이지 않는다(설교집·주석은 순번 유지). */
-    var useNum = !hasGroups && !tocItems.some(function (x) { return x.num; });
+    /* 번호 없는 항목(머리말 등)은 전체 순번 뒤에 점을 찍어 "1. 머리말"로.
+       장 번호 항목은 itemLabel에서 이미 "5. 제목" 형태다. 그룹 헤더에는 번호 없음. */
     tocItems.forEach(function (x, i) {
-      x.html = '<li><a href="reader.html?book=' + bookSlug + '&ch=' + x.key + (x.pid ? '#' + x.pid : '') + '" data-ch="' + x.key + '"' + (x.pid ? ' data-pid="' + x.pid + '"' : '') + (x.cur ? ' aria-current="true"' : '') + '>' + (useNum ? (i + 1) + '. ' : '') + esc(x.label) + '</a></li>';
+      x.html = '<li><a href="reader.html?book=' + bookSlug + '&ch=' + x.key + (x.pid ? '#' + x.pid : '') + '" data-ch="' + x.key + '"' + (x.pid ? ' data-pid="' + x.pid + '"' : '') + (x.cur ? ' aria-current="true"' : '') + '>' + (x.num ? '' : (i + 1) + '. ') + esc(x.label) + '</a></li>';
     });
     var tools = $("#tocTools");
     if (tools) tools.hidden = !hasGroups;

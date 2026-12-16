@@ -92,15 +92,15 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
  var tocRaw=b.toc.map(function(t,i){if(t.empty)return null;
    return {t:t,i:i,num:itemNum(t)};}).filter(Boolean);
  var hasGroups=tocRaw.some(function(x){return x.t.g;});
- /* 번호 항목이나 그룹이 있으면 순서가 드러나므로 순번을 붙이지 않는다.
-    설교집·주석처럼 제목/성경 장으로 나열되는 책은 순번 유지. */
- var useNum=!hasGroups&&!tocRaw.some(function(x){return x.num;});
+ /* 항목마다 숫자 뒤에 점을 찍는다. 장 번호가 있는 항목은 "5. 제목",
+    번호 없는 항목(머리말·번역자 서문 등)은 전체 순번으로 "1. 머리말".
+    그룹 헤더 자체에는 번호를 붙이지 않는다. */
  var tocNum=0;
  var tocItems=tocRaw.map(function(x){var t=x.t;tocNum++;
    var chi=(typeof t.chi==="number")?t.chi:x.i;
    var hash=t.pid?'#'+t.pid:'';
-   var label=x.num?(x.num+(t.title?' '+shortTitle(t.title):''))
-     :((useNum?tocNum+'. ':'')+tocLabel(stripGroup(t),t.title));
+   var label=x.num?(x.num+'.'+(t.title?' '+shortTitle(t.title):''))
+     :(tocNum+'. '+tocLabel(stripGroup(t),t.title));
    var html=t.ready&&b.status==="reading"
    ? '<li><a href="reader.html?book='+b.slug+'&chi='+chi+hash+'">'+label+'</a></li>'
    : '<li>'+label+(t.ready?'':' <em class="prep-mark">준비 중</em>')+'</li>';

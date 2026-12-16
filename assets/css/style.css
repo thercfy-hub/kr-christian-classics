@@ -380,8 +380,14 @@ body.dark-reader .site-banner{background:#4a3d1a;color:#f3ead8}
 .author-list li{display:flex;justify-content:space-between;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line)}
 .author-list a{font-weight:600;text-decoration:none}
 .author-list span{color:var(--ink-faint)}
-.author-head{margin:28px 0 6px;font-size:1.2rem;scroll-margin-top:84px}
+.author-head{margin:0;font-size:1.2rem;scroll-margin-top:84px;border-bottom:1px solid var(--line)}
 .author-head small{font-family:var(--sans);color:var(--ink-faint);font-size:.85rem;font-weight:400}
+.author-toggle{display:flex;align-items:center;gap:8px;width:100%;min-height:52px;padding:10px 2px;
+  background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.author-chevron{margin-left:auto;color:var(--ink-faint);transition:transform .15s}
+.author-toggle[aria-expanded="true"] .author-chevron{transform:rotate(180deg)}
+.author-books{padding:2px 0 10px}
+.author-books[hidden]{display:none}
 .book-list{list-style:none;padding:0;margin:0 0 8px}
 .book-list li{padding:8px 2px;border-bottom:1px solid #e9e1cf;line-height:1.45}
 .book-list a{text-decoration:none;color:var(--ink)}
