@@ -50,6 +50,10 @@
   });
 
   var data = null, current = null;
+  /* 장 단위 목차(쪽 단위 분할 책): books.json toc 항목이 chi(쪽 청크 순서)와
+     pid(문단 앵커)를 가지면 독서 목차도 그 항목으로 보여준다.
+     본문 이동(이전/다음)은 쪽 청크 단위를 유지한다. */
+  var bookToc = null;
   var popup = $("#fnPopup"), backdrop = $("#fnBackdrop"), lastRef = null, lastFocus = null;
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
@@ -130,11 +134,23 @@
     body.innerHTML = current.paragraphs.map(paraHTML).join("");
     /* TOC — 클릭하면 새로고침 없이 해당 장으로 이동한다(data-ch). */
     var toc = $("#tocList");
-    toc.innerHTML = visible.map(function (c, i) {
-      var cur = c.key === current.key;
-      /* 목차 순번은 표시 단계에서 붙인다(데이터 라벨에는 넣지 않음). */
-      return '<li><a href="reader.html?book=' + bookSlug + '&ch=' + c.key + '" data-ch="' + c.key + '"' + (cur ? ' aria-current="true"' : '') + '>' + (i + 1) + '. ' + esc(tocLabel(c.n, c.title, true)) + '</a></li>';
-    }).join("") + (data.nextNote ? '<li><a class="disabled" href="#" onclick="return false" aria-disabled="true">' + esc(data.nextNote) + '</a></li>' : "");
+    if (bookToc && bookToc.length) {
+      /* 장 단위 목차: 현재 쪽이 속한 항목을 표시한다. */
+      var curEntry = -1;
+      bookToc.forEach(function (t, i) { if (t.chi <= idx) curEntry = i; });
+      toc.innerHTML = bookToc.map(function (t, i) {
+        var target = chs[t.chi];
+        if (!target) return "";
+        var cur = i === curEntry;
+        return '<li><a href="reader.html?book=' + bookSlug + '&ch=' + target.key + (t.pid ? '#' + t.pid : '') + '" data-ch="' + target.key + '"' + (t.pid ? ' data-pid="' + t.pid + '"' : '') + (cur ? ' aria-current="true"' : '') + '>' + (i + 1) + '. ' + esc(tocLabel(t.n, t.title, true)) + '</a></li>';
+      }).join("") + (data.nextNote ? '<li><a class="disabled" href="#" onclick="return false" aria-disabled="true">' + esc(data.nextNote) + '</a></li>' : "");
+    } else {
+      toc.innerHTML = visible.map(function (c, i) {
+        var cur = c.key === current.key;
+        /* 목차 순번은 표시 단계에서 붙인다(데이터 라벨에는 넣지 않음). */
+        return '<li><a href="reader.html?book=' + bookSlug + '&ch=' + c.key + '" data-ch="' + c.key + '"' + (cur ? ' aria-current="true"' : '') + '>' + (i + 1) + '. ' + esc(tocLabel(c.n, c.title, true)) + '</a></li>';
+      }).join("") + (data.nextNote ? '<li><a class="disabled" href="#" onclick="return false" aria-disabled="true">' + esc(data.nextNote) + '</a></li>' : "");
+    }
     /* 현재 장이 목차 안에서 보이도록 목차 상자만 스크롤(페이지 스크롤 금지) */
     var curLink = toc.querySelector('a[aria-current="true"]');
     var sidebar = $("#tocSidebar");
@@ -171,12 +187,12 @@
     /* html의 smooth 스크롤과 겹치면 중간에 멈추므로 즉시 이동 */
     if (t) t.scrollIntoView({ block: "start", behavior: "instant" });
   }
-  function gotoChapter(key, push) {
+  function gotoChapter(key, push, pid) {
     if (!data || !key) return;
     chKey = key;
     renderChapter();
     if (push !== false && window.history && history.pushState) {
-      history.pushState({ ch: key }, "", "reader.html?book=" + bookSlug + "&ch=" + key);
+      history.pushState({ ch: key }, "", "reader.html?book=" + bookSlug + "&ch=" + key + (pid ? "#" + pid : ""));
     }
     /* 모바일에서는 목차를 닫아 본문이 바로 보이게 */
     if (window.innerWidth <= 900) {
@@ -184,13 +200,16 @@
       if (s) s.style.display = "none";
       if (t) t.setAttribute("aria-expanded", "false");
     }
-    scrollToChapterTitle();
+    /* 장 단위 목차는 장이 시작되는 문단으로, 아니면 장 제목으로 이동 */
+    var target = pid ? document.getElementById(pid) : null;
+    if (target) target.scrollIntoView({ block: "start", behavior: "instant" });
+    else scrollToChapterTitle();
   }
   document.addEventListener("click", function (e) {
     var a = e.target.closest ? e.target.closest("a[data-ch]") : null;
     if (!a || !data) return;
     e.preventDefault();
-    gotoChapter(a.dataset.ch, true);
+    gotoChapter(a.dataset.ch, true, a.dataset.pid || null);
   });
   window.addEventListener("popstate", function () {
     var p = new URLSearchParams(location.search);
@@ -363,6 +382,9 @@
         }).catch(function () { return [null, null]; });
   bookInfoPromise.then(function (info) {
     var book = info[0], author = info[1];
+    if (book && book.toc && book.toc.some(function (t) { return typeof t.chi === "number"; })) {
+      bookToc = book.toc.filter(function (t) { return !t.empty && typeof t.chi === "number"; });
+    }
     if (book && book.dataBase === "ko2") {
       chapterBase = KO2_DATA_BASE;
       chapterFile = chapterBase + bookSlug + "-book01.json";

@@ -63,8 +63,12 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
     본문 문단이 없는 빈 항목(empty)은 목차에서 숨기고 순번도 건너뛴다.
     링크의 chi는 원래 장 순서 번호를 그대로 쓴다. */
  var tocNum=0;
- var toc=b.toc.map(function(t,i){if(t.empty)return '';tocNum++;var num=tocNum+'. ';return t.ready&&b.status==="reading"
-   ? '<li><a href="reader.html?book='+b.slug+'&chi='+i+'">'+num+tocLabel(t.n,t.title)+'</a></li>'
+ var toc=b.toc.map(function(t,i){if(t.empty)return '';tocNum++;var num=tocNum+'. ';
+   /* 장 단위 목차 항목은 chi(쪽 청크 순서)와 pid(문단 앵커)를 따로 가진다. */
+   var chi=(typeof t.chi==="number")?t.chi:i;
+   var hash=t.pid?'#'+t.pid:'';
+   return t.ready&&b.status==="reading"
+   ? '<li><a href="reader.html?book='+b.slug+'&chi='+chi+hash+'">'+num+tocLabel(t.n,t.title)+'</a></li>'
    : '<li>'+num+tocLabel(t.n,t.title)+(t.ready?'':' <em class="prep-mark">준비 중</em>')+'</li>';}).join("");
  var tags='';
  var refs=b.refs.length?b.refs.map(function(x){return '<a class="tag" href="bible.html?ref='+encodeURIComponent(x)+'">'+x+'</a>';}).join(""):'<span class="muted">등록된 본문에 성경 구절 참조가 아직 없습니다.</span>';
