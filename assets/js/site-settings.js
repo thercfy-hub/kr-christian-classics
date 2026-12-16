@@ -99,7 +99,7 @@
     if (textColor !== DEFAULTS.textColor) {
       vars["--ink"] = textColor;
       vars["--ink-soft"] = mix(textColor, pageBg, 0.28);
-      vars["--ink-faint"] = mix(textColor, pageBg, 0.48);
+      vars["--ink-faint"] = mix(textColor, pageBg, 0.35);
     }
 
     /* 폰트 */

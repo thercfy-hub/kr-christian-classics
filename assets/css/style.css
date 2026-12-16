@@ -2,7 +2,7 @@
    따뜻한 아이보리 배경, 짙은 네이비, 다크 브라운, 절제된 골드 포인트 */
 :root{
   --bg:#f7f3ea; --surface:#fffdf7; --surface-2:#efe8d8;
-  --ink:#2b2620; --ink-soft:#5c5347; --ink-faint:#8a7f6e;
+  --ink:#2b2620; --ink-soft:#5c5347; --ink-faint:#6f6353;
   --navy:#1e2a3a; --navy-2:#16202e; --brown:#4a3524;
   --gold:#9a7b2d; --gold-soft:#c9a961; --gold-text:#7d6218; --line:#ddd3bd;
   --accent:#1e2a3a; --danger:#8a2f2f;
@@ -17,7 +17,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
   font-size:var(--base-fs);line-height:1.7;-webkit-text-size-adjust:100%}
 a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
-a:hover{color:var(--gold)}
+a:hover{color:var(--gold-text)}
 h1,h2,h3,h4{font-family:var(--serif);color:var(--navy);line-height:1.35;margin:0 0 .6em}
 h1{font-size:1.9rem} h2{font-size:1.45rem} h3{font-size:1.15rem}
 p{margin:0 0 1em}
@@ -43,8 +43,8 @@ hr{border:0;border-top:1px solid var(--line);margin:2em 0}
 .main-nav a{color:#e8dfc8;text-decoration:none;padding:.55em .7em;border-radius:4px;font-size:.95rem;white-space:nowrap}
 .main-nav a:hover,.main-nav a[aria-current="page"]{background:rgba(255,255,255,.12);color:#fff}
 .header-search{display:flex;gap:6px;align-items:center}
-.header-search input{background:#fff;border:1px solid var(--line);border-radius:4px;padding:.45em .6em;width:160px;min-height:38px}
-.header-search button{background:var(--gold);border:0;color:#fff;border-radius:4px;padding:.45em .9em;min-height:38px}
+.header-search input{background:#fff;border:1px solid var(--line);border-radius:4px;padding:.45em .6em;width:160px;min-height:44px}
+.header-search button{background:var(--gold);border:0;color:#fff;border-radius:4px;padding:.45em .9em;min-height:44px}
 .menu-toggle{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:4px;padding:.4em .7em;font-size:1.1rem}
 
 /* ---------- Hero ---------- */
@@ -69,7 +69,7 @@ section.block{padding:44px 0 8px}
 .card h3{margin-bottom:.3em}
 .card h3 a{text-decoration:none}
 .card .meta{font-size:.88rem;color:var(--ink-soft);margin-bottom:.5em}
-.badge{display:inline-block;font-size:.78rem;padding:.2em .6em;border-radius:20px;border:1px solid var(--gold);color:var(--gold);background:#faf6ea;margin-bottom:.6em;width:max-content}
+.badge{display:inline-block;font-size:.78rem;padding:.2em .6em;border-radius:20px;border:1px solid var(--gold);color:var(--gold-text);background:#faf6ea;margin-bottom:.6em;width:max-content}
 .badge.ready{border-color:#3d6b35;color:#3d6b35;background:#eef4ea}
 .badge.prep{border-color:var(--ink-faint);color:var(--ink-soft);background:#f1ede2}
 .cover{height:180px;border-radius:4px;background:linear-gradient(150deg,var(--navy),#31445e);
@@ -83,7 +83,7 @@ section.block{padding:44px 0 8px}
 .bible-row strong{display:inline-block;min-width:8.5em}
 .bible-row:last-child{border-bottom:0}
 .chip{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:.5em 1em;text-decoration:none;color:var(--ink)}
-.chip:hover{border-color:var(--gold);color:var(--gold)}
+.chip:hover{border-color:var(--gold);color:var(--gold-text)}
 .empty{background:var(--surface);border:1px dashed var(--line);border-radius:6px;padding:28px;text-align:center;color:var(--ink-soft)}
 .notice{background:#fdf6dd;border:1px solid #e3cf8f;border-radius:6px;padding:14px 18px;margin:1em 0}
 .notice.info{background:#eef2f6;border-color:#b9c8d8}
@@ -126,7 +126,7 @@ dl.facts dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .parallel{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
 .parallel .col-en,.parallel .col-ko{font-size:var(--fs);line-height:var(--lh);font-family:var(--serif)}
 .parallel .col-ko{color:var(--ink-soft)}
-.parallel .col-label{font-size:.8rem;font-weight:700;color:var(--gold);letter-spacing:.05em;margin-bottom:.4em}
+.parallel .col-label{font-size:.8rem;font-weight:700;color:var(--gold-text);letter-spacing:.05em;margin-bottom:.4em}
 .chapter-nav{display:flex;justify-content:space-between;gap:12px;margin:2.5em 0}
 .footnotes-list{border-top:2px solid var(--navy);margin-top:3em;padding-top:1em}
 .footnotes-list ol{padding-left:1.4em}
@@ -362,8 +362,8 @@ body.dark-reader .site-banner{background:#4a3d1a;color:#f3ead8}
 .az{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 10px}
 .az a{border:1px solid var(--line);background:var(--surface);border-radius:999px;
   padding:.25em .8em;font-size:.9rem;text-decoration:none;color:var(--ink)}
-.az a:hover{border-color:var(--gold);color:var(--gold)}
-.az-title{font-size:1rem;letter-spacing:.06em;color:var(--gold);margin-top:8px}
+.az a:hover{border-color:var(--gold);color:var(--gold-text)}
+.az-title{font-size:1rem;letter-spacing:.06em;color:var(--gold-text);margin-top:8px}
 .author-list{list-style:none;padding:0;margin:0}
 .author-list li{display:flex;justify-content:space-between;gap:12px;padding:11px 2px;border-bottom:1px solid var(--line)}
 .author-list a{font-weight:600;text-decoration:none}
@@ -373,13 +373,13 @@ body.dark-reader .site-banner{background:#4a3d1a;color:#f3ead8}
 .book-list{list-style:none;padding:0;margin:0 0 8px}
 .book-list li{padding:8px 2px;border-bottom:1px solid #e9e1cf;line-height:1.45}
 .book-list a{text-decoration:none;color:var(--ink)}
-.book-list a:hover{color:var(--gold)}
-.prep-mark{color:var(--gold);font-style:normal;font-size:.85rem}
+.book-list a:hover{color:var(--gold-text)}
+.prep-mark{color:var(--gold-text);font-style:normal;font-size:.85rem}
 .simple-detail{grid-template-columns:1fr}
 
 /* 성경 구절 단계형 선택 */
 .step-crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 14px}
-.step-crumb{font:inherit;font-size:.95rem;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface,#fff);color:inherit;cursor:pointer;min-height:40px}
+.step-crumb{font:inherit;font-size:.95rem;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface,#fff);color:inherit;cursor:pointer;min-height:44px}
 .step-crumb.current{font-weight:700;border-color:var(--accent,#9a7b2d)}
 .step-sep{color:var(--ink-faint)}
 .step-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px;margin:0 0 18px}
