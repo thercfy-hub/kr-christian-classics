@@ -287,13 +287,15 @@
       }
       if (/^\d+$/.test(n)) return n;
       if ((m = n.match(/^제(\d+)권 제(\d+)장$/))) return t.g2 ? m[2] : m[1] + "-" + m[2];
-      if ((m = n.match(/^제(\d+)장$/))) return m[1];
+      if ((m = n.match(/^제(\d+)장(?:\s*\(\d+부\))?$/))) return m[1];
+      if ((m = n.match(/^§\s*(\d+)\.?\s*(.*)$/))) { t._secTitle = m[2]; return m[1]; }
       return null;
     }
     function itemLabel(t) {
       var num = itemNum(t);
       /* 숫자 뒤에 점을 찍는다: 장 번호 항목은 "5. 제목". */
-      if (num) return { num: num, label: num + "." + (t.title ? " " + shortTitle(t.title) : "") };
+      var lt = t.title || t._secTitle || "";
+      if (num) return { num: num, label: num + "." + (lt ? " " + shortTitle(lt) : "") };
       return { num: null, label: tocLabel(stripGroup(t), t.title, true) };
     }
     /* 그룹 정규화: g 없이 g2(권)만 있는 책은 g2를 그룹으로 올리고,

@@ -87,7 +87,8 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
      return n;}
    if(/^\d+$/.test(n))return n;
    if(m=n.match(/^제(\d+)권 제(\d+)장$/))return t.g2?m[2]:m[1]+"-"+m[2];
-   if(m=n.match(/^제(\d+)장$/))return m[1];
+   if(m=n.match(/^제(\d+)장(?:\s*\(\d+부\))?$/))return m[1];
+   if(m=n.match(/^§\s*(\d+)\.?\s*(.*)$/)){t._secTitle=m[2];return m[1];}
    return null;};
  var tocRaw=b.toc.map(function(t,i){if(t.empty)return null;
    return {t:t,i:i,num:itemNum(t)};}).filter(Boolean);
@@ -103,7 +104,8 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
  var tocItems=tocRaw.map(function(x){var t=x.t;tocNum++;
    var chi=(typeof t.chi==="number")?t.chi:x.i;
    var hash=t.pid?'#'+t.pid:'';
-   var label=x.num?(x.num+'.'+(t.title?' '+shortTitle(t.title):''))
+   var lt=t.title||t._secTitle||'';
+   var label=x.num?(x.num+'.'+(lt?' '+shortTitle(lt):''))
      :(tocNum+'. '+tocLabel(stripGroup(t),t.title));
    var html=t.ready&&b.status==="reading"
    ? '<li><a href="reader.html?book='+b.slug+'&chi='+chi+hash+'">'+label+'</a></li>'
