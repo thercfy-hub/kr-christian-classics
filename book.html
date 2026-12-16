@@ -59,8 +59,11 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
  var tocLabel=function(n,title){n=(n||"").trim();title=(title||"").trim();
    var s; if(!title||title===n)s=n; else if(!n||title.indexOf(n)===0)s=title; else s=n+' — '+title;
    return s.length>60?s.slice(0,59).trim()+'…':s;};
- /* 목차 순번은 표시 단계에서 붙인다(데이터 라벨에는 넣지 않음). */
- var toc=b.toc.map(function(t,i){var num=(i+1)+'. ';return t.ready&&b.status==="reading"
+ /* 목차 순번은 표시 단계에서 붙인다(데이터 라벨에는 넣지 않음).
+    본문 문단이 없는 빈 항목(empty)은 목차에서 숨기고 순번도 건너뛴다.
+    링크의 chi는 원래 장 순서 번호를 그대로 쓴다. */
+ var tocNum=0;
+ var toc=b.toc.map(function(t,i){if(t.empty)return '';tocNum++;var num=tocNum+'. ';return t.ready&&b.status==="reading"
    ? '<li><a href="reader.html?book='+b.slug+'&chi='+i+'">'+num+tocLabel(t.n,t.title)+'</a></li>'
    : '<li>'+num+tocLabel(t.n,t.title)+(t.ready?'':' <em class="prep-mark">준비 중</em>')+'</li>';}).join("");
  var tags='';

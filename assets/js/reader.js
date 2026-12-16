@@ -97,23 +97,40 @@
     if (cap && s.length > 60) s = s.slice(0, 59).trim() + "…";
     return s;
   }
+  /* 본문 문단이 없는 빈 장(쪽 단위 분할에서 생긴 제목만 있는 항목)은
+     목차·이전/다음·위치 표시에서 숨긴다. 데이터와 장 key는 그대로 둔다. */
+  function isEmptyChapter(c) {
+    return !(c.paragraphs && c.paragraphs.length) && !(c.footnotes && c.footnotes.length);
+  }
   function renderChapter() {
     if (!data) return;
     var chs = data.chapters;
+    var visible = chs.filter(function (c) { return !isEmptyChapter(c); });
+    if (!visible.length) visible = chs;
     var idx = chs.findIndex(function (c) { return c.key === chKey; });
-    if (idx < 0) { idx = 0; chKey = chs[0].key; }
+    if (idx < 0 || isEmptyChapter(chs[idx])) {
+      /* 빈 장으로 들어오면 다음 본문 장으로, 없으면 이전 본문 장으로 간다. */
+      var start = idx < 0 ? 0 : idx;
+      var target = null;
+      for (var j = start; j < chs.length; j++) if (!isEmptyChapter(chs[j])) { target = chs[j]; break; }
+      if (!target) for (var k = start - 1; k >= 0; k--) if (!isEmptyChapter(chs[k])) { target = chs[k]; break; }
+      if (!target) target = chs[0];
+      chKey = target.key;
+      idx = chs.findIndex(function (c) { return c.key === chKey; });
+    }
     current = chs[idx];
+    var vIdx = visible.findIndex(function (c) { return c.key === current.key; });
     document.title = data.bookTitle + " " + current.n + " — KR Christian Classics";
     var md = document.querySelector('meta[name="description"]');
     if (md) md.setAttribute("content", (data.bookTitleKo || data.bookTitle) + " " + (data.volumeLabel || "") + " " + current.n + " " + current.title + " — 영어 원문 발췌 읽기. 한국 기독교 고전 도서관.");
     $("#chapterTitle").textContent = tocLabel(current.n, current.title);
     $("#chapterTitleKo").textContent = current.titleKo;
-    $("#positionLabel").textContent = (data.volumeLabel ? data.volumeLabel + " · " : "") + (idx + 1) + " / " + chs.length + (data.excerptNote ? " (" + data.excerptNote + ")" : "");
+    $("#positionLabel").textContent = (data.volumeLabel ? data.volumeLabel + " · " : "") + (vIdx + 1) + " / " + visible.length + (data.excerptNote ? " (" + data.excerptNote + ")" : "");
     var body = $("#chapterBody");
     body.innerHTML = current.paragraphs.map(paraHTML).join("");
     /* TOC — 클릭하면 새로고침 없이 해당 장으로 이동한다(data-ch). */
     var toc = $("#tocList");
-    toc.innerHTML = chs.map(function (c, i) {
+    toc.innerHTML = visible.map(function (c, i) {
       var cur = c.key === current.key;
       /* 목차 순번은 표시 단계에서 붙인다(데이터 라벨에는 넣지 않음). */
       return '<li><a href="reader.html?book=' + bookSlug + '&ch=' + c.key + '" data-ch="' + c.key + '"' + (cur ? ' aria-current="true"' : '') + '>' + (i + 1) + '. ' + esc(tocLabel(c.n, c.title, true)) + '</a></li>';
@@ -125,11 +142,11 @@
       var top = curLink.offsetTop - sidebar.clientHeight / 2;
       sidebar.scrollTop = Math.max(0, top);
     }
-    /* Prev / next */
+    /* Prev / next — 빈 장은 건너뛴다 */
     var prev = $("#prevCh"), next = $("#nextCh");
-    if (idx > 0) { prev.href = "reader.html?book=" + bookSlug + "&ch=" + chs[idx - 1].key; prev.dataset.ch = chs[idx - 1].key; prev.classList.remove("disabled"); prev.removeAttribute("aria-disabled"); prev.textContent = "← 이전: " + chs[idx - 1].n; }
+    if (vIdx > 0) { prev.href = "reader.html?book=" + bookSlug + "&ch=" + visible[vIdx - 1].key; prev.dataset.ch = visible[vIdx - 1].key; prev.classList.remove("disabled"); prev.removeAttribute("aria-disabled"); prev.textContent = "← 이전: " + visible[vIdx - 1].n; }
     else { prev.removeAttribute("href"); delete prev.dataset.ch; prev.classList.add("disabled"); prev.setAttribute("aria-disabled", "true"); prev.textContent = "← 이전 장 없음"; }
-    if (idx < chs.length - 1) { next.href = "reader.html?book=" + bookSlug + "&ch=" + chs[idx + 1].key; next.dataset.ch = chs[idx + 1].key; next.classList.remove("disabled"); next.removeAttribute("aria-disabled"); next.textContent = "다음: " + chs[idx + 1].n + " →"; }
+    if (vIdx < visible.length - 1) { next.href = "reader.html?book=" + bookSlug + "&ch=" + visible[vIdx + 1].key; next.dataset.ch = visible[vIdx + 1].key; next.classList.remove("disabled"); next.removeAttribute("aria-disabled"); next.textContent = "다음: " + visible[vIdx + 1].n + " →"; }
     else { next.removeAttribute("href"); delete next.dataset.ch; next.classList.add("disabled"); next.setAttribute("aria-disabled", "true"); next.textContent = data.nextNote ? "다음 장 없음 (" + data.nextNote + ") →" : "다음 장 없음 →"; }
     /* Footnotes list at chapter end (no-JS anchor fallback target) */
     var fl = $("#footnotesList");
