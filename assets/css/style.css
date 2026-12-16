@@ -133,6 +133,9 @@ dl.facts dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .reader .byline{text-align:center;color:var(--ink-soft);margin-bottom:2em;overflow-wrap:anywhere}
 .reader .chapter-title{font-family:var(--serif);font-size:1.4rem;color:var(--navy);border-bottom:1px solid var(--line);padding-bottom:.4em;margin:1.5em 0 1.2em;scroll-margin-top:124px}
 .reader p.body{font-size:var(--fs);line-height:var(--lh);text-align:justify;font-family:var(--serif);overflow-wrap:anywhere}
+/* 긴 문단을 표시 단계에서 나눈 조각: 원래 문단 간격보다 좁게 붙여 한 문단이었음이 드러나게 */
+.reader p.para-split{margin-bottom:.55em}
+.reader p.para-cont{margin-top:0}
 .reader p.body:target{background:#fdf3d0}
 /* 성경 구절 찾기에서 이동한 문단: 드래그 선택한 것처럼 표시 */
 .reader .para-highlight{background:#fbe38e;border-radius:4px;box-shadow:0 0 0 4px #fbe38e}

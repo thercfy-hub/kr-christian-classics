@@ -145,13 +145,100 @@
   }
   /* Render one paragraph's text (either language) with scripture links + footnote buttons.
      A paragraph's Korean text lives in p.ko; when it is null the "번역 준비 중" panel shows. */
-  function paraBody(text, p, lang) {
-    var occ = 0;
+  /* ---------- 긴 문단 나누기 (표시 단계) ----------
+     폰 화면에서 한 문단이 너무 길면 읽기 힘들어, 일정 길이를 넘는 문단을
+     문장 경계에서 나눠 여러 문단처럼 보여준다. 데이터·문단 id는 불변이라
+     앵커·하이라이트·각주·검색 착지는 그대로 동작한다.
+     한국어 460자 초과 문단을 약 300자 조각으로, 영어는 720자 초과를 약 480자로.
+     인용부호 안쪽 경계는 피하고, 약어(St. 등)·소수점·이니셜에서는 끊지 않는다. */
+  var ABBREV = { st:1, mr:1, mrs:1, ms:1, dr:1, rev:1, hon:1, prof:1, vs:1, etc:1,
+                 no:1, vol:1, chap:1, sec:1, cf:1, viz:1, ibid:1, p:1, pp:1, ed:1,
+                 trans:1, al:1, fig:1, gen:1, ex:1, lev:1, deut:1, ps:1, isa:1,
+                 matt:1, rom:1, cor:1, gal:1, eph:1, phil:1, col:1, thess:1, tim:1, heb:1 };
+  function splitParaText(text, lang) {
+    var limit = lang === "en" ? 720 : 460;
+    var target = lang === "en" ? 480 : 300;
+    if (!text || text.length <= limit) return [text];
+    /* 인용부호 깊이(여는 따옴표 안이면 경계 후보에 벌점) */
+    var depth = new Array(text.length + 1), d = 0;
+    for (var i = 0; i < text.length; i++) {
+      depth[i] = d;
+      var c = text[i];
+      if (c === "“" || c === "「" || c === "『") d++;
+      else if (c === "”" || c === "」" || c === "』") d = Math.max(0, d - 1);
+    }
+    depth[text.length] = d;
+    var bounds = []; /* {pos, penalty} pos=조각이 끝나는 위치 */
+    for (i = 0; i < text.length; i++) {
+      c = text[i];
+      if (c === "\n") { bounds.push({ pos: i, penalty: 0 }); continue; }
+      var isEnd = ".!?…。".indexOf(c) !== -1;
+      var isClause = ",;:".indexOf(c) !== -1;
+      if (!isEnd && !isClause) continue;
+      if (c === ".") {
+        if (text[i + 1] === ".") continue; /* 말줄임표는 마지막 점에서만 */
+        if (/\d/.test(text[i - 1] || "") && /\d/.test(text[i + 1] || "")) continue; /* 소수점 */
+        var wm = text.slice(Math.max(0, i - 12), i).match(/([A-Za-z]+)$/);
+        if (wm && (wm[1].length === 1 || ABBREV[wm[1].toLowerCase()])) continue; /* 이니셜·약어 */
+      }
+      var end = i + 1;
+      /* 닫는 따옴표·괄호와 각주 표시는 앞 문장에 붙인다 */
+      var more = true;
+      while (more) {
+        more = false;
+        while (end < text.length && "”’\"')」』】".indexOf(text[end]) !== -1) { end++; more = true; }
+        var fm = text.slice(end).match(/^(\{\{fn:\d+\}\}|\[\d+\])/);
+        if (fm) { end += fm[0].length; more = true; }
+      }
+      if (end < text.length && !/\s/.test(text[end])) continue;
+      bounds.push({ pos: end, penalty: (isClause ? target * 0.55 : 0) + (depth[end] > 0 ? target * 0.6 : 0) });
+    }
+    var nPieces = Math.ceil(text.length / target);
+    var ideal = text.length / nPieces;
+    var minPiece = target * 0.45;
+    var cuts = [], start = 0;
+    for (var k = 1; k < nPieces; k++) {
+      var desired = ideal * k, best = null, bestScore = Infinity;
+      bounds.forEach(function (b) {
+        if (b.pos - start < minPiece) return;
+        if (text.length - b.pos < minPiece) return;
+        var score = Math.abs(b.pos - desired) + b.penalty;
+        if (score < bestScore) { bestScore = score; best = b; }
+      });
+      if (!best) break;
+      cuts.push(best.pos);
+      start = best.pos;
+    }
+    if (!cuts.length) return [text];
+    var pieces = [], prev = 0;
+    cuts.concat([text.length]).forEach(function (pos) {
+      var seg = text.slice(prev, pos).trim();
+      if (seg) pieces.push(seg);
+      prev = pos;
+    });
+    return pieces.length ? pieces : [text];
+  }
+  /* 문단 하나를 조각 <p>들로. 첫 조각만 id를 가져 앵커가 그대로 동작하고,
+     모든 조각에 data-pid를 붙여 하이라이트가 전체에 걸리게 한다.
+     각주 표시 순번(occ)은 조각을 가로질러 이어진다. */
+  function paraPieces(text, p, lang, cls, withId) {
+    var segs = splitParaText(text, lang);
+    var occState = { n: 0 };
+    return segs.map(function (seg, i) {
+      var c = cls;
+      if (segs.length > 1 && i < segs.length - 1) c += " para-split";
+      if (i > 0) c += " para-cont";
+      return '<p class="' + c + '"' + (withId && i === 0 ? ' id="' + p.id + '"' : "") +
+        ' data-pid="' + p.id + '">' + paraBody(seg, p, lang, occState) + "</p>";
+    }).join("");
+  }
+  function paraBody(text, p, lang, occState) {
+    occState = occState || { n: 0 };
     var claims = (fnIndex && fnIndex.enabled && fnIndex.claims[lang]) ? fnIndex.claims[lang][p.id] : null;
     return refLinks(text).replace(/\{\{fn:(\d+)\}\}/g, function (m, n) {
       return '<button type="button" class="fn-ref" data-fnkey="structured:' + n + '" data-fn="' + n + '" data-para="' + p.id + '" id="ref-' + p.id + '-fn' + n + '" aria-expanded="false" aria-label="각주 ' + n + ' 펼치기" aria-describedby="fn-hint">' + n + '</button>';
     }).replace(/\[(\d+)\]/g, function (m, n) {
-      var fnPid = claims ? claims[occ++] : null;
+      var fnPid = claims ? claims[occState.n++] : null;
       if (!fnPid) return m;
       return '<button type="button" class="fn-ref" data-fnkey="' + fnPid + '" data-fn="' + n + '" data-lang="' + lang + '" aria-expanded="false" aria-label="각주 ' + n + ' 펼치기" aria-describedby="fn-hint">' + n + '</button>';
     }).replace(/\n/g, "<br>");
@@ -165,20 +252,20 @@
     if (isFnPara(p) && p.id !== highlightPid) return "";
     /* 영어 원문이 없는 문단(en이 null)은 한국어 본문으로 대신 보여준다.
        없으면 paraBody가 "null"이라는 글자를 그대로 찍어낸다. */
-    var body = paraBody(p.en || p.ko, p, p.en ? "en" : "ko");
+    var enText = p.en || p.ko, enLang = p.en ? "en" : "ko";
     if (mode === "ko") {
-      if (p.ko) return '<p class="body" id="' + p.id + '">' + paraBody(p.ko, p, "ko") + '</p>';
+      if (p.ko) return paraPieces(p.ko, p, "ko", "body", true);
       return '<p class="body para-ko" id="' + p.id + '">' + koPendingHTML(p) + '</p>';
     }
     if (mode === "parallel") {
       var koCol = p.ko
-        ? '<p class="body col-ko">' + paraBody(p.ko, p, "ko") + '</p>'
+        ? paraPieces(p.ko, p, "ko", "body col-ko", false)
         : '<p class="body col-ko para-ko">' + koPendingHTML(p) + '</p>';
       return '<div class="parallel" id="' + p.id + '">' +
-        '<div><div class="col-label">ENGLISH</div><p class="body col-en">' + body + '</p></div>' +
+        '<div><div class="col-label">ENGLISH</div>' + paraPieces(enText, p, enLang, "body col-en", false) + '</div>' +
         '<div><div class="col-label">한국어</div>' + koCol + '</div></div>';
     }
-    return '<p class="body" id="' + p.id + '">' + body + '</p>';
+    return paraPieces(enText, p, enLang, "body", true);
   }
 
   /* 목차 표시 형식: 권 구조는 「제1권 제1장 — 제목」, 권 없으면 「제1장 — 제목」,
@@ -431,7 +518,7 @@
       var t = document.getElementById(location.hash.slice(1));
       if (t) {
         if (highlightPid && t.id === highlightPid) {
-          t.classList.add("para-highlight");
+          markHighlight();
           centerHighlight();
         } else {
           t.scrollIntoView();
@@ -443,11 +530,22 @@
   /* 목차·이전/다음 클릭: 새로고침 없이 장을 바꾸고 장 제목으로 스크롤.
      분할 파일의 장도 loadExtra가 전부 불러온 뒤라 이미 메모리에 있다. */
   /* 하이라이트 문단을 화면 중앙으로. 로딩 중 높이가 바뀌므로 로딩 완료 뒤에도 다시 맞춘다. */
+  /* 나눠 표시된 문단은 모든 조각에 하이라이트를 건다.
+     나란히 보기에서는 감싼 div 하나에만 건다(이중 표시 방지). */
+  function markHighlight() {
+    if (!highlightPid) return;
+    var t = document.getElementById(highlightPid);
+    if (!t) return;
+    if (t.classList.contains("parallel")) { t.classList.add("para-highlight"); return; }
+    var pieces = $$('[data-pid="' + highlightPid + '"]');
+    if (pieces.length) pieces.forEach(function (x) { x.classList.add("para-highlight"); });
+    else t.classList.add("para-highlight");
+  }
   function centerHighlight() {
     if (!highlightPid) return;
     var t = document.getElementById(highlightPid);
     if (!t) return;
-    t.classList.add("para-highlight");
+    markHighlight();
     var r = t.getBoundingClientRect();
     /* 긴 문단은 중앙이 아니라 시작 부분이 화면 위쪽에 오게 한다 */
     var offset = r.height > window.innerHeight * 0.8
