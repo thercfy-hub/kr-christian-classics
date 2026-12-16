@@ -142,12 +142,25 @@
     }
     current = chs[idx];
     var vIdx = visible.findIndex(function (c) { return c.key === current.key; });
-    /* 장 단위 목차 책은 쪽 청크 라벨(1쪽 등) 대신 목차 항목 라벨을 제목으로 쓴다. */
+    /* 장 단위 목차 책은 쪽 청크 라벨 대신 목차 항목 라벨을 제목으로 쓴다.
+       한 청크에 장 항목이 여럿이면 해시 문단 위치로 현재 장을 정한다. */
     var tocEntry = null;
     if (bookToc && bookToc.length) {
-      bookToc.forEach(function (t) { if (t.chi <= idx) tocEntry = t; });
+      var hashPid = location.hash ? location.hash.slice(1) : null;
+      var pidPos = {};
+      current.paragraphs.forEach(function (p, i) { pidPos[p.id] = i; });
+      bookToc.forEach(function (t) {
+        if (t.chi < idx) tocEntry = t;
+        else if (t.chi === idx) {
+          if (!tocEntry || tocEntry.chi < idx) tocEntry = t;
+          else if (hashPid && t.pid && pidPos[t.pid] !== undefined &&
+                   pidPos[hashPid] !== undefined && pidPos[t.pid] <= pidPos[hashPid]) tocEntry = t;
+        }
+      });
     }
-    var heading = tocEntry ? tocLabel(tocEntry.n, tocEntry.title) : chapterLabel(current);
+    var heading = tocEntry
+      ? ((tocEntry.g ? tocEntry.g + " " : "") + tocLabel(tocEntry.n, tocEntry.title))
+      : chapterLabel(current);
     document.title = data.bookTitle + " " + shortLabel(heading) + " — KR Christian Classics";
     var md = document.querySelector('meta[name="description"]');
     if (md) md.setAttribute("content", (data.bookTitleKo || data.bookTitle) + " " + (data.volumeLabel || "") + " " + heading + " — 영어 원문 발췌 읽기. 한국 기독교 고전 도서관.");
@@ -171,33 +184,63 @@
       if (n.indexOf("· ") === 0) n = n.slice(2);
       return n;
     }
+    /* 항목 라벨: 장 단위 항목은 "2-5 죄의 동기에 관하여"처럼 번호+짧은 제목. */
+    function shortTitle(title) {
+      var t = (title || "").trim().replace(/^[—\-–:\s]+/, "").replace(/\.$/, "");
+      if (t.length > 26) {
+        var seps = [", ", "; ", " — ", "—"];
+        for (var i = 0; i < seps.length; i++) {
+          var p = t.indexOf(seps[i]);
+          if (p >= 6) { t = t.slice(0, p).trim(); break; }
+        }
+      }
+      return t.length > 26 ? t.slice(0, 26).trim() + "…" : t;
+    }
+    function itemNum(t) {
+      var n = stripGroup(t), m;
+      if ((m = n.match(/^(\d+)-(\d+)$/))) {
+        if (t.g2 || /^제\d+권$/.test(t.g || "")) return m[2];
+        return n;
+      }
+      if (/^\d+$/.test(n)) return n;
+      if ((m = n.match(/^제(\d+)권 제(\d+)장$/))) return t.g2 ? m[2] : m[1] + "-" + m[2];
+      if ((m = n.match(/^제(\d+)장$/))) return m[1];
+      return null;
+    }
+    function itemLabel(t) {
+      var num = itemNum(t);
+      if (num) return { num: num, label: num + (t.title ? " " + shortTitle(t.title) : "") };
+      return { num: null, label: tocLabel(stripGroup(t), t.title, true) };
+    }
     var tocItems = null;
     if (bookToc && bookToc.length) {
-      /* 장 단위 목차: 현재 쪽이 속한 항목을 표시한다. */
-      var curEntry = -1;
-      bookToc.forEach(function (t, i) { if (t.chi <= idx) curEntry = i; });
-      tocItems = bookToc.map(function (t, i) {
+      tocItems = bookToc.map(function (t) {
         var target = chs[t.chi];
         if (!target) return null;
+        var il = itemLabel(t);
         return { g: t.g || null, g2: t.g2 || null, key: target.key, pid: t.pid || null,
-                 cur: i === curEntry, label: tocLabel(stripGroup(t), t.title, true) };
+                 cur: t === tocEntry, num: il.num, label: il.label };
       }).filter(Boolean);
     } else if (bookTocAll && bookTocAll.length === chs.length) {
       tocItems = bookTocAll.map(function (t, i) {
         if (t.empty) return null;
-        return { g: t.g || null, g2: t.g2 || null, key: chs[i].key, pid: null,
-                 cur: i === idx, label: tocLabel(stripGroup(t), t.title, true) };
+        var il = itemLabel(t);
+        return { g: t.g || null, g2: t.g2 || null, key: chs[i].key, pid: t.pid || null,
+                 cur: i === idx, num: il.num, label: il.label };
       }).filter(Boolean);
     } else {
       tocItems = visible.map(function (c) {
+        var il = itemLabel({ n: c.n, title: c.titleKo || (/[가-힣]/.test(c.title || "") ? c.title : "") });
         return { g: null, g2: null, key: c.key, pid: null,
-                 cur: c.key === current.key, label: chapterLabel(c, true) };
+                 cur: c.key === current.key, num: il.num, label: il.label };
       });
     }
-    tocItems.forEach(function (x, i) {
-      x.html = '<li><a href="reader.html?book=' + bookSlug + '&ch=' + x.key + (x.pid ? '#' + x.pid : '') + '" data-ch="' + x.key + '"' + (x.pid ? ' data-pid="' + x.pid + '"' : '') + (x.cur ? ' aria-current="true"' : '') + '>' + (i + 1) + '. ' + esc(x.label) + '</a></li>';
-    });
     var hasGroups = tocItems.some(function (x) { return x.g; });
+    /* 번호 항목이나 그룹이 있으면 순번을 붙이지 않는다(설교집·주석은 순번 유지). */
+    var useNum = !hasGroups && !tocItems.some(function (x) { return x.num; });
+    tocItems.forEach(function (x, i) {
+      x.html = '<li><a href="reader.html?book=' + bookSlug + '&ch=' + x.key + (x.pid ? '#' + x.pid : '') + '" data-ch="' + x.key + '"' + (x.pid ? ' data-pid="' + x.pid + '"' : '') + (x.cur ? ' aria-current="true"' : '') + '>' + (useNum ? (i + 1) + '. ' : '') + esc(x.label) + '</a></li>';
+    });
     var tools = $("#tocTools");
     if (tools) tools.hidden = !hasGroups;
     if (!hasGroups) {

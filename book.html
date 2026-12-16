@@ -73,16 +73,38 @@ Promise.all([KRCC.getJSON("data/books.json"),KRCC.getJSON("data/authors.json")])
    if(t.g2&&n.indexOf(t.g2+" ")===0)n=n.slice(t.g2.length+1);
    if(n.indexOf("· ")===0)n=n.slice(2);
    return n;};
+ /* 항목 라벨: 장 단위 항목은 "2-5 죄의 동기에 관하여"처럼 번호+짧은 제목.
+    긴 제목은 쉼표 뒤 부연을 떼고 26자로 줄인다. */
+ var shortTitle=function(title){var t=(title||"").trim().replace(/^[—\-–:\s]+/,"").replace(/\.$/,"");
+   if(t.length>26){var seps=[", ","; "," — ","—"];
+     for(var i=0;i<seps.length;i++){var p=t.indexOf(seps[i]);
+       if(p>=6){t=t.slice(0,p).trim();break;}}}
+   return t.length>26?t.slice(0,26).trim()+"…":t;};
+ var itemNum=function(t){var n=stripGroup(t),m;
+   if(m=n.match(/^(\d+)-(\d+)$/)){
+     /* 권 그룹 안에서는 장 번호만(예: 제1권 그룹 안 "1 제목") */
+     if(t.g2||/^제\d+권$/.test(t.g||""))return m[2];
+     return n;}
+   if(/^\d+$/.test(n))return n;
+   if(m=n.match(/^제(\d+)권 제(\d+)장$/))return t.g2?m[2]:m[1]+"-"+m[2];
+   if(m=n.match(/^제(\d+)장$/))return m[1];
+   return null;};
+ var tocRaw=b.toc.map(function(t,i){if(t.empty)return null;
+   return {t:t,i:i,num:itemNum(t)};}).filter(Boolean);
+ var hasGroups=tocRaw.some(function(x){return x.t.g;});
+ /* 번호 항목이나 그룹이 있으면 순서가 드러나므로 순번을 붙이지 않는다.
+    설교집·주석처럼 제목/성경 장으로 나열되는 책은 순번 유지. */
+ var useNum=!hasGroups&&!tocRaw.some(function(x){return x.num;});
  var tocNum=0;
- var tocItems=b.toc.map(function(t,i){if(t.empty)return null;tocNum++;
-   var chi=(typeof t.chi==="number")?t.chi:i;
+ var tocItems=tocRaw.map(function(x){var t=x.t;tocNum++;
+   var chi=(typeof t.chi==="number")?t.chi:x.i;
    var hash=t.pid?'#'+t.pid:'';
-   var label=tocNum+'. '+tocLabel(stripGroup(t),t.title);
+   var label=x.num?(x.num+(t.title?' '+shortTitle(t.title):''))
+     :((useNum?tocNum+'. ':'')+tocLabel(stripGroup(t),t.title));
    var html=t.ready&&b.status==="reading"
    ? '<li><a href="reader.html?book='+b.slug+'&chi='+chi+hash+'">'+label+'</a></li>'
    : '<li>'+label+(t.ready?'':' <em class="prep-mark">준비 중</em>')+'</li>';
-   return {g:t.g||null,g2:t.g2||null,html:html};}).filter(Boolean);
- var hasGroups=tocItems.some(function(x){return x.g;});
+   return {g:t.g||null,g2:t.g2||null,html:html};});
  var toc="";
  if(!hasGroups){
    toc=tocItems.map(function(x){return x.html;}).join("");
