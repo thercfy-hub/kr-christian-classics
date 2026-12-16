@@ -137,12 +137,21 @@ try{var c=JSON.parse(localStorage.getItem("krcc-settings-cache-v1")||"null");if(
   el.innerHTML=crumb()+'<p class="muted">불러오는 중…</p>';bindCrumbs();
   var commentary=(state.chapter.items||[]).filter(function(it){
    if(!v) return true;
-   if(!it.verses) return false;
+   if(!it.verses) return true; /* 장 전체를 다루는 주석은 절 결과에도 포함 */
    return it.verses.some(function(s){return s[0]<=v&&v<=s[1];});
   }).map(function(it){
    var seg=v?(it.verses||[]).find(function(s){return s[0]<=v&&v<=s[1];}):null;
-   return {it:it,pid:seg?seg[2]:null,range:seg?(seg[0]===seg[1]?seg[0]+'절':seg[0]+'–'+(seg[1]>=999?'':seg[1])+'절'):''};
+   return {it:it,pid:seg?seg[2]:null,range:seg?(seg[1]>=999?'장 전체':(seg[0]===seg[1]?seg[0]+'절':seg[0]+'–'+seg[1]+'절')):(v?'장 전체':'')};
   });
+  /* 같은 책이 여러 청크로 나뉘어 있어도 한 번만 표시 (절 구간이 좁은 쪽 우선) */
+  var bySlugC={};
+  commentary.forEach(function(r){
+   var cur=bySlugC[r.it.slug];
+   if(!cur||(cur.range==='장 전체'&&r.range!=='장 전체')) bySlugC[r.it.slug]=r;
+  });
+  commentary=Object.values(bySlugC);
+  var commentarySlugs={};
+  commentary.forEach(function(r){commentarySlugs[r.it.slug]=true;});
   function show(citations){
    var html=crumb()+'<h3>'+esc(state.book.bookKo)+' '+state.chapter.n+'장'+(v?' '+v+'절':'')+'</h3>';
    html+='<h4>주석</h4>';
@@ -152,6 +161,7 @@ try{var c=JSON.parse(localStorage.getItem("krcc-settings-cache-v1")||"null");if(
    if(v){
     var bySlug={};
     citations.forEach(function(it){
+     if(commentarySlugs[it.slug]) return; /* 주석에 이미 나온 책은 인용에서 중복 표시하지 않음 */
      var seg=(it.verses||[]).find(function(s){return s[0]<=v&&v<=s[1];});
      if(!seg) return;
      if(!bySlug[it.slug]) bySlug[it.slug]={it:it,pid:seg[2],count:0};
