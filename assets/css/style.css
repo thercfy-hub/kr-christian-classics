@@ -150,6 +150,12 @@ body.dark-reader .reader .para-highlight{background:#5a4a1f;box-shadow:0 0 0 4px
 .back-link{font-size:.85rem;margin-left:.6em}
 .fn-ref{background:none;border:0;color:var(--gold-text);font-size:.75em;font-weight:700;vertical-align:super;padding:0 2px;min-height:0;text-decoration:underline;line-height:1}
 .fn-ref:hover{color:var(--navy)}
+/* 각주 펼침: 표시를 누르면 문단 아래에 펼쳐진다(기본 접힘) */
+.fn-inline{border-left:3px solid var(--gold);background:var(--surface);padding:.7em 1em;margin:.4em 0 1.2em;font-size:.92em;line-height:1.8;border-radius:0 6px 6px 0}
+.fn-inline[hidden]{display:none}
+.fn-inline-num{font-weight:700;color:var(--gold-text)}
+.fn-details summary{cursor:pointer;font-weight:700;padding:.5em 0;min-height:44px}
+body.dark-reader .fn-inline{background:#242420;border-color:#8a6d2f}
 .ref-link{color:var(--gold-text);font-weight:700;text-decoration:none}
 .ref-link:hover{text-decoration:underline}
 

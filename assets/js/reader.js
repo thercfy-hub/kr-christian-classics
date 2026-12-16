@@ -67,27 +67,107 @@
     return esc(text).replace(/(Psalm|James|1 Peter|2 Peter|John|Romans|Genesis|Matthew|Ephesians)\s+(\d+:\d+(?:–\d+)?)/g,
       function (m) { return '<a class="ref-link" href="bible.html?ref=' + encodeURIComponent(m) + '">' + m + '</a>'; });
   }
+  /* ---------- 각주 ----------
+     형태가 두 가지다.
+     1) 구조화 각주: 본문 {{fn:N}} 표시 + 장 footnotes 배열 (43권)
+     2) 대괄호 각주: 본문 [N] 표시 + "[N] ..." 각주 문단이 본문에 섞인 형태
+        (샤프 교부집 등 104권, 각주 문단 약 15.9만 개)
+     어느 쪽이든 기본은 접힌 상태이고, 표시를 누르면 그 자리에서 펼쳐진다.
+     데이터는 건드리지 않고 표시 단계에서만 분리한다(문단 id 불변). */
+  var fnIndex = null; /* {enabled, fnParaIds:{}, claims:{ko:{pid:[fnPid]}, en:{...}}, fnText:{pid:{n,ko,en}}} */
+  function buildFootnoteIndex() {
+    fnIndex = { enabled: false, fnParaIds: {}, claims: { ko: {}, en: {} }, fnText: {} };
+    if (!data) return;
+    var paras = [];
+    data.chapters.forEach(function (c) { c.paragraphs.forEach(function (p) { paras.push(p); }); });
+    var fnRe = /^\[(\d+)\]\s/;
+    function fnNum(text) { var m = text && text.match(fnRe); return m ? +m[1] : null; }
+    var fnCount = 0, bodyMarkParas = 0;
+    paras.forEach(function (p) {
+      var n = fnNum(p.ko) !== null ? fnNum(p.ko) : fnNum(p.en);
+      if (n !== null) {
+        fnCount++;
+        fnIndex.fnParaIds[p.id] = n;
+        fnIndex.fnText[p.id] = {
+          n: n,
+          ko: p.ko ? p.ko.replace(fnRe, "") : null,
+          en: p.en ? p.en.replace(fnRe, "") : null
+        };
+      } else if ((p.ko && /\[\d+\]/.test(p.ko)) || (p.en && /\[\d+\]/.test(p.en))) {
+        bodyMarkParas++;
+      }
+    });
+    /* 각주 문단과 본문 표시가 모두 충분한 책만 분리한다.
+       한쪽만 있는 책(본문 번호 목록 등)은 오탐을 막기 위해 그대로 둔다. */
+    if (fnCount < 10 || bodyMarkParas < 10) return;
+    fnIndex.enabled = true;
+    ["ko", "en"].forEach(function (lang) {
+      /* 번호별 각주 문단 위치 목록. 표시는 뒤에 오는 같은 번호 각주를 차례로 차지한다
+         (각주 묶음이 본문 구간 뒤에 오는 CCEL 구조). 뒤에 없으면 앞의 미사용 각주. */
+      var byNum = {};
+      paras.forEach(function (p, i) {
+        var n = fnNum(p[lang]);
+        if (n !== null && fnIndex.fnParaIds[p.id] !== undefined) {
+          (byNum[n] = byNum[n] || []).push({ pos: i, pid: p.id });
+        }
+      });
+      var claimed = {};
+      paras.forEach(function (p, i) {
+        if (fnIndex.fnParaIds[p.id] !== undefined) return;
+        var text = p[lang];
+        if (!text || !/\[\d+\]/.test(text)) return;
+        var list = [];
+        var re = /\[(\d+)\]/g, m;
+        while ((m = re.exec(text)) !== null) {
+          var cand = byNum[+m[1]] || [], pick = null;
+          for (var j = 0; j < cand.length; j++) {
+            if (!claimed[cand[j].pid] && cand[j].pos > i) { pick = cand[j]; break; }
+          }
+          if (!pick) {
+            for (var k = cand.length - 1; k >= 0; k--) {
+              if (!claimed[cand[k].pid]) { pick = cand[k]; break; }
+            }
+          }
+          if (pick) claimed[pick.pid] = true;
+          list.push(pick ? pick.pid : null);
+        }
+        fnIndex.claims[lang][p.id] = list;
+      });
+    });
+  }
+  function isFnPara(p) {
+    return !!(fnIndex && fnIndex.enabled && fnIndex.fnParaIds[p.id] !== undefined);
+  }
   /* Render one paragraph's text (either language) with scripture links + footnote buttons.
      A paragraph's Korean text lives in p.ko; when it is null the "번역 준비 중" panel shows. */
-  function paraBody(text, p) {
+  function paraBody(text, p, lang) {
+    var occ = 0;
+    var claims = (fnIndex && fnIndex.enabled && fnIndex.claims[lang]) ? fnIndex.claims[lang][p.id] : null;
     return refLinks(text).replace(/\{\{fn:(\d+)\}\}/g, function (m, n) {
-      return '<button type="button" class="fn-ref" data-fn="' + n + '" data-para="' + p.id + '" id="ref-' + p.id + '-fn' + n + '" aria-label="각주 ' + n + ' 보기" aria-describedby="fn-hint">' + n + '</button>';
+      return '<button type="button" class="fn-ref" data-fnkey="structured:' + n + '" data-fn="' + n + '" data-para="' + p.id + '" id="ref-' + p.id + '-fn' + n + '" aria-expanded="false" aria-label="각주 ' + n + ' 펼치기" aria-describedby="fn-hint">' + n + '</button>';
+    }).replace(/\[(\d+)\]/g, function (m, n) {
+      var fnPid = claims ? claims[occ++] : null;
+      if (!fnPid) return m;
+      return '<button type="button" class="fn-ref" data-fnkey="' + fnPid + '" data-fn="' + n + '" data-lang="' + lang + '" aria-expanded="false" aria-label="각주 ' + n + ' 펼치기" aria-describedby="fn-hint">' + n + '</button>';
     }).replace(/\n/g, "<br>");
   }
   function koPendingHTML(p) {
     return '<strong>한국어 번역 준비 중</strong><br><span class="small">이 문단(' + p.id + ')의 한국어 번역은 아직 준비되지 않았습니다. 영어 원문은 “English만 보기” 또는 “나란히 보기”에서 읽을 수 있습니다.</span>';
   }
   function paraHTML(p) {
+    /* 대괄호 각주 문단은 본문에 섞어 보여주지 않는다. 표시를 누르면 펼쳐진다.
+       검색·구절 찾기로 각주 문단 자체에 착지한 경우만 그대로 보여준다. */
+    if (isFnPara(p) && p.id !== highlightPid) return "";
     /* 영어 원문이 없는 문단(en이 null)은 한국어 본문으로 대신 보여준다.
        없으면 paraBody가 "null"이라는 글자를 그대로 찍어낸다. */
-    var body = paraBody(p.en || p.ko, p);
+    var body = paraBody(p.en || p.ko, p, p.en ? "en" : "ko");
     if (mode === "ko") {
-      if (p.ko) return '<p class="body" id="' + p.id + '">' + paraBody(p.ko, p) + '</p>';
+      if (p.ko) return '<p class="body" id="' + p.id + '">' + paraBody(p.ko, p, "ko") + '</p>';
       return '<p class="body para-ko" id="' + p.id + '">' + koPendingHTML(p) + '</p>';
     }
     if (mode === "parallel") {
       var koCol = p.ko
-        ? '<p class="body col-ko">' + paraBody(p.ko, p) + '</p>'
+        ? '<p class="body col-ko">' + paraBody(p.ko, p, "ko") + '</p>'
         : '<p class="body col-ko para-ko">' + koPendingHTML(p) + '</p>';
       return '<div class="parallel" id="' + p.id + '">' +
         '<div><div class="col-label">ENGLISH</div><p class="body col-en">' + body + '</p></div>' +
@@ -128,6 +208,7 @@
   }
   function renderChapter() {
     if (!data) return;
+    buildFootnoteIndex();
     var chs = data.chapters;
     var visible = chs.filter(function (c) { return !isEmptyChapter(c); });
     if (!visible.length) visible = chs;
@@ -294,15 +375,39 @@
     else { prev.removeAttribute("href"); delete prev.dataset.ch; prev.classList.add("disabled"); prev.setAttribute("aria-disabled", "true"); prev.textContent = "← 이전 장 없음"; }
     if (vIdx < visible.length - 1) { next.href = "reader.html?book=" + bookSlug + "&ch=" + visible[vIdx + 1].key; next.dataset.ch = visible[vIdx + 1].key; next.classList.remove("disabled"); next.removeAttribute("aria-disabled"); next.textContent = "다음: " + shortLabel(bookToc && bookToc.length ? visible[vIdx + 1].n : chapterLabel(visible[vIdx + 1])) + " →"; }
     else { next.removeAttribute("href"); delete next.dataset.ch; next.classList.add("disabled"); next.setAttribute("aria-disabled", "true"); next.textContent = data.nextNote ? "다음 장 없음 (" + data.nextNote + ") →" : "다음 장 없음 →"; }
-    /* Footnotes list at chapter end (no-JS anchor fallback target) */
+    /* 장 끝 각주 목록: 기본 접힌 상태(<details>), 눌러서 펼친다.
+       구조화 각주는 장 footnotes 배열, 대괄호 각주는 이 장 표시가 차지한 각주 문단. */
     var fl = $("#footnotesList");
-    if (current.footnotes.length) {
-      fl.innerHTML = "<h2>각주</h2><ol>" + current.footnotes.map(function (f) {
-        return '<li id="fn-' + current.key + '-' + f.n + '"><strong>' + f.n + '.</strong> ' + esc(f.text) +
-          ' <a class="back-link" href="#ref-' + (lastRefPara(f.n) || "") + '-fn' + f.n + '" data-backfn="' + f.n + '">본문으로 돌아가기 ↑</a></li>';
-      }).join("") + "</ol>";
+    var fnItems = [];
+    if (current.footnotes && current.footnotes.length) {
+      fnItems = current.footnotes.map(function (f) {
+        return '<li id="fn-' + current.key + '-' + f.n + '"><strong>' + f.n + '.</strong> ' + esc(f.text) + "</li>";
+      });
+    } else if (fnIndex && fnIndex.enabled) {
+      var seen = {}, lang = mode === "en" ? "en" : "ko";
+      function pushFn(fnPid) {
+        if (!fnPid || seen[fnPid]) return;
+        seen[fnPid] = true;
+        var f = fnIndex.fnText[fnPid];
+        var text = (lang === "en" ? f.en : f.ko) || f.ko || f.en || "";
+        fnItems.push('<li id="fn-' + fnPid + '"><strong>' + f.n + '.</strong> ' + esc(text).replace(/\n/g, "<br>") + "</li>");
+      }
+      current.paragraphs.forEach(function (p) {
+        var list = fnIndex.claims[lang][p.id] || fnIndex.claims.ko[p.id] || [];
+        list.forEach(pushFn);
+      });
+      /* 표시와 연결되지 않은 각주 문단도 이 목록에서 볼 수 있게 한다(숨긴 채 사라지지 않게) */
+      current.paragraphs.forEach(function (p) {
+        if (fnIndex.fnParaIds[p.id] !== undefined) pushFn(p.id);
+      });
+    }
+    if (fnItems.length) {
+      fl.innerHTML = '<details class="fn-details"><summary>각주 ' + fnItems.length + '개</summary><ol>' +
+        fnItems.join("") + "</ol></details>";
+      fl.style.display = "";
     } else {
-      fl.innerHTML = "<h2>각주</h2><p class=\"muted\">이 장에는 각주가 없습니다.</p>";
+      fl.innerHTML = "";
+      fl.style.display = "none";
     }
     /* Language buttons state */
     $$("[data-lang-mode]").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.langMode === mode ? "true" : "false"); });
@@ -404,62 +509,52 @@
     return p;
   }
 
-  /* ---------- Footnote popup ---------- */
-  function openFootnote(n, refBtn) {
-    var f = current.footnotes.find(function (x) { return x.n === +n; });
-    if (!f) return;
-    lastRef = refBtn;
-    lastFocus = document.activeElement;
-    $("#fnNumber").textContent = "각주 " + f.n;
-    $("#fnText").textContent = f.text;
-    var viewAll = $("#fnViewAll");
-    viewAll.href = "#fn-" + current.key + "-" + f.n;
-    popup.hidden = false; backdrop.hidden = false;
-    if (window.innerWidth > 768 && refBtn) {
-      var r = refBtn.getBoundingClientRect();
-      var pw = Math.min(340, window.innerWidth - 32);
-      var left = Math.max(16, Math.min(r.left, window.innerWidth - pw - 16));
-      var top = r.bottom + 10;
-      var ph = popup.offsetHeight;
-      if (top + ph > window.innerHeight - 16) top = Math.max(16, r.top - ph - 10);
-      popup.style.left = left + "px"; popup.style.top = top + "px";
-      popup.style.right = "auto"; popup.style.bottom = "auto";
-    } else {
-      popup.style.left = ""; popup.style.top = ""; popup.style.right = ""; popup.style.bottom = "";
+  /* ---------- 각주 펼치기 ----------
+     표시를 누르면 문단 바로 아래에 각주가 펼쳐지고, 다시 누르면 접힌다. */
+  function footnoteTextFor(btn) {
+    var key = btn.dataset.fnkey || "";
+    if (key.indexOf("structured:") === 0) {
+      var f = (current.footnotes || []).find(function (x) { return x.n === +btn.dataset.fn; });
+      return f ? { n: f.n, text: f.text } : null;
     }
-    var close = $("#fnClose"); if (close) close.focus();
+    var t = fnIndex && fnIndex.fnText[key];
+    if (!t) return null;
+    var lang = btn.dataset.lang || "ko";
+    return { n: t.n, text: (lang === "en" ? t.en : t.ko) || t.ko || t.en || "" };
   }
-  function closeFootnote(returnFocus) {
-    if (popup.hidden) return;
-    popup.hidden = true; backdrop.hidden = true;
-    if (returnFocus !== false && lastFocus && lastFocus.focus) lastFocus.focus();
-    lastRef = null;
+  function toggleFootnote(btn) {
+    var host = btn.closest(".parallel") || btn.closest("p.body");
+    if (!host) return;
+    var key = btn.dataset.fnkey;
+    var box = null;
+    var sib = host.nextElementSibling;
+    while (sib && sib.classList && sib.classList.contains("fn-inline")) {
+      if (sib.dataset.fnkey === key) { box = sib; break; }
+      sib = sib.nextElementSibling;
+    }
+    if (box) {
+      box.hidden = !box.hidden;
+      btn.setAttribute("aria-expanded", box.hidden ? "false" : "true");
+      return;
+    }
+    var f = footnoteTextFor(btn);
+    if (!f) return;
+    box = document.createElement("div");
+    box.className = "fn-inline";
+    box.dataset.fnkey = key;
+    box.innerHTML = '<span class="fn-inline-num">각주 ' + f.n + '.</span> ' +
+      esc(f.text).replace(/\n/g, "<br>");
+    host.parentNode.insertBefore(box, host.nextSibling);
+    btn.setAttribute("aria-expanded", "true");
   }
   function bindFootnoteRefs() {
     $$(".fn-ref").forEach(function (b) {
       b.addEventListener("click", function (e) {
         e.preventDefault();
-        openFootnote(b.dataset.fn, b);
-      });
-    });
-    /* "본문으로 돌아가기" links: return to the exact invoking ref when known */
-    $$("[data-backfn]").forEach(function (a) {
-      a.addEventListener("click", function (e) {
-        if (lastRef && lastRef.dataset.fn === a.dataset.backfn) {
-          e.preventDefault();
-          lastRef.scrollIntoView({ block: "center" });
-          lastRef.focus();
-          lastRef = null;
-        }
+        toggleFootnote(b);
       });
     });
   }
-  bind("#fnClose", function () { closeFootnote(); });
-  bind("#fnViewAll", function () { closeFootnote(false); });
-  if (backdrop) backdrop.addEventListener("click", function () { closeFootnote(); });
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && !popup.hidden) closeFootnote();
-  });
 
   applyPrefs();
   /* The static header in reader.html is the City of God one. For any other
