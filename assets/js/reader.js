@@ -63,8 +63,13 @@
   var popup = $("#fnPopup"), backdrop = $("#fnBackdrop"), lastRef = null, lastFocus = null;
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+  /* 본문에 남은 마크다운 강조(**굵게**, *기울임*)를 표시 단계에서 변환한다. 데이터는 불변. */
+  function mdEmph(html) {
+    return html.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+               .replace(/\*([^*\n]+)\*/g, "<em>$1</em>");
+  }
   function refLinks(text) {
-    return esc(text).replace(/(Psalm|James|1 Peter|2 Peter|John|Romans|Genesis|Matthew|Ephesians)\s+(\d+:\d+(?:–\d+)?)/g,
+    return mdEmph(esc(text)).replace(/(Psalm|James|1 Peter|2 Peter|John|Romans|Genesis|Matthew|Ephesians)\s+(\d+:\d+(?:–\d+)?)/g,
       function (m) { return '<a class="ref-link" href="bible.html?ref=' + encodeURIComponent(m) + '">' + m + '</a>'; });
   }
   /* ---------- 각주 ----------
